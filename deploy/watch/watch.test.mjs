@@ -114,6 +114,58 @@ test("a failed check of the app stores says its count line and where to look", (
   assert.equal(back.mail.subject, "Mothli: the hourly check of the app stores works again");
 });
 
+test("the AI not answering is said in the subject, with the account that does not", () => {
+  const { mail } = decideReport("ai-check", null, "fail",
+    "writer (openai-compatible): no credit left; checker (typesafe): answers", T0);
+  assert.equal(mail.subject, "Mothli: the AI is not answering");
+  assert.match(mail.text, /What it said: writer \(openai-compatible\): no credit left/);
+  assert.match(mail.text, /tail -n 5 deploy\/backups\/ai-check\.log/);
+  assert.match(mail.text, /at most every 6 hours while it keeps failing, sooner if/);
+});
+
+test("an AI account that stops is emailed at once, whatever was emailed just before", () => {
+  let state = null;
+  const mailed = ["it stopped with exit status 1",
+    "writer (openai-compatible): no credit left; checker (typesafe): answers",
+    "writer (openai-compatible): no usable answer (service); checker (typesafe): answers",
+    "writer (openai-compatible): no credit left; checker (typesafe): no credit left",
+  ].map((reason, n) => {
+    const d = decideReport("ai-check", state, "fail", reason, T0 + n * HOUR);
+    state = d.next;
+    return Boolean(d.mail);
+  });
+  assert.deepEqual(mailed, [true, true, false, true]);
+});
+
+test("stopped books email when another book stops, otherwise once a week", () => {
+  const [a, b] = ["0f3c2a10-1111-4222-8333-444455556666", "7be1d902-1111-4222-8333-444455556666"];
+  let state = null;
+  const mailed = [];
+  const day = (n, reason, lost = false) => {
+    const d = decideReport("stopped-books", state, "fail", reason, T0 + n * 24 * HOUR);
+    if (d.mail) mailed.push(n);
+    state = lost ? d.unsent : d.next;
+    return d.mail;
+  };
+  const mail = day(0, `stopped books: 1 (${a})`);
+  assert.equal(mail.subject, "Mothli: a book's story notes have stopped");
+  assert.match(mail.text, /every 7 days while it keeps failing, sooner if it names something new, and/);
+  day(1, "it stopped with exit status 1");
+  for (let n = 2; n <= 7; n += 1) day(n, `stopped books: 1 (${a})`);
+  day(8, `stopped books: 2 (${b}, ${a})`, true); // this email is lost: the next day tries again
+  day(9, `stopped books: 2 (${b}, ${a})`);
+  day(10, `stopped books: 1 (${b})`);
+  assert.deepEqual(mailed, [0, 7, 8, 9]);
+});
+
+test("a check that could not look says it failed, not what it looks for", () => {
+  for (const [job, subject] of [["ai-check", "Mothli: the AI check failed"],
+    ["stopped-books", "Mothli: the stopped-books check failed"]]) {
+    const { mail } = decideReport(job, null, "fail", "it stopped with exit status 1", T0);
+    assert.equal(mail.subject, subject);
+  }
+});
+
 test("an account held for Polar is named in the subject", () => {
   const d = decideReport("purge", null, "fail", "an account is waiting on Polar", T0);
   assert.equal(d.mail.subject, "Mothli: a deleted account is waiting on Polar");

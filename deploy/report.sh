@@ -7,6 +7,8 @@
 #   deploy/report.sh sweep-pending -- docker compose -f deploy/compose.yaml run --rm identity-ops python -m app.hosted.identities sweep-pending
 #   deploy/report.sh notice-mail -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.notice_mail
 #   deploy/report.sh store-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check
+#   deploy/report.sh ai-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.ai_check
+#   deploy/report.sh stopped-books -- docker compose -f deploy/compose.yaml run --rm --no-deps worker python -m app.hosted.stopped_books
 # The job's output passes through unchanged and its exit status is this script's exit status. Then
 # one report goes to the watcher: ok, or fail with one short line of reason that holds no reader
 # data. The report waits at most 10 seconds and never fails the job: if the watcher cannot be
@@ -18,14 +20,14 @@
 set -uo pipefail
 
 if [ "$#" -lt 3 ] || [ "$2" != "--" ]; then
-  echo "usage: deploy/report.sh backup|purge|polar-check|sweep-pending|notice-mail|store-check -- COMMAND [ARGS...]" >&2
+  echo "usage: deploy/report.sh backup|purge|polar-check|sweep-pending|notice-mail|store-check|ai-check|stopped-books -- COMMAND [ARGS...]" >&2
   exit 2
 fi
 job=$1
 shift 2
 case "$job" in
-  backup | purge | polar-check | sweep-pending | notice-mail | store-check) ;;
-  *) echo "report.sh: unknown job '$job' (backup, purge, polar-check, sweep-pending, notice-mail or store-check)" >&2; exit 2 ;;
+  backup | purge | polar-check | sweep-pending | notice-mail | store-check | ai-check | stopped-books) ;;
+  *) echo "report.sh: unknown job '$job' (backup, purge, polar-check, sweep-pending, notice-mail, store-check, ai-check or stopped-books)" >&2; exit 2 ;;
 esac
 
 env_file="$(cd "$(dirname "$0")" && pwd)/.env"
@@ -88,6 +90,14 @@ else
       line=$(grep -Eo 'checked [0-9]+, changed [0-9]+, failed [0-9]+' "$work/output" | tail -n 1)
       [ -n "$line" ] || line=$(grep -Eo "refused: [A-Za-z0-9_ .()-]{1,200}" "$work/output" | tail -n 1)
       [ -n "$line" ] && reason="the app stores check: $line" ;;
+    ai-check)
+      # ai_check.py's one line (which account, and what is wrong), or its refusal of a setting.
+      line=$(grep -E '^(writer \([a-z-]+\)|refused): ' "$work/output" | tail -n 1)
+      [ -n "$line" ] && reason=$line ;;
+    stopped-books)
+      # stopped_books.py's one line: how many, and the notes account's own random ids.
+      line=$(grep -E '^stopped books: ' "$work/output" | tail -n 1)
+      [ -n "$line" ] && reason=$line ;;
   esac
 fi
 reason=$(printf '%s' "$reason" | tr -c '[:print:]' ' ' | cut -c 1-300)

@@ -45,6 +45,7 @@ from app.hosted.companion.memory import HostedBookStore
 from app.hosted.companion.source import HostedBookSource, SourceParseCache
 from app.hosted.companion.store import HostedCompanionCatalog
 from app.hosted.jobs import JobIdempotencyError, PostgresWorkerRepository
+from app.hosted import stopped_books
 from app.hosted.purge import owner_tables
 from app.hosted.tenant.grants import TENANT_TABLE_PRIVILEGES
 from app.hosted.tenant.models import OwnerId
@@ -706,11 +707,12 @@ def test_two_readers_failed_runs_of_one_chapter_count_once_for_the_edition(
 
 
 def test_three_unremembered_in_a_row_stop_the_edition_for_every_reader(
-        memory_app, readers, database, worker_dsn, monkeypatch):
+        memory_app, readers, database, worker_dsn, monkeypatch, capsys):
     """ADR 0044 section 3: "A stopped edition stays stopped for every reader". Two readers of the
     long lamp book, the review rejecting chapters 2, 3 and 4. The break it catches: the stop
     counted per reader (a second reader paying for chapters 2 to 4 again, or carrying the
-    edition on past the stop), or a chapter paid for more than twice in all."""
+    edition on past the stop), or a chapter paid for more than twice in all. The owner's daily
+    check (``app.hosted.stopped_books``) names the edition once, while a reader has the book."""
     _client, _tokens, app = memory_app
     extraction = extraction_client()
     writer = Writer(extraction, monkeypatch, reject={2, 3, 4})
@@ -724,6 +726,12 @@ def test_three_unremembered_in_a_row_stop_the_edition_for_every_reader(
                             tpage(1, 1, 2)).status_code == 200
     a.mark(book_a, list(range(1, 9)))
     b.mark(book_b, list(range(1, 9)))
+    monkeypatch.setenv("HOSTED_WORKER_DSN", worker_dsn)
+
+    def daily_check():
+        return stopped_books.main(), capsys.readouterr().out
+
+    assert daily_check() == (0, "stopped books: 0\n")
     work = worker(app, extraction, worker_dsn)
     drain(work, 60)
     edition = edition_of(database, a.owner, book_a)
@@ -742,6 +750,16 @@ def test_three_unremembered_in_a_row_stop_the_edition_for_every_reader(
         StoryMemoryQueue(app.state.companion_dsn, OwnerId(someone.owner)).ensure(book)
     drain(work, 60)
     assert writer.calls == calls and len(built_in(database, edition)) == 4
+    assert daily_check() == (1, f"stopped books: 1 ({edition[1]})\n")
+    for kind, stopped in (("body", 0), ("unremembered", 1)):   # only three in a row are a stop
+        with psycopg.connect(database) as conn:
+            conn.execute("UPDATE chapters SET kind=%s WHERE book_id=%s AND revealed_at=3",
+                         (kind, edition[1]))
+        assert daily_check()[0] == stopped
+    a.call("DELETE", f"/api/books/{book_a}")
+    assert daily_check()[0] == 1
+    b.call("DELETE", f"/api/books/{book_b}")
+    assert daily_check() == (0, "stopped books: 0\n")
 
 
 # ---- 7: when the build slot frees after a lease expires -----------------------------------------

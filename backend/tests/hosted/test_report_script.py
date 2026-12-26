@@ -140,6 +140,20 @@ def test_the_check_of_the_app_stores_reports_its_count_line_or_the_setting_refus
         {"path": "/report/store-check/ok", "auth": f"Bearer {TOKEN}", "body": ""}]
 
 
+def test_the_ai_check_and_the_stopped_books_report_their_one_line(tmp_path, watcher):
+    script = setup(tmp_path, watcher.url)
+    lines = {"ai-check": "writer (openai-compatible): no credit left; checker (typesafe): answers",
+             "stopped-books": "stopped books: 1 (0f3c)"}
+    for job, line in lines.items():
+        assert run(script, job, f"echo '{line}'; exit 1").returncode == 1
+    assert run(script, "ai-check", "echo 'refused: hosted mode requires JEV_ENABLED' >&2; exit 2"
+               ).returncode == 2
+    assert [(report["path"], report["body"]) for report in watcher.reports] == [
+        ("/report/ai-check/fail", lines["ai-check"]),
+        ("/report/stopped-books/fail", lines["stopped-books"]),
+        ("/report/ai-check/fail", "refused: hosted mode requires JEV_ENABLED")]
+
+
 def test_a_held_account_is_a_failure_that_names_polar(tmp_path, watcher):
     script = setup(tmp_path, watcher.url)
     done = run(script, "purge",
