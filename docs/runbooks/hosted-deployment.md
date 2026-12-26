@@ -129,23 +129,25 @@ at any time: it never changes a value that is already there.
    The first build takes several minutes. `--wait` returns when everything is healthy. This
    starts only Mothli's own containers (the project is called `mothli`); nothing else on the
    server is touched.
-7. Put Mothli's seven scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
+7. Put Mothli's nine scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
    4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
    Polar at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
-   10 minutes (step 4l), the hourly check of plans bought in the apps at :45 (step 4m), and the
-   hourly totals for your dashboard at :50 (step 6c; it does nothing until you set it up):
+   10 minutes (step 4l), the hourly check of plans bought in the apps at :45 (step 4m), the check
+   that the AI answers every three hours at :05 and the daily check for books whose notes have
+   stopped at 05:20 (both step 6a), and the hourly totals for your dashboard at :50 (step 6c; it
+   does nothing until you set it up):
    ```
    deploy/setup.sh cron
    ```
-   It adds seven lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
-   every other line of the crontab alone. Running it again replaces those seven and nothing else.
+   It adds nine lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
+   every other line of the crontab alone. Running it again replaces those nine and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
    `BACKUP FAILED while checking the backup key` every night, and until Polar's API key is in
    (step 4c), `deploy/backups/polar-check.log` says `POLAR_API_KEY and HOSTED_BILLING_DSN are
    required` every hour, and until a store is switched on (step 4m),
    `deploy/backups/store-check.log` says `checked 0, changed 0, failed 0 (no store is switched
-   on)`. All are expected then and change nothing. Each of the first six lines runs its job
+   on)`. All are expected then and change nothing. Each of the first eight lines runs its job
    through `deploy/report.sh`, which leaves the job and its log as they are and, once the alerts
    are set up (step 6a, after the first backup works), emails you when a job fails or goes quiet.
 8. Check it (step 6 below), then open `https://YOURDOMAIN` and sign in.
@@ -1716,16 +1718,21 @@ domain's Email Routing when:
   minutes) and the hourly check of the app stores tell it how they went; a failure emails you
   at once, again at most every 6
   hours while it keeps failing, and once when it works again;
-- **a job went quiet**: no word from the backup or the erasing for 26 hours, from the Polar
-  check, the sweep or the check of the app stores for 3 hours, or from the notice email for an
-  hour: once a day until it reports again (the job did not run, or the server cannot reach the
-  watcher).
+- **the AI is not answering**: every three hours the server asks the writer and the checker one
+  small question each ("When the AI is not answering" below);
+- **a book's story notes have stopped**: looked for once a day (05:20). You get one email, another
+  when a further book stops, and otherwise a reminder once a week ("When a book's notes have
+  stopped" below);
+- **a job went quiet**: no word from the backup, the erasing or the stopped-books check for 26
+  hours, from the AI check for 7 hours, from the Polar check, the sweep or the check of the app
+  stores for 3 hours, or from the notice email for an hour: once a day until it reports again (the
+  job did not run, or the server cannot reach the watcher).
 
 Each email says what happened and when, the first command to type, and the step of this runbook
 to read. It is quiet until it has something to watch: the site until it has answered `ready` once,
 each job until it has reported a success once. It costs nothing on Cloudflare's free plan.
 
-The jobs report through `deploy/report.sh`: the first six crontab lines of step 2.7 run each job
+The jobs report through `deploy/report.sh`: the first eight crontab lines of step 2.7 run each job
 through it. It runs the job exactly as before, its output still going to the job's log, and then
 tells the watcher `ok` or `fail` with one short line (for example the backup's
 `BACKUP FAILED while ...` words; never anything of a reader). If the watcher cannot be reached,
@@ -1790,6 +1797,50 @@ Node.js and a bash terminal: on Windows, Git Bash), in the Mothli folder.
    again". This counts as the backup's first success, so from now on a night without a backup
    report emails you. Nothing came? Check the spam folder, then run `deploy/setup.sh check`;
    `report.sh` says `could not tell the watcher` when it cannot reach it.
+
+**On a server set up before the AI check and the stopped-books check**: redeploy the watcher first
+(sign in as in step 1 above, then step 2) so it knows the new jobs, then update the server (section
+3) and run `deploy/setup.sh cron` again.
+
+An email that `the AI check failed` or `the stopped-books check failed` means the check itself could
+not run (an update was under way, say) and tells you nothing about the AI or the books. Look at its
+log after the next run (three hours later, or the next morning): the last line should be a result.
+
+**When the AI is not answering.** The email's "What it said" names the account: `writer` writes
+the replies and the notes (OpenAI, unless you chose Anthropic), `checker` is TypeSafe. While
+either is out, readers get no replies, though the site itself is up.
+
+- `no credit left`: add credit on that provider's billing page. Nothing to restart: replies work
+  again at once, and notes that were not written are asked for again as readers read on.
+- `the key is refused`: make a new key at the provider, put it in with `deploy/setup.sh set
+  OPENAI_API_KEY --replace` (or `TYPESAFE_API_KEY`, `ANTHROPIC_API_KEY`), then
+  `docker compose -f deploy/compose.yaml up -d`.
+- `no usable answer (...)`: it was asked three times over about a minute and a half. `network`:
+  the server could not reach it. Otherwise look at the provider's billing page first (an Anthropic
+  account with no credit shows up here too), then at its status page (OpenAI's is
+  status.openai.com). Wait for the next check, or ask now:
+  `docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.ai_check`.
+
+The questions are real calls, because the free ones still answer for an account with no credit.
+They hold no book text and nothing of a reader, cost at most about a third of a dollar a month, and
+are not in the spend records (`cost_ledger`).
+
+**When a book's notes have stopped.** Three chapters in a row could not be written, so Mothli
+makes no more notes for that file, for any reader (ADR 0044 section 3). Its readers keep the book
+and the chat; people and events after the stop are missing. The email holds the id of the file's
+notes, never a title or a reader. To see what went wrong with each chapter, with that id:
+
+```
+docker compose -f deploy/compose.yaml exec -T db psql -U postgres -d mothli -c \
+  "SELECT payload_metadata->>'chapter' AS chapter, sanitized_error->>'code' AS reason, completed_at FROM jobs WHERE payload_metadata->>'edition'='<id>' AND state='failed' ORDER BY completed_at"
+```
+
+`grounding_rejected` means the review refused the notes, `invalid_model_output` that the writer's
+answer could not be used, `too_many_unremembered` is the stop itself. A chapter with no row reached
+its spending cap (section 4p), or the account whose reading asked for it has been erased. Nothing
+starts a stopped file again yet: that needs a change to the code, so pass the id and the reasons
+on. The email that `the stopped-books check works again` means no reader has a stopped book any
+more.
 
 **Turning one watch off** (for example the Polar check before Polar is set up): the watcher's
 setting `JOBS_OFF`, the jobs not to watch separated by commas, as in step 4. To stop everything,

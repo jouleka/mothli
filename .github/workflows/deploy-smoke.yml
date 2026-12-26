@@ -181,6 +181,11 @@ jobs:
           cat polar.txt
           test "$code" = 2
           grep -q "POLAR_API_KEY and HOSTED_BILLING_DSN are required" polar.txt
+          # The two AI alerts: no key is set, so nothing is asked, and no book has stopped.
+          deploy/report.sh ai-check -- docker compose exec -T web python -m app.hosted.ai_check | tee ai.txt
+          grep -q '^no AI key is set: nothing to check$' ai.txt
+          deploy/report.sh stopped-books -- docker compose run --rm --no-deps -T worker python -m app.hosted.stopped_books | tee stopped.txt
+          grep -q '^stopped books: 0$' stopped.txt
 
       - name: The backup key and a backup up to the upload
         run: |

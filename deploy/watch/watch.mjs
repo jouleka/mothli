@@ -72,6 +72,30 @@ export const JOBS = {
     look: "cd ~/mothli && tail -n 5 deploy/backups/store-check.log",
     read: 'step 4m, "The regular check of the stores"',
   },
+  // Every three hours, one small real question to each AI account. Out of credit, readers get no
+  // replies while the site itself stays "ready". Emails at once for an account its last email did
+  // not name.
+  "ai-check": {
+    silentAfter: 7 * HOUR,
+    names: /(writer|checker) \([a-z-]+\): (?!answers)/g,
+    what: "the AI check",
+    itself: "the AI check",
+    found: [/^writer \(/, "the AI is not answering"],
+    look: "cd ~/mothli && tail -n 5 deploy/backups/ai-check.log",
+    read: 'step 6a, "When the AI is not answering"',
+  },
+  // A stopped book stays stopped until someone looks, so this one emails when it names a book its
+  // last email did not, and otherwise once a week.
+  "stopped-books": {
+    silentAfter: 26 * HOUR,
+    mailEvery: 7 * DAY,
+    names: /[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}/g,
+    what: "the stopped-books check",
+    itself: "the stopped-books check",
+    found: [/^stopped books: /, "a book's story notes have stopped"],
+    look: "cd ~/mothli && tail -n 5 deploy/backups/stopped-books.log",
+    read: 'step 6a, "When a book\'s notes have stopped"',
+  },
 };
 
 // ---- Plain words for times -----------------------------------------------------------------------
@@ -159,22 +183,31 @@ export function decideReport(job, old, outcome, reason, now) {
     return { next, mail, unsent: next };
   }
   const failSince = before.failing ? before.failSince : now;
-  const mailNow = !before.failMailedAt || now - before.failMailedAt >= FAIL_MAIL_EVERY;
+  const names = (said) => (info.names && said?.match(info.names)) || [];
+  const mailed = names(before.mailedReason);
+  const mailNow = !before.failMailedAt ||
+    now - before.failMailedAt >= (info.mailEvery ?? FAIL_MAIL_EVERY) ||
+    names(reason).some((name) => !mailed.includes(name));
   const next = {
     lastOk: before.lastOk ?? null,
     lastReport: now,
     failing: true,
     failSince,
     failMailedAt: mailNow ? now : before.failMailedAt,
+    ...(info.names && { mailedReason: mailNow ? reason : before.mailedReason }),
   };
   const mail = mailNow ? failMail(job, reason, failSince, now) : null;
-  return { next, mail, unsent: { ...next, failMailedAt: before.failMailedAt ?? null } };
+  const unsent = { ...next, failMailedAt: before.failMailedAt ?? null };
+  if (info.names) unsent.mailedReason = before.mailedReason;
+  return { next, mail, unsent };
 }
 
 function failMail(job, reason, failSince, now) {
   const info = JOBS[job];
+  // What the check found, or, when it could not look (its container was down, say), that it failed.
+  const failed = info.found?.[0].test(reason) ? info.found[1] : `${info.what} failed`;
   const lines = [
-    `${capital(info.what)} failed: the server reported it at ${when(now)}.`,
+    `${capital(failed)}: the server reported it at ${when(now)}.`,
   ];
   if (failSince !== now) lines.push(`It has been failing since ${sinceLine(failSince, now)}.`);
   if (reason) lines.push(`What it said: ${reason}`);
@@ -185,12 +218,13 @@ function failMail(job, reason, failSince, now) {
     "",
     `Then read the runbook (docs/runbooks/hosted-deployment.md), ${info.read}.`,
     "",
-    "You will get this again at most every 6 hours while it keeps failing, and one email when " +
-      "it works again.",
+    `You will get this again at most every ${howLong(info.mailEvery ?? FAIL_MAIL_EVERY)} while it ` +
+      `keeps failing${info.names ? ", sooner if it names something new" : ""}, and one ` +
+      "email when it works again.",
   );
   const subject = job === "purge" && /polar/i.test(reason || "")
     ? "Mothli: a deleted account is waiting on Polar"
-    : `Mothli: ${info.what} failed`;
+    : `Mothli: ${failed}`;
   return { subject, text: lines.join("\n") };
 }
 
