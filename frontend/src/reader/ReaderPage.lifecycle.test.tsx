@@ -67,6 +67,7 @@ import { ReaderPage } from "./ReaderPage";
 import { ApiError } from "../api";
 import { activeOfflineOwner, BOOK_GONE_EVENT, BOOK_REMOVED_KEY, pendingPosition } from "../pwa/offline";
 import { readSavedReplies, writeSavedReplies } from "./companionNotes";
+import { noteAiConsentGiven, noteAiConsentRequired, setAiConsent } from "../ui/aiConsent";
 import { firstNotes, noteFirst } from "../ui/firstSession";
 import { setMothliStanding } from "../ui/mothliStanding";
 
@@ -152,6 +153,21 @@ beforeEach(() => {
 afterEach(() => vi.unstubAllGlobals());
 
 describe("reader startup and search boundaries", () => {
+  // Catches: a new book opening on its front matter, or its first chapter held as a leap while the
+  // server's read map is not known.
+  test("a new book opens on its first chapter and keeps the place there", async () => {
+    const book = await mocks.manifest();
+    mocks.manifest.mockResolvedValue({ ...book, atoms: book.atoms.map((one: object, index: number) => (
+      { ...one, content_number: index === 2 ? 1 : null })) });
+    mocks.position.mockResolvedValue({ bookmark: 0, cfi: null, position_epoch: 0 });
+    render(<ReaderPage bookId="b" onBack={() => {}} />);
+    await waitFor(() => expect(mocks.goTo).toHaveBeenCalledWith(book.atoms[2].href));
+    act(() => document.querySelector("foliate-view")!.dispatchEvent(new CustomEvent("relocate", {
+      detail: { cfi: "2:start", section: { current: 2 } },
+    })));
+    await waitFor(() => expect(mocks.putPosition).toHaveBeenCalled());
+  });
+
   test("an immediate conversation confirms the jump's position before its page source", async () => {
     const gate = deferred();
     let positionCommitted = false;
@@ -1175,6 +1191,41 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     render(<ReaderPage bookId="b" onBack={() => {}} hosted arrive="cast" />);
     expect(await screen.findByRole("button", { name: "Cast", pressed: true })).toBeTruthy();
   });
+
+  // Catches: a reader who was never asked about AI companies hearing nothing of the free taste, or
+  // one who said no being asked again.
+  test("a reader who has not answered the notice is offered who’s who, and answers it first", async () => {
+    const usual = "That’s Chapter 2 done!", ask = "That’s Chapter 2 read. Shall I show you who’s who so far?";
+    const taste = vi.fn(async () => {                   // the server's 403, as api.ts notes it
+      noteAiConsentRequired();
+      throw new Error("ai_consent_required");
+    });
+    Object.assign(extra, { taste, aiConsent: async () => ({ required_version: 1, current: null, processors: [] }) });
+    setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
+    try {
+      await finishChapterTwo();
+      expect(await screen.findByText(ask)).toBeTruthy();
+      fireEvent.click(screen.getByRole("button", { name: "See who’s who, free" }));
+      expect(await screen.findByRole("button", { name: "Agree" })).toBeTruthy();
+      cleanup();
+      await finishChapterTwo();                         // once, until they answer
+      expect(await screen.findByText(usual)).toBeTruthy();
+      cleanup();
+      noteAiConsentGiven();                             // and once more when it can be had
+      taste.mockResolvedValue({ status: "open", book_id: null, through: null } as never);
+      await finishChapterTwo();
+      expect(await screen.findByText(ask)).toBeTruthy();
+      cleanup();
+      localStorage.clear();
+      setAiConsent({ decision: "declined" });
+      await finishChapterTwo();
+      expect(await screen.findByText(usual)).toBeTruthy();
+      expect(taste).toHaveBeenCalledTimes(2);
+    } finally {
+      delete extra.aiConsent;
+      setAiConsent(null);
+    }
+  }, 15_000);
 
   // Catches: the offer used up by a reader who had left, made twice, made past the free chapters,
   // or keeping the usual note back while the server is slow.

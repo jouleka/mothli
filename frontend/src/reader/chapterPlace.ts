@@ -5,6 +5,7 @@
  * an index) has none, and no chapter number is shown for it. A manifest from a server that did
  * not number chapters counts every piece, as the app always did. */
 import type { Atom } from "../api";
+import { chapterSaid } from "../companion/lines";
 
 const numbered = (atoms: Atom[]) => atoms.some((atom) => atom.content_number !== undefined);
 
@@ -55,7 +56,7 @@ export function finishedNoteFor(atoms: Atom[], previous: number | null, bookmark
   if (piece?.content_role && piece.content_role !== "content") return null;
   const number = chapterNumber(atoms, bookmark - 1);
   if (number == null) return null;
-  return { chapter: bookmark, title: piece?.title?.trim() || `${unit} ${number}` };
+  return { chapter: bookmark, title: chapterSaid(piece?.title?.trim() ?? "") || `${unit} ${number}` };
 }
 
 /** Local full-text search reads whole chapters. The progress counter can include a

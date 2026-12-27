@@ -30,7 +30,7 @@ import { applyReaderPreferences, bindReaderMotion, type ReaderPreferences } from
 import type { FoliateTTS } from "../tts";
 import type { KeyValueStore, OpeningStage, PendingJump, PickedText, ReaderUi } from "./ports";
 import { applyRelocation, type PageAnchors } from "./applyRelocation";
-import type { ResumeTarget } from "./placing";
+import { firstChapter, type ResumeTarget } from "./placing";
 import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
 import { watchSelection, type SelectionReading } from "./selectionWatch";
 import { sectionIsRtl, touchGestures, type SnapRenderer } from "./touchCancel";
@@ -309,6 +309,8 @@ export class ReaderEngine {
     // A swipe the system takes over snaps back to its page (touchCancel.ts): on every section and,
     // once the book is open, on the paginator itself.
     let shownDoc: Document | null = null;
+    // Where front matter shares the first chapter's file, that chapter starts a page of its own.
+    const [firstFile, firstId] = (m.atoms[firstChapter(m.atoms)]?.href ?? "").split("#");
     const gestures = touchGestures(() => view.renderer as unknown as SnapRenderer, () => sectionIsRtl(shownDoc));
     const watchTouches = gestures.watch;
     view.addEventListener("load", (event) => {
@@ -316,6 +318,8 @@ export class ReaderEngine {
         event as CustomEvent<{ doc: Document; index: number }>
       ).detail;
       shownDoc = doc;
+      if (firstId && normalizeHref(bookSections[index]?.id ?? "") === normalizeHref(firstFile))
+        doc.getElementById(firstId)?.style.setProperty("break-before", "column");
       watchTouches(doc);
       doc.addEventListener("pointerdown", () => {
         if (!dead()) reportReaderPagePress(view);

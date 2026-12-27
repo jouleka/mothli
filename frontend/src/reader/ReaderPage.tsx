@@ -24,9 +24,11 @@ import { MothCorner, WelcomeBackCard, type CornerNote } from "./MothMoments";
 import { crossedMilestone, milestoneLine, readingStreak, recordReadingDay, streakName, unlockCast } from "../journey/journey";
 import { useCycle } from "../ui/useCycle";
 import { Moth } from "../ui/Moth";
+import { aiConsentNeed } from "../ui/aiConsent";
 import { mothliClosed, mothliStanding, useMothliClosed, useMothliStanding, useTaste } from "../ui/mothliStanding";
 import { firstNotes, namesOnPage, noteFirst, useFirstNotes } from "../ui/firstSession";
 import { DOUBLE_CLICK_A_WORD, HOLD_A_WORD, TASTE_DOOR, tasteAsk } from "../companion/lines";
+import { mayOfferTaste, tasteNote } from "../companion/standing";
 import { canLookUp } from "./dictionary";
 import { finishedTheBook, leaveBookEndNote } from "./bookEndNote";
 import "./reader.css";
@@ -628,17 +630,20 @@ export function ReaderPage({
     };
     // Once in a book, at the end of one of the free taste's chapters, while the server says it can
     // be had here (ADR 0069): who's who, in place of the usual note. Asked only of a reader who has
-    // not chosen a book yet; the choice itself is made in the cast, never here.
-    if (taste === "offer" && !firstNotes().has(`taste:${bookId}`) &&
-        chaptersFinished(manifest.atoms, bookmark) <= TASTE_CHAPTERS) {
-      const asked = api.taste(bookId).then((found) => found.status === "open" && !found.book_id, () => false);
+    // not chosen a book yet; the choice itself is made in the cast, never here. The server answers
+    // nobody who has not answered the notice about AI companies: they are offered it all the same.
+    const offered = () => mayOfferTaste(mothliStanding(), aiConsentNeed(), bookId) &&
+      !firstNotes().has(tasteNote(aiConsentNeed(), bookId));
+    if (offered() && chaptersFinished(manifest.atoms, bookmark) <= TASTE_CHAPTERS) {
+      const asked = aiConsentNeed() ? Promise.resolve(true) : api.taste(bookId)
+        .then((found) => found.status === "open" && !found.book_id, () => aiConsentNeed() === "asked");
       const late = new Promise<boolean>((resolve) => window.setTimeout(resolve, TASTE_WAIT_MS, false));
       void Promise.race([asked, late]).then((open) => {
         // Another chapter was finished while the server thought: the note is that one's.
         if (!here.current || readingState.lastSeenBookmark !== bookmark) return;
         // Asked, or a book chosen, meanwhile.
-        if (!open || firstNotes().has(`taste:${bookId}`) || mothliStanding()?.taste?.book_id !== null) return pushNote(done);
-        noteFirst(`taste:${bookId}`);
+        if (!open || !offered()) return pushNote(done);
+        noteFirst(tasteNote(aiConsentNeed(), bookId));
         pushNote({ id: noteId, text: tasteAsk(chapterTitle), action: { label: TASTE_DOOR, run: () => {
           dismissNote(noteId);
           openConversation(null, null, "people");

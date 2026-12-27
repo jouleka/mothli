@@ -85,6 +85,14 @@ describe("resumeTarget (placing)", () => {
     expect(resumeTarget({ cfi: null, bookmark: 0 }, false, book, "file-driven", sectionAtom, sections)).toEqual({ goTo: 0 });
     expect(resumeTarget({ cfi: null, bookmark: 1 }, false, book, "file-driven", sectionAtom, sections)).toEqual({ goTo: 0 });
   });
+  // Catches: a free-library book opening on the library's notice and the contents list.
+  test("a new book opens on the first of its own chapters, where the server numbers them", () => {
+    const book = atoms(["cover.xhtml", "notice.xhtml", "c1.xhtml#start"]).map((one, index) => ({ ...one, content_number: index === 2 ? 1 : null }));
+    const open = (saved: { cfi: string | null; bookmark: number }) =>
+      resumeTarget(saved, false, book, "file-driven", [0, 1, 2], ["cover.xhtml", "notice.xhtml", "c1.xhtml"]);
+    expect(open({ cfi: null, bookmark: 0 })).toEqual({ goTo: "c1.xhtml#start" });
+    expect(open({ cfi: "epubcfi(/6/2!/4)", bookmark: 0 })).toEqual({ exact: "epubcfi(/6/2!/4)" }); // turned back to the cover
+  });
   test("anchor-driven books find the chapter's file by its href", () => {
     const book = atoms(["text.xhtml#c1", "text.xhtml#c2", "text.xhtml#c3"]);
     expect(resumeTarget({ cfi: null, bookmark: 2 }, false, book, "anchor-driven", [-1, 0], ["cover.xhtml", "text.xhtml"]))

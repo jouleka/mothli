@@ -4,12 +4,12 @@
 import type { KeyValueStore, Owner } from "./ports";
 import type { MothliStanding } from "./standing";
 
-/** Free-library books (Project Gutenberg's numbers), in English, each small and quick to fetch. The
- * first names the most people in its first three chapters, which are the free taste. */
+/** Free-library books (Project Gutenberg's numbers), in English, each small and quick to fetch,
+ * the shortest first chapter first: the free taste begins once it is finished. */
 export const FIRST_BOOKS = [
-  { id: "1661", title: "Sherlock Holmes", author: "Arthur Conan Doyle" },
+  { id: "1342", title: "Pride and Prejudice", author: "Jane Austen" },
   { id: "84", title: "Frankenstein", author: "Mary Shelley" },
-  { id: "345", title: "Dracula", author: "Bram Stoker" },
+  { id: "1661", title: "Sherlock Holmes", author: "Arthur Conan Doyle" },
 ] as const;
 
 /** Things to try, in their order on Home. */
@@ -18,7 +18,7 @@ export type Deed = (typeof DEEDS)[number];
 
 /** `began`: their shelf was seen empty here, so this is a new reader. `chapter`: they finished a
  * book's first chapter. `castLine`: the line under the cast was shown. `hidden`: they hid Things to
- * try. `taste:<book>`: asked there about the free taste. */
+ * try. `taste:<book>`: asked there about the free taste (`tasteNote`). */
 export type FirstNote = "began" | "chapter" | "castLine" | "hidden" | `taste:${string}` | `done:${Deed}`;
 
 export type FirstSession = {
