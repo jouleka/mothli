@@ -99,7 +99,7 @@ def test_without_its_settings_it_does_nothing(tmp_path: Path, monkeypatch) -> No
 def test_a_first_chapter_and_a_free_look_are_counted_once_a_reader(
         database: str, reading_app, readers: dict) -> None:
     """Reader a finished two chapters, the first yesterday. Reader b finished none: a dedication
-    read, half a chapter read, and a chapter only marked as read."""
+    read, three quarters of a chapter read, and a chapter only marked as read."""
     client, tokens, _app = reading_app
     a, b = (Reader(client, tokens, label, readers[label]) for label in "ab")
     lamps = read_map_gate.upload(client, tokens, "a", read_map_gate.lamp_book())
@@ -111,7 +111,7 @@ def test_a_first_chapter_and_a_free_look_are_counted_once_a_reader(
          for n, title, last in ((1, "To a friend", 20), (2, "Part 2", 60), (3, "Part 3", 60))],
         title="The Dedicated Lamp Book"))
     b.read(dedicated, 1, 1, 20)
-    b.read(dedicated, 2, 1, 30)
+    b.read(dedicated, 2, 1, 45)
     b.mark(dedicated, [3])
     with psycopg.connect(database) as conn:
         for owner in readers.values():

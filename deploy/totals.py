@@ -20,8 +20,8 @@ CLIENTS = ("web", "ios", "android")
 COMPOSE = os.environ.get("MOTHLI_COMPOSE", "docker compose -f deploy/compose.yaml").split()
 
 # Each reader who has read a chapter, once: the first day one was finished. Finished is most of its
-# text read here, not marked as read. Under 1,000 characters is a dedication or a title page. Only
-# the last time a chapter was read is stored, so reading it again can move the day.
+# text read here, not marked as read. Under 1,000 characters is usually a dedication or a title page.
+# Only the last time a chapter was read is stored, so reading it again can move the day.
 FIRST_CHAPTERS = (
     "(SELECT owner_id, min(read_at) AS finished_at FROM ("
     "SELECT r.owner_id, max(r.updated_at) AS read_at FROM read_ranges r "

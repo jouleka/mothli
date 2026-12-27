@@ -1880,10 +1880,12 @@ not counted. "Readers active" is known for today only, so it starts on the day y
 the rest go ten days back.
 
 A first chapter is finished once 80% of its text was read in Mothli; a chapter marked as read, and
-a piece under 1,000 characters (a dedication, a title page), don't count. Each reader counts once,
-but the day can be off: the database keeps only the last time a chapter was read, so a reader who
-goes back to the only chapter they finished moves to the later day, and if that is more than ten
-days on, both days keep them. Removing the book, or reading it fresh, forgets the chapter.
+a piece under 1,000 characters (usually a dedication or a title page), don't count. The day is
+approximate. The database keeps only the last time each chapter was read, and a reader counts on the
+earliest of those days, so reading a chapter's last pages later, or going back to it, can move them
+to a later day. Days older than the ten resent are no longer corrected: a reader who moves after
+that is on both. Removing the book, or reading it fresh, forgets its chapters, so the next one they
+finish counts as their first.
 
 It sends nothing until `deploy/.env` has `MOTHLI_TOTALS_URL` (an address that takes
 `{"metrics": [{"day", "section", "name", "segment", "value", "position"}]}` by POST with a bearer
