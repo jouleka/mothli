@@ -143,7 +143,7 @@ export function wordsOf(node: unknown): number {
   if (Array.isArray(node)) return node.reduce((sum: number, child) => sum + wordsOf(child), 0);
   if (isValidElement(node)) {
     const props = node.props as Record<string, unknown>;
-    return Object.entries(props).reduce((sum, [key, value]) => (key === "className" || key === "href" ? sum : sum + wordsOf(value)), 0);
+    return Object.entries(props).reduce((sum, [key, value]) => (key === "className" || key === "href" || key === "data-books" || key === "data-days" ? sum : sum + wordsOf(value)), 0);
   }
   return 0;
 }

@@ -38,6 +38,7 @@ import { PLAN_CARD, READING_PLAN } from "./ReadingPlan";
 import { EDITIONS, PLANS, PLANS_DATE, planPath, planTitle, planDescription } from "../library/editions";
 import { EditionPage, PlansIndex, PLAN_CRUMBS, crumbsOfPlan, openEdition } from "../library/EditionPages";
 import { FINDER } from "./ClassicFinder";
+import { WAR_AND_PEACE, WAR_CARD } from "./WarAndPeace";
 import { CHARACTERS } from "./Characters";
 import { COMPARISONS } from "./compare";
 import { APPS } from "./Apps";
@@ -48,7 +49,7 @@ import {
   PATH_PATTERN, SECTION_DESCRIPTIONS, SECTION_PATHS, SECTION_SEARCH_TITLES, SECTION_TITLES, type Guide, type Section,
 } from "./model";
 
-export const GUIDES: Guide[] = [...FEATURE_GUIDES, APPS, READING_PLAN, FINDER, ...CHARACTERS, ...COMPARISONS];
+export const GUIDES: Guide[] = [...FEATURE_GUIDES, APPS, READING_PLAN, WAR_AND_PEACE, FINDER, ...CHARACTERS, ...COMPARISONS];
 const SECTIONS: Section[] = ["guides", "compare"];
 
 const ROOT = '<div id="root"></div>';
@@ -111,7 +112,7 @@ export function guideFiles(shell: string): Record<string, string> {
   checkGuides();
   const files: Record<string, string> = {};
   for (const guide of GUIDES) {
-    const card = guide === READING_PLAN ? PLAN_CARD : undefined;
+    const card = guide === READING_PLAN ? PLAN_CARD : guide === WAR_AND_PEACE ? WAR_CARD : undefined;
     const shown = guide.searchTitle ?? guide.title;
     const title = /\bMothli\b/.test(shown) ? shown : `${shown} · Mothli`;
     files[`${guide.path.slice(1)}.html`] = staticDocument(shell, {
@@ -123,6 +124,7 @@ export function guideFiles(shell: string): Record<string, string> {
       card,
       scripts: guide === READING_PLAN ? ["/site-guides.js", "/site-plan.js"]
         : guide === FINDER ? ["/site-guides.js", "/site-finder.js"]
+        : guide === WAR_AND_PEACE ? ["/site-guides.js", "/site-chapters.js"]
         : CHARACTERS.includes(guide) ? ["/site-guides.js", "/site-card.js"] : ["/site-guides.js"],
       structured: guideStructuredData({
         path: guide.path, title: guide.title, description: guide.description, updated: guide.updated,

@@ -356,6 +356,7 @@ export function BookPage({ book, books }: { book: Book; books: Book[] }) {
               {facts.map((fact) => <li key={fact}>{fact}</li>)}
             </ul>
             <p className="lb-promise">{promise(book)}</p>
+            {book.note && <p className="lb-smallprint">{book.note[0]} <a href={book.note[2]}>{book.note[1]}</a></p>}
             <ReadFree book={book} id="read">Read free in Mothli</ReadFree>
           </div>
         </header>

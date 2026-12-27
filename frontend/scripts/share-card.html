@@ -2,7 +2,8 @@
 <html lang="en">
 <meta charset="utf-8">
 <title>Mothli link preview</title>
-<!-- Render the two public link previews at 1200 x 630, 1x. Use #plan for reading-plan-card.png. -->
+<!-- Render the public link previews at 1200 x 630, 1x. Use #plan for reading-plan-card.png and, with
+     frontend/ served over HTTP, #war for war-and-peace-card.png. -->
 <style>
 @font-face{font-family:Title;src:url(../node_modules/@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-normal.woff2)}
 @font-face{font-family:Title;src:url(../node_modules/@fontsource-variable/cormorant-garamond/files/cormorant-garamond-latin-wght-italic.woff2);font-style:italic}
@@ -20,8 +21,28 @@ aside::before{content:"";display:block;position:absolute;top:-1px;right:48px;wid
 .note{transform:rotate(-5deg);font:570 48px/1.04 Pen;margin:141px 0 0 37px}
 svg{overflow:visible;display:block;margin:2px 0 0 21px}
 footer{position:absolute;bottom:43px;right:46px;color:#8e2334;font:italic 700 36px Title}
-#plan:not(:target),#plan:target+main{display:none}
+#plan:not(:target),#war:not(:target),:target~main{display:none}
+#war h1{margin:20px 0 4px;font-size:70px}
+#war p{max-width:none}
+#war canvas{display:block;margin:24px 0 0}
+#war footer{top:58px;bottom:auto}
 </style>
+<main id="war">
+  <header><img alt="" src="../public/mothli-icon.svg">Mothli</header>
+  <h1>War and Peace, one chapter a day</h1>
+  <p>365 chapters. See who you’ve met so far, and how long ago.</p>
+  <canvas width="982" height="200"></canvas>
+  <footer>mothli.com</footer>
+</main>
+<script type="module">
+  // The page's own picture for all 365 chapters, without the names.
+  const { people } = await (await fetch("../src/public/guides/war-and-peace.json")).json();
+  const ctx = document.querySelector("canvas").getContext("2d");
+  people.forEach(({ family, days }, row) => {
+    ctx.fillStyle = { r: "#c2334d", b: "#2a78d6", k: "#b87a00" }[family] ?? "#8a7e69";
+    for (const day of days) ctx.fillRect((day - 1) * 982 / 365, row * 200 / people.length, 2.3, 200 / people.length - 1);
+  });
+</script>
 <main id="plan">
   <header><img alt="" src="../public/mothli-icon.svg">Mothli</header>
   <h1>Free reading plan<br>calculator</h1>

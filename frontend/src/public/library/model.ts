@@ -52,6 +52,8 @@ export type Book = {
   slug: string;
   /** Search description for an editorially reviewed guide. */
   intro?: string;
+  /** A line under the page's promise, such as how this edition counts its chapters, and a link. */
+  note?: [text: string, link: string, href: string];
   readingQuestion?: string;
   /** Its place by Project Gutenberg downloads among the pages (1 is the most read). */
   rank: number;

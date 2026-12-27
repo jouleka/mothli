@@ -19,6 +19,7 @@ type Stop = {
 
 type Review = {
   description: string;
+  note?: Book["note"];
   stops: Record<number, Stop>;
 };
 
@@ -922,6 +923,311 @@ const reviews: Record<number, Review> = {
       54: { label: "Chapter LIV", people: { Elinor: "Mrs. Cadwallader’s first name." } },
     },
   },
+  2600: {
+    description: "War and Peace characters, chapter by chapter, without spoilers. Recaps and book club questions for all of Book One, to go with reading a chapter a day.",
+    note: ["This translation has 365 chapters, and many others have 361. If your Part One has 25 chapters, its Chapters 7 to 25 are X to XXVIII here.", "Read one a day in 2027", "/guides/war-and-peace-one-chapter-a-day"],
+    stops: {
+      1: {
+        label: "Book One, Chapter I",
+        recap: "It is July 1805 in St. Petersburg. Anna Pávlovna Schérer is giving a party, and Prince Vasíli Kurágin is the first guest to arrive. They talk about Buonaparte and war. Then she suggests a wife for his expensive son Anatole: Princess Mary Bolkónskaya, who is rich and unhappy at home.",
+        question: "Prince Vasíli calls his children “the bane of my life”. Do you believe him, or is he only making conversation?",
+        people: {
+          "Prince Vasíli": { role: "An important man at court. He is looking for a good post for his son, and for a rich wife for Anatole.", also: ["Prince Vasíli Kurágin"], line: "With these words she greeted Prince Vasíli Kurágin, a man of high rank and importance, who was the first to arrive at her reception." },
+          "Prince Vasíli Kurágin": null,
+          Anatole: "Prince Vasíli’s youngest son. He costs his father forty thousand rubles a year.",
+          "Anna Pávlovna": { role: "The hostess, a maid of honour to the Dowager Empress. She makes a point of being enthusiastic.", also: ["Anna Pávlovna Schérer", "Annette"] },
+          "Prince Bolkónski": { role: "Princess Mary’s father. He is rich, clever and hard to live with, according to Anna Pávlovna.", line: "He is the well-known Prince Bolkónski who had to retire from the army under the late Emperor, and was nicknamed ‘the King of Prussia.’ He is very clever but eccentric, and a bore." },
+          "Baron Funke": "He is in the running for a post in Vienna that Prince Vasíli wants for his own son.",
+          "Princess Mary Bolkónskaya": { role: "A rich man’s daughter, unhappy at home in the country. Anna Pávlovna thinks she would do for Anatole.", line: "“They say old maids have a mania for matchmaking, and though I don’t feel that weakness in myself as yet, I know a little person who is very unhappy with her father. She is a relation of yours, Princess Mary Bolkónskaya.”" },
+        },
+        add: [["Hippolyte", "Hippolyte is at least a quiet fool, but Anatole is an active one. That is the only difference between them.", "Anatole’s elder brother. Their father calls both of them fools, and Hippolyte the quiet one."]],
+      },
+      2: {
+        label: "Book One, Chapter II",
+        recap: "The drawing room fills up. Every guest has to be introduced to Anna Pávlovna’s old aunt, and nobody wants to be. The little princess has brought her needlework and charms the whole room. Then Pierre comes in, big and shy. The sight of him alarms his hostess, and he walks away from the aunt while she is still talking.",
+        question: "Pierre walks away from the aunt, then keeps his hostess talking when she wants to go. Is he rude, or does he just not know the rules?",
+        people: {
+          "Count Bezúkhov": "Pierre’s father, a great man in the days of Catherine the Great. He is dying in Moscow.",
+          "Monsieur Pierre": null, Annette: null,
+          Mortemart: { role: "A French viscount who has left his country. Anna Pávlovna is proud to have him at her party.", also: ["Vicomte de Mortemart"] },
+        },
+        add: [
+          ["Pierre", "But in spite of this lowest-grade greeting, a look of anxiety and fear, as at the sight of something too large and unsuited to the place, came over her face when she saw Pierre enter.", "Count Bezúkhov’s illegitimate son, just back from his education abroad. This is his first party in Russia.", "Monsieur Pierre"],
+          ["Lise", "“Soyez tranquille, Lise, you will always be prettier than anyone else,” replied Anna Pávlovna.", "Young Bolkónski’s wife, pretty, talkative and expecting a baby. Her husband is going to the war.", "the little princess", "Princess Bolkónskaya"],
+          ["Hélène", "Prince Vasíli’s daughter, the beautiful Hélène, came to take her father to the ambassador’s entertainment; she wore a ball dress and her badge as maid of honor.", "Prince Vasíli’s daughter. Everyone in Petersburg talks about how beautiful she is."],
+          ["Abbé Morio", "Anna Pávlovna in dismay detained him with the words: “Do you know the Abbé Morio? He is a most interesting man.”", "A guest with a scheme for perpetual peace. Pierre finds it interesting but doesn’t think it would work."],
+        ],
+      },
+      3: {
+        label: "Book One, Chapter III",
+        recap: "Anna Pávlovna serves up the vicomte and then the abbé to her guests, like special dishes. The vicomte tells a story about Bonaparte and the Duc d’Enghien, while Hélène sits and smiles. Pierre and the abbé start talking in earnest about peace in Europe, so Anna Pávlovna hurries over to stop them.",
+        question: "Anna Pávlovna minds that Pierre and the abbé are talking “too eagerly and too naturally”. What does she think a party is for?",
+        people: {
+          Bonaparte: { role: "Napoleon, the ruler of France. Anna Pávlovna calls him Antichrist, and her guests talk of little else.", also: ["Napoleon", "Buonaparte"] },
+          "Prince Hippolyte": { updates: "Hippolyte", role: "Prince Vasíli’s elder son. He looks like his beautiful sister, yet is very ugly. He hates ghost stories.", also: ["Hippolyte"], line: "“Because I hate ghost stories,” said Prince Hippolyte in a tone which showed that he only understood the meaning of his words after he had uttered them." },
+          "Mademoiselle George": "The Paris actress in the vicomte’s story. Both Bonaparte and the Duc d’Enghien visit her.",
+          "Princess Hélène": { updates: "Hélène", role: "Prince Vasíli’s beautiful daughter. She hardly needs to speak. She smiles, and everyone admires her.", also: ["Hélène"] },
+        },
+        add: [["Duc d’Enghien", "The vicomte said that the Duc d’Enghien had perished by his own magnanimity, and that there were particular reasons for Buonaparte’s hatred of him.", "A French duke, put to death by Bonaparte. The vicomte knew him, and the party is discussing his murder."]],
+      },
+      4: {
+        label: "Book One, Chapter IV",
+        recap: "Prince Andrew Bolkónski arrives. Everyone bores him, his wife Lise most of all, until he sees Pierre. As Prince Vasíli leaves, Anna Mikháylovna hurries after him and begs him to get her son Borís into the Guards. Her father once helped Prince Vasíli’s career, and in the end he agrees.",
+        question: "Prince Vasíli thinks of influence as money that runs out if you spend it. Why does he spend some of it on Anna Mikháylovna?",
+        people: {
+          "Prince Andrew": { role: "Lise’s husband and Princess Mary’s brother. Society bores him, but he is fond of Pierre.", also: ["Prince Andrew Bolkónski", "André"] },
+          "Prince Andrew Bolkónski": null,
+          Borís: "Anna Mikháylovna’s only son. She will do almost anything to get him a place in the Guards.",
+          "Anna Mikháylovna": { role: "A princess from one of the best families, but poor. She won’t give up until Prince Vasíli helps her son.", also: ["Princess Drubetskáya"] },
+          "Princess Drubetskáya": null, Vicomte: null, "Prince Golítsyn": null,
+          "General Kutúzov": { role: "The new Commander in Chief of the army. Prince Andrew is going to the war as his aide-de-camp.", also: ["Kutúzov", "Michael Ilariónovich Kutúzov"] },
+        },
+      },
+      5: {
+        label: "Book One, Chapter V",
+        recap: "The talk turns to the execution of the Duc d’Enghien. Pierre shocks everyone by calling it a political necessity and Napoleon a great man. They all turn on him at once, until Prince Andrew comes to his rescue. Then Prince Hippolyte tells a story with no point to it, and the party can breathe again.",
+        question: "Pierre says what he really thinks and horrifies the room. Hippolyte tells a pointless story and everyone is grateful. Which of them would you rather sit next to?",
+        people: { "Monsieur Buonaparte": null, "Madame Elizabeth": null },
+      },
+      6: {
+        label: "Book One, Chapter VI",
+        recap: "The guests go home, and Prince Hippolyte makes a great fuss over Lise and her shawl. Pierre goes on to Prince Andrew’s house. Prince Andrew asks which career he has chosen, and Pierre still doesn’t know. Prince Andrew says he is going to the war because the life he leads here doesn’t suit him.",
+        question: "Pierre would fight in a war for freedom, but not in this one. Prince Andrew is going because he doesn’t like his life. Whose thinking makes more sense to you?",
+        people: { "Mlle Schérer": null },
+      },
+      7: {
+        label: "Book One, Chapter VII",
+        recap: "Lise joins them and complains that her husband is going to the war and leaving her in the country with his father and sister. She is pregnant and afraid. In front of Pierre, she asks Prince Andrew why he has changed towards her. He tells her to stop, and says a cold, polite good night.",
+        question: "Prince Andrew kisses Lise’s hand “as he would have done to a stranger”. Whose side were you on in this quarrel?",
+      },
+      8: {
+        label: "Book One, Chapter VIII",
+        recap: "Over supper Prince Andrew tells Pierre never to marry. He feels trapped by drawing rooms, gossip and balls. Pierre, who thinks his friend is close to perfect, is amazed. Prince Andrew then asks him to give up his wild evenings with Anatole Kurágin, and Pierre gives his word of honour not to go tonight.",
+        question: "Prince Andrew calls his wife “an excellent woman” and wishes he had never married. What do you think he is really angry about?",
+      },
+      9: {
+        label: "Book One, Chapter IX",
+        recap: "Pierre goes to Anatole’s after all, and finds drunken guests, a young bear and a bet. Dólokhov drinks a whole bottle of rum sitting on a third-floor window ledge. He starts to slip, but gets back in. Pierre wants to try it too. Anatole distracts him, and Pierre dances round the room with the bear.",
+        question: "In the cab, Pierre finds several reasons why his word of honour doesn’t count. Have you ever used one of them?",
+        people: {
+          Dólokhov: "An officer with little money who lives with Anatole. A duellist, and a gambler who nearly always wins.",
+          Englishman: null,
+          Anatole: { updates: "Anatole", role: "Prince Vasíli’s younger son. His parties are wild, and Pierre can’t stay away from them.", also: ["Anatole Kurágin"], line: "Reaching the large house near the Horse Guards’ barracks, in which Anatole lived, Pierre entered the lighted porch, ascended the stairs, and went in at the open door." },
+        },
+        add: [["Stevens", "Anatole kept on refilling Pierre’s glass while explaining that Dólokhov was betting with Stevens, an English naval officer, that he would drink a bottle of rum sitting on the outer ledge of the third floor window with his legs hanging out.", "An English naval officer at Anatole’s party. He takes Dólokhov’s bet and loses his money."]],
+      },
+      10: {
+        label: "Book One, Chapter X",
+        recap: "In Moscow the Rostóvs are celebrating the name day of the countess and her youngest daughter. A visitor brings gossip: Pierre and his friends tied a policeman to a bear and put them both in a canal. Pierre has been sent back to Moscow. His father is dying, and nobody knows who will inherit the fortune.",
+        question: "The count can’t stop laughing about the policeman and the bear. The ladies call it dreadful, then laugh as well. Did you?",
+        people: {
+          "Countess Rostóva": "The mother of the Rostóv family, about forty-five. She has had twelve children, and visitors tire her out.",
+          Bóry: null,
+          "Countess Apráksina": "Someone the callers at the Rostóvs’ like to talk about.",
+          "Count Cyril Vladímirovich": { updates: "Count Bezúkhov", role: "Pierre’s father and Borís’s godfather, hugely rich. He has many children, and Pierre is his favourite.", also: ["Count Bezúkhov", "Count Cyril"] },
+          "Dr. Lorrain": "The doctor who has come from Petersburg to treat Count Bezúkhov.",
+          "Count Cyril": null,
+          Dólokhov: { updates: "Dólokhov", role: "Anatole’s friend. He has been degraded to the ranks for his part in the joke with the bear.", line: "Dólokhov has been degraded to the ranks and Bezúkhov’s son sent back to Moscow." },
+          Borís: { updates: "Borís", role: "Anna Mikháylovna’s only son. He has his place in the Guards, and stayed in Moscow to get his equipment.", line: "The matter was mentioned to the Emperor, an exception made, and Borís transferred into the regiment of Semënov Guards with the rank of cornet." },
+          Pierre: { updates: "Pierre", role: "Count Bezúkhov’s illegitimate son. He has been sent back to Moscow after the joke with the bear.", also: ["Monsieur Pierre"], line: "“…He has lost count of his children, but this Pierre was his favorite.”" },
+        },
+        add: [
+          ["Count Rostóv", "“What a nice figure the policeman must have cut, my dear!” shouted the count, dying with laughter.", "The countess’s cheerful husband. He calls everybody “my dear” and invites them all to dinner.", "the count"],
+          ["Dmítri Vasílevich", "“Well, Dmítri, you’ll see that things are all as they should be? That’s right! The great thing is the serving, that’s it.”", "He manages all Count Rostóv’s affairs, including today’s dinner for eighty.", "Dmítri"],
+          ["Márya Lvóvna Karágina", "“Márya Lvóvna Karágina and her daughter!” announced the countess’ gigantic footman in his bass voice, entering the drawing room.", "A tall, proud-looking caller at the Rostóvs’. She brings the story of Pierre and the bear."],
+        ],
+      },
+      11: {
+        label: "Book One, Chapter XI",
+        recap: "The young people burst in on the visitors. Natásha, who is thirteen, has a doll in her skirts and laughs so much that even the prim visitor joins in. With her are her brothers Nicholas and Pétya, her cousin Sónya, and Borís, who makes calm little jokes about the doll. Natásha runs out again and Borís follows her.",
+        question: "Borís knows just what to say about the doll. Nicholas blushes and can’t think of anything. Which of them do you take to?",
+        people: { Pétya: "The youngest Rostóv boy, plump, rosy and hardly able to stop himself laughing." },
+        add: [
+          ["Natásha", "“Do you see?... My doll... Mimi... You see...” was all Natásha managed to utter (to her everything seemed funny).", "The Rostóvs’ youngest daughter, thirteen and full of life. Today is her name day."],
+          ["Nicholas", "Nicholas was short with curly hair and an open expression. Dark hairs were already showing on his upper lip, and his whole face expressed impetuosity and enthusiasm.", "The Rostóvs’ eldest son, a student. He and Borís have been friends since they were children."],
+          ["Sónya", "…Sónya, the count’s fifteen-year-old niece, and little Pétya, his youngest boy, had all settled down in the drawing room…", "Count Rostóv’s niece, who is fifteen. She comes in with the Rostóv children."],
+        ],
+      },
+      12: {
+        label: "Book One, Chapter XII",
+        recap: "Nicholas is leaving university to join the hussars. His father jokes about it but is clearly upset. Nicholas flirts with Julie Karágina until Sónya, who adores him, leaves the room close to tears, and he goes after her. The countess says that her children tell her everything, and that Natásha is in love with Borís.",
+        question: "What Véra says about her upbringing is true, and yet everyone feels awkward. Why do you think that is?",
+        people: {
+          Sónya: { updates: "Sónya", role: "Count Rostóv’s niece, small, dark and as graceful as a kitten. She is in love with her cousin Nicholas.", line: "Sónya was a slender little brunette with a tender look in her eyes which were veiled by long lashes, thick black plaits coiling twice round her head…" },
+          Nicholas: { updates: "Nicholas", role: "The Rostóvs’ eldest son and Borís’s childhood friend. He is leaving university to join the hussars.", line: "“It’s not at all from friendship,” declared Nicholas, flaring up and turning away as if from a shameful aspersion." },
+          "Countess Véra": "The Rostóvs’ eldest daughter. She is handsome and well behaved, and makes everyone uncomfortable.",
+        },
+        add: [
+          ["Julie Karágina", "…engaged the smiling Julie in a confidential conversation without at all noticing that his involuntary smile had stabbed the heart of Sónya, who blushed and smiled unnaturally.", "Márya Lvóvna Karágina’s daughter. She likes Nicholas and tells him that parties are dull without him.", "Julie"],
+          ["Schubert", "“Schubert, the colonel of the Pávlograd Hussars, is dining with us today. He has been here on leave and is taking Nicholas back with him. It can’t be helped!” said the count…", "The colonel of the hussar regiment that Nicholas is joining."],
+        ],
+      },
+      13: {
+        label: "Book One, Chapter XIII",
+        recap: "Natásha hides among the plants in the conservatory and watches Nicholas make up with Sónya and kiss her. Then she calls Borís in, asks him to kiss her doll, and kisses him herself. He says that in four years he will ask for her hand. She counts the years on her fingers and is delighted.",
+        question: "Borís says “Settled!”, but we don’t hear his answer when Natásha asks “Till death itself?” How serious do you think he is?",
+        people: { Natásha: { updates: "Natásha", role: "The Rostóvs’ youngest daughter. At thirteen she kisses Borís, and he says he’ll propose in four years.", line: "“You are in love with me?” Natásha broke in." } },
+      },
+      14: {
+        label: "Book One, Chapter XIV",
+        recap: "Véra scolds the two young couples for having secrets, and they shout a rude nickname at her. In the next room the countess and Anna Mikháylovna talk as old friends. Anna Mikháylovna can’t afford to equip Borís for the army. She decides to take him to see his rich godfather, the dying Count Bezúkhov.",
+        question: "Anna Mikháylovna says she doesn’t mind what people think of her. Do you admire her for it?",
+        people: {
+          "Count Orlóv": null, "Princess So-and-So": null,
+          "Anna Mikháylovna": { updates: "Anna Mikháylovna", role: "The countess’s old friend, a widow and poor. She will ask almost anyone for help for her son Borís.", also: ["Princess Drubetskáya"], line: "“Ah, my love,” answered Anna Mikháylovna, “God grant you never know what it is to be left a widow without means and with a son you love to distraction!”" },
+        },
+        add: [["Tarás", "…We will see how Tarás distinguishes himself today. He says Count Orlóv never gave such a dinner as ours will be!”", "He is preparing the Rostóvs’ name-day dinner, and has promised the count something special."]],
+      },
+      15: {
+        label: "Book One, Chapter XV",
+        recap: "Anna Mikháylovna takes Borís to Count Bezúkhov’s house. The porter says the count is seeing nobody, but she walks in as a relation. Prince Vasíli is staying there, and is afraid that she wants a share of the fortune. She tells him she is thinking only of the count’s soul, settles into an armchair and sends Borís to find Pierre.",
+        question: "Borís expects nothing but humiliation from this visit, and goes for his mother’s sake. Would you have gone in with her?",
+        people: {
+          "Count Rostóv": { updates: "Count Rostóv", role: "Ilyá Rostóv, the countess’s husband. Prince Vasíli calls him stupid. Anna Mikháylovna says he is very kind.", also: ["Ilyá Rostóv"] },
+          "Prince Vasíli Sergéevich": null,
+        },
+      },
+      16: {
+        label: "Book One, Chapter XVI",
+        recap: "Pierre is back in his father’s house, where the three princesses treat him like a leper and Prince Vasíli won’t let him see the count. Borís finds him upstairs, pretending to be Napoleon, and tells him that he and his mother want nothing from the count. Pierre is embarrassed, then decides that they will be friends.",
+        question: "Borís says that neither he nor his mother would ever ask the count for anything. Is he telling the truth, as far as he knows it?",
+        people: { "Ilyá Rostóv": null, "Madame Jacquot": null, "Mr. Pitt": null },
+        add: [
+          ["The eldest princess", "The eldest princess paused in her reading and silently stared at him with frightened eyes…", "The eldest of Count Bezúkhov’s three nieces, who live in his house. She does not want Pierre there."],
+          ["Olga", "Olga went out. Pierre stood looking at the sisters; then he bowed and said: “Then I will go to my rooms. You will let me know when I can see him.”", "Another of the count’s three nieces. She is sent to see if his beef tea is ready."],
+        ],
+      },
+      17: {
+        label: "Book One, Chapter XVII",
+        recap: "The countess is upset about her friend’s troubles. She asks her husband for five hundred rubles, and he orders seven hundred in nice clean notes. When Anna Mikháylovna comes back, the countess gives her the money for Borís’s outfit. They weep together, because they are old friends and because their youth is over.",
+        question: "The count thinks Tarás was well worth the thousand rubles he paid for him. The countess blushes as she gives a friend seven hundred. How does each of them feel about money?",
+        people: { Dmítri: null },
+      },
+      18: {
+        label: "Book One, Chapter XVIII",
+        recap: "Everyone is waiting for Márya Dmítrievna, whom all Moscow respects and fears. She arrives, gives Natásha a pair of ruby earrings and scolds Pierre about the bear. At dinner Berg talks to Véra about love, Natásha gazes at Borís, and Sónya suffers because Nicholas is sitting with Julie.",
+        question: "Berg talks only about himself, and his listeners somehow don’t mind. Would you?",
+        people: {
+          "Márya Dmítrievna": { role: "A lady of about fifty who says exactly what she thinks. She calls Natásha her Cossack.", also: ["Márya Dmítrievna Akhrosímova"] },
+          Shinshín: { role: "The countess’s cousin, an old bachelor with a sharp tongue. He enjoys teasing Berg.", also: ["Peter Nikoláevich"] },
+          "Lieutenant Berg": { role: "A neat, polite Guards officer, attentive to Véra. His favourite subject is his own career.", also: ["Berg", "Alphonse Kárlovich"], line: "This was Lieutenant Berg, an officer in the Semënov regiment with whom Borís was to travel to join the army, and about whom Natásha had teased her elder sister Véra, speaking of Berg as her “intended.”" },
+        },
+      },
+      19: {
+        label: "Book One, Chapter XIX",
+        recap: "The men argue about the war. Nicholas declares that Russians must die or conquer, then feels awkward about it. Natásha’s little brother dares her to ask what the pudding is. She calls the question down the whole table and won’t give up, and even Márya Dmítrievna laughs.",
+        question: "Nicholas feels awkward after his speech about the war. Natásha shouts about pudding and enjoys it. What makes the difference?",
+        people: { "Julie Karágina": null },
+      },
+      20: {
+        label: "Book One, Chapter XX",
+        recap: "Natásha finds Sónya sobbing in the passage. Nicholas leaves in a week, and Véra has said that he will never be allowed to marry his cousin. Natásha cries with her, then cheers her up. Later Natásha gets Pierre to dance, and everyone gathers to watch the count and Márya Dmítrievna dance the Daniel Cooper.",
+        question: "The servants crowd the doorways to watch the count dance. What makes this party so different from Anna Pávlovna’s?",
+      },
+      21: {
+        label: "Book One, Chapter XXI",
+        recap: "Count Bezúkhov has another stroke and can’t recover. Prince Vasíli tells the eldest princess, Catiche, that a will leaves everything to Pierre, and an unsent letter asks the Emperor to make him the count’s lawful son. If they are found, the other heirs get nothing. Catiche says the paper is in a portfolio under the count’s pillow.",
+        question: "Prince Vasíli says he only wants to carry out the count’s wishes. Was there a point in the conversation when you stopped believing him?",
+        people: {
+          Moscow: null, "Military Governor": null, "Princess Catherine Semënovna": null,
+          Catiche: { updates: "The eldest princess", role: "The count’s eldest niece, Catherine. She knows where the will is, and she hates Anna Mikháylovna.", also: ["Princess Catherine Semënovna", "the eldest princess"] },
+        },
+        add: [["Dmítri Onúfrich", "…I have just been talking to Dmítri Onúfrich” (the family solicitor) “and he says the same.”", "The Bezúkhov family’s solicitor. Prince Vasíli has asked him about the will."]],
+      },
+      22: {
+        label: "Book One, Chapter XXII",
+        recap: "Anna Mikháylovna brings Pierre to his father’s house by the back stairs. On the way they see Prince Vasíli and Catiche talking, and Catiche slams the door on them. In the reception room everyone is suddenly very respectful to Pierre. He doesn’t understand why, and decides to do whatever he is told.",
+        question: "An aide-de-camp picks up Pierre’s glove, and a lady gives him her seat. What have these people guessed that Pierre hasn’t?",
+      },
+      23: {
+        label: "Book One, Chapter XXIII",
+        recap: "The priests give the count the last sacrament in a chair. Meanwhile Prince Vasíli and Catiche go over to his empty bed, leave by a back door and come back. Later Pierre kisses his father’s hand. The count looks at his own useless arm and at Pierre’s frightened face, and smiles weakly. Pierre’s eyes fill with tears.",
+        question: "The count looks at his useless arm, then at Pierre’s frightened face, and smiles. What do you see in that smile?",
+        add: [["Sophie", "Sophie, the rosy, laughter-loving, youngest princess with the mole, watched him.", "The youngest of the count’s nieces, with a mole on her lip. She can’t look at Pierre without laughing."]],
+      },
+      24: {
+        label: "Book One, Chapter XXIV",
+        recap: "Anna Mikháylovna finds Catiche with the portfolio in her hand, and the two of them fight over it. The second princess rushes out to say that the count is dying. Catiche drops the portfolio, and Anna Mikháylovna runs into the bedroom with it. Prince Vasíli comes out in tears, and Pierre learns that his father is dead.",
+        question: "“How often we sin, how much we deceive, and all for what?” says Prince Vasíli, in tears. Did you feel sorry for him?",
+        people: { "Count Cyril Vladímirovich": { updates: "Count Cyril Vladímirovich", role: "Pierre’s father and Borís’s godfather. He has died and left a huge fortune.", also: ["Count Bezúkhov", "Count Cyril", "the old count"], line: "“It is painful, but it does one good. It uplifts the soul to see such men as the old count and his worthy son,” said she." },
+          Catiche: { updates: "Catiche", role: "The old count’s eldest niece, Catherine. She fought Anna Mikháylovna for the portfolio, and lost it.", also: ["Princess Catherine Semënovna", "the eldest princess"], line: "“Come, my dear Anna Mikháylovna, let Catiche do as she pleases. You know how fond the count is of her.”" } },
+      },
+      25: {
+        label: "Book One, Chapter XXV",
+        recap: "At Bald Hills, old Prince Bolkónski gives his daughter Mary a geometry lesson, and she is too frightened to follow it. A letter from Julie Karágina says that Pierre has inherited everything and is now Count Bezúkhov. It also mentions a plan to marry Mary to Anatole. She writes back that she will accept God’s will.",
+        question: "Julie calls Pierre a poor sort of fellow. Mary says he has an excellent heart. From what you have seen of him, who is right?",
+        people: {
+          Pierre: { updates: "Pierre", role: "Count Bezúkhov’s son. He has inherited the fortune, been made legitimate and become Count Bezúkhov himself.", also: ["Monsieur Pierre", "Count Bezúkhov"], line: "The three princesses have received very little, Prince Vasíli nothing, and it is Monsieur Pierre who has inherited all the property and has besides been recognized as legitimate; so that he is now Count Bezúkhov and possessor of the finest fortune in Russia." },
+          "Princess Mary": { updates: "Princess Mary Bolkónskaya", role: "Prince Andrew’s sister, plain and very religious, with beautiful eyes. Her father’s lessons terrify her.", also: ["Princess Mary Bolkónskaya"], line: "Princess Mary went back to her room with the sad, scared expression that rarely left her and which made her plain, sickly face yet plainer." },
+          "Mademoiselle Bourienne": { role: "Princess Mary’s companion, smiling and lighthearted in a gloomy house.", line: "“Ah, you are sending off a letter, Princess? I have already dispatched mine. I have written to my poor mother,” said the smiling Mademoiselle Bourienne rapidly, in her pleasant mellow tones and with guttural r’s." },
+          "Count Nicholas": { updates: "Nicholas", role: "The Rostóvs’ eldest son. He has left to join the army, and Julie Karágina writes fondly about him.", also: ["Nicholas", "Nicholas Rostóv"] },
+          "Prince Nicholas Andréevich": { updates: "Prince Bolkónski", role: "Father of Prince Andrew and Princess Mary, a retired general. He is strict, and every hour has its task.", also: ["Prince Bolkónski", "Prince Nicholas Andréevich Bolkónski"] },
+          "Prince Nicholas Andréevich Bolkónski": null,
+        },
+      },
+      26: {
+        label: "Book One, Chapter XXVI",
+        recap: "Prince Andrew and Lise arrive at Bald Hills. He is leaving for the war, and she is to stay behind, though she is expecting a baby. Lise and Mary, who have met only once before, kiss and cry. After his nap the old prince dresses while his son explains the plans for the war, and seems not to listen.",
+        question: "Prince Andrew frowns when Lise and Mary kiss and cry, as if he had heard a false note. Do you hear one?",
+        people: {
+          Tíkhon: "The old prince’s elderly valet. He won’t wake his master early, not even when Prince Andrew arrives.",
+          Lise: { updates: "Lise", role: "Prince Andrew’s wife. He is leaving her at Bald Hills with his father and sister while he goes to the war.", also: ["the little princess", "Princess Bolkónskaya"], line: "“She needs rest,” said Prince Andrew with a frown. “Don’t you, Lise? Take her to your room and I’ll go to Father. How is he? Just the same?”" },
+        },
+      },
+      27: {
+        label: "Book One, Chapter XXVII",
+        recap: "Dinner is at two o’clock exactly. The old prince gets Lise talking, then turns away from her when she passes on the gossip from town. She is frightened of him. He says that Bonaparte only wins because Russia has no great generals left. Prince Andrew says Bonaparte is a great general all the same, and neither of them changes his mind.",
+        question: "The old prince has his architect to dinner to prove that all men are equal. Does anyone at that table seem equal to you?",
+        people: { Suvórov: "A great Russian general of the past. The old prince won’t hear a word against him." },
+        add: [["Michael Ivánovich", "At dinner the prince usually spoke to the taciturn Michael Ivánovich more often than to anyone else.", "The old prince’s architect, a quiet man. He dines with the family because the prince has decided he should."]],
+      },
+      28: {
+        label: "Book One, Chapter XXVIII",
+        recap: "Prince Andrew packs for the war. Mary gives him an icon that their grandfather wore in all his wars, and he tells her that he isn’t happy, and nor is Lise. The old prince gives him a letter for Kutúzov, then shouts at him to go. Lise faints as he says goodbye.",
+        question: "“Gone? That’s all right!” says the old prince, and slams the door. How do we know that it isn’t all right?",
+        people: { "Countess Zúbova": { role: "An old lady Lise likes to make fun of. Prince Andrew has heard the joke about five times already.", line: "“No, but imagine the old Countess Zúbova, with false curls and her mouth full of false teeth, as if she were trying to cheat old age.... Ha, ha, ha! Mary!”" } },
+      },
+      // After Book One: second cards for people already met, and cards whose own line is about somebody else.
+      30: { label: "Book Two, Chapter II", people: { "Father Kutúzov": null } },
+      32: { label: "Book Two, Chapter IV", people: { "Nicholas Rostóv": null } },
+      34: { label: "Book Two, Chapter VI", people: { Cossack: null } },
+      39: { label: "Book Two, Chapter XI", people: { Hippolyte: null } },
+      50: { label: "Book Three, Chapter I", people: { Hélène: null } },
+      51: { label: "Book Three, Chapter II", people: { "Nicholas Bolkónski": null } },
+      52: { label: "Book Three, Chapter III", people: { "Prince Nicholas": null, "Princess Elizabeth": null } },
+      54: { label: "Book Three, Chapter V", people: { Bourienne: null, Marie: null, Amélie: null } },
+      58: { label: "Book Three, Chapter IX", people: {
+        "Prince Kurágin": null,
+        "Captain Prince Andrew": null,
+        "Lieutenant Drubetskóy": { updates: "Borís", role: "Borís, Anna Mikháylovna’s son, by rank and surname. Prince Andrew makes a general wait to talk to him.", also: ["Borís"] },
+      } },
+      63: { label: "Book Three, Chapter XIV", people: { "Emperor Napoleon": null } },
+      70: { label: "Book Four, Chapter II", people: { "Count Ilyá": null } },
+      84: { label: "Book Four, Chapter XVI", people: { "Monsieur Denísov": null } },
+      100: { label: "Book Five, Chapter XVI", people: { "Major Denísov": null } },
+      104: { label: "Book Five, Chapter XX", people: { "Lieutenant Count Rostóv": null } },
+      126: { label: "Book Six, Chapter XX", people: { "Colonel Berg": null } },
+      130: { label: "Book Six, Chapter XXIV", people: { "Mademoiselle Sophie": null } },
+      144: { label: "Book Seven, Chapter XII", people: { "Miss Sónya": null } },
+      147: { label: "Book Eight, Chapter II", people: { Frenchwoman: null } },
+      151: { label: "Book Eight, Chapter VI", people: { "Márya Dmítrievna Akhrosímova": null } },
+      153: { label: "Book Eight, Chapter VIII", people: { "Count Pierre": null } },
+      136: { label: "Book Seven, Chapter IV", people: { "Count Peter": null } },
+      166: { label: "Book Eight, Chapter XXI", people: { "Monsieur Kurágin": null } },
+      167: { label: "Book Eight, Chapter XXII", people: { "Count Peter Kirílovich": null } },
+      187: { label: "Book Nine, Chapter XX", people: { "Count Peter Kirílych": null } },
+      192: { label: "Book Ten, Chapter II", people: { "Michael Ivánovich": null } },
+      196: { label: "Book Ten, Chapter VI", people: { "Prince Kutúzov": null, "Count Kutúzov": null } },
+      205: { label: "Book Ten, Chapter XV", people: { "Lieutenant Colonel Denísov": null } },
+      212: { label: "Book Ten, Chapter XXII", people: { "Prince Drubetskóy": null } },
+      251: { label: "Book Eleven, Chapter XXII", people: { "Count Ilyá Andréevich Rostóv": null } },
+      265: { label: "Book Twelve, Chapter II", people: { "Prince Michael Ilariónovich": null } },
+      270: { label: "Book Twelve, Chapter VII", people: { "Prince Andrew Nikoláevich": null } },
+      346: { label: "First Epilogue, Chapter IX", people: { "General Vasíli Dmítrich Denísov": null } },
+      349: { label: "First Epilogue, Chapter XII", people: { Másha: null, "Uncle Pierre": null } },
+      352: { label: "First Epilogue, Chapter XV", people: { Papa: null } },
+    },
+  },
 };
 
 /** Match by edition, position, printed heading AND name. Stop the build on drift instead of
@@ -947,6 +1253,12 @@ export function applyReview(book: Book): Book {
       if (edit === undefined) people.push(person);
       else if (typeof edit === "string") people.push({ ...person, role: edit });
       else people.push({ ...person, ...edit, ...(edit.line ? { from: chapter, from_label: stop.label } : {}) });
+    }
+    // The extractor missed this person here: a replacement that brings its own line stands on it.
+    for (const [name, edit] of edits) {
+      if (!edit || typeof edit === "string" || !edit.updates || !edit.line) continue;
+      people.push({ name, also: [], ...edit, line: edit.line, from: chapter, from_label: stop.label });
+      edits.delete(name);
     }
     if (edits.size) throw new Error(where + ": missing " + [...edits.keys()].join(", "));
     for (const [name, line, role, ...also] of stop.add ?? []) {
@@ -977,5 +1289,5 @@ export function applyReview(book: Book): Book {
       active.set(person.name, person);
     }
   }
-  return { ...book, cast: [...chapters.values()], intro: review.description };
+  return { ...book, cast: [...chapters.values()], intro: review.description, note: review.note };
 }

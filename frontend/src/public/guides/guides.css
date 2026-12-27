@@ -913,3 +913,44 @@
 .gd-results li { border-top: 1px solid var(--m-line); padding: 14px 0; overflow-wrap: anywhere; }
 .gd-results a:first-child { display: block; font: 600 26px/1.25 var(--m-display); }
 .gd-results span { display: block; margin: 5px 0; }
+
+/* War and Peace, one chapter a day: a row for each person met, a mark for each chapter that names them.
+ * The three family colours were checked together for colour-blind readers, in light and in dark. */
+.gd-cast {
+  --r: #c2334d; --b: #2a78d6; --k: #b87a00;
+  margin: 22px 0; padding: 20px; border: 1px solid var(--m-line-strong); border-radius: 12px;
+  background: var(--m-surface); color: var(--m-ink); font: 500 14px/1.4 var(--m-ui);
+}
+:root[data-theme="dark"] .gd-cast { --r: #e8566f; --b: #3987e5; --k: #c98500; }
+.gd-cast p { margin: 0; }
+.gd-cast-place strong { display: block; font: 600 27px/1.15 var(--m-display); color: var(--m-ink); }
+.gd-cast-place span { color: var(--m-soft); font-variant-numeric: tabular-nums; }
+.gd-cast-pick { display: flex; align-items: center; gap: 10px; margin: 12px 0; }
+.gd-cast-pick input { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--m-accent); }
+.gd-cast-pick button { margin: 0; min-width: 46px; }
+.gd-cast ol, .gd-cast ul { list-style: none; margin: 0; padding: 0; }
+.gd-cast-key { display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--m-soft); font-size: 13px; }
+.gd-cast-key li { margin: 0; }
+.gd-cast-key li::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; background: var(--mark, var(--m-faint)); }
+.gd-cast [data-family="r"] { --mark: var(--r); }
+.gd-cast [data-family="b"] { --mark: var(--b); }
+.gd-cast [data-family="k"] { --mark: var(--k); }
+.gd-cast .gd-cast-row { display: grid; grid-template-columns: 150px minmax(0, 1fr) 78px; gap: 12px; align-items: center; height: 22px; margin: 0; }
+.gd-cast .gd-cast-row[hidden] { display: none; }
+.gd-cast-row > :last-child { text-align: right; font-size: 12.5px; color: var(--m-soft); font-variant-numeric: tabular-nums; }
+.gd-cast-row > :first-child { white-space: nowrap; }
+.gd-cast-row.is-here > :first-child { font-weight: 700; }
+.gd-cast-row.is-far > :first-child { color: var(--m-soft); }
+.gd-cast .gd-cast-head { margin-top: 14px; height: auto; align-items: end; }
+.gd-cast-head [data-months] { position: relative; height: 18px; overflow: hidden; font-size: 11.5px; color: var(--m-soft); }
+.gd-cast-head [data-months] span { position: absolute; }
+.gd-cast-head [data-months] span[hidden] { display: none; }
+.gd-cast svg { display: block; width: 100%; height: 14px; color: var(--mark, var(--m-faint)); background: color-mix(in srgb, var(--m-line) 45%, transparent); }
+.gd-cast path { fill: currentColor; }
+.gd-cast-spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.gd-cast-read { min-height: 40px; padding: 12px 0; color: var(--m-soft); }
+@media (max-width: 650px) {
+  .gd-cast { margin-inline: -6px; padding: 16px 12px; }
+  .gd-cast .gd-cast-row { grid-template-columns: 126px minmax(0, 1fr) 52px; gap: 8px; font-size: 12px; }
+  .gd-cast-row > :last-child { font-size: 11.5px; }
+}
