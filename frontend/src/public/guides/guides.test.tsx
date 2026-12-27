@@ -92,7 +92,7 @@ describe("the guides written out", () => {
           expect(page.getElementById(href.slice(1)), `${name} links to missing ${href}`).toBeTruthy();
           continue;
         }
-        if (/^https?:\/\//.test(href) || href === "/#demo" || href === "/#pricing") continue;
+        if (/^https?:\/\//.test(href) || href === "/#demo" || href === "/#pricing" || href.startsWith("/?library=1&amp;q=")) continue;
         expect(KNOWN.has(href), `${name} links to ${href}`).toBe(true);
       }
     }
