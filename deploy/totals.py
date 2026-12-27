@@ -19,6 +19,19 @@ DAYS = 10
 CLIENTS = ("web", "ios", "android")
 COMPOSE = os.environ.get("MOTHLI_COMPOSE", "docker compose -f deploy/compose.yaml").split()
 
+# Each reader who has read a chapter, once: the first day one was finished. Finished is most of its
+# text read here, not marked as read. Under 1,000 characters is usually a dedication or a title page.
+# Only the last time a chapter was read is stored, so reading it again can move the day.
+FIRST_CHAPTERS = (
+    "(SELECT owner_id, min(read_at) AS finished_at FROM ("
+    "SELECT r.owner_id, max(r.updated_at) AS read_at FROM read_ranges r "
+    "JOIN book_search_documents c ON (c.owner_id, c.book_id, c.book_incarnation, c.ordinal) "
+    "= (r.owner_id, r.book_id, r.book_incarnation, r.atom) "
+    "WHERE r.source = 'read' AND c.char_end - c.char_start >= 1000 "
+    "GROUP BY r.owner_id, r.book_id, r.book_incarnation, r.atom, c.char_start, c.char_end "
+    "HAVING sum(r.end_offset - r.start_offset) >= 0.8 * (c.char_end - c.char_start)"
+    ") finished GROUP BY owner_id)")
+
 # What is counted per day: (source name, table, its time column, the column holding the reader or
 # None for every row, what to count, an extra condition, a column to split by).
 FACTS = [
@@ -30,6 +43,8 @@ FACTS = [
     ("uploads", "books", "created_at", "owner_id", "count(*)", "source_kind = 'upload'", ""),
     ("adders", "books", "created_at", "owner_id", "count(DISTINCT t.owner_id)", "", ""),
     ("removed", "books", "deleted_at", "owner_id", "count(*)", "", ""),
+    ("first-chapters", FIRST_CHAPTERS, "finished_at", "owner_id", "count(*)", "", ""),
+    ("free-looks", "reader_tastes", "started_at", "owner_id", "count(*)", "", ""),
     ("chapters", "audit_events", "occurred_at", "owner_id", "count(*)",
      "action = 'memory.publish'", ""),
     ("messages", "conversation_turns", "created_at", "owner_id", "count(*)", "role = 'user'", ""),
@@ -58,6 +73,8 @@ ROWS = [
     ("At a glance", "Readers active", "today", "active", False),
     ("At a glance", "Sign-ups", "fact", "accounts", False),
     ("At a glance", "Books added", "fact", "books", False),
+    ("At a glance", "Finished a first chapter", "fact", "first-chapters", False),
+    ("At a glance", "Took the free look", "fact", "free-looks", False),
     ("At a glance", "Messages to Mothli", "fact", "messages", False),
     ("At a glance", "Checkouts started", "fact", "checkouts", False),
     ("At a glance", "Plans paid", "fact", ("paid-web", "paid-apps"), False),
@@ -71,7 +88,9 @@ ROWS = [
     ("Books", "Of those, uploaded", "fact", "uploads", False),
     ("Books", "Readers who added a book", "fact", "adders", False),
     ("Books", "Books removed", "fact", "removed", False),
+    ("Books", "Readers who finished a first chapter", "fact", "first-chapters", False),
     ("Books", "Chapters Mothli remembered", "fact", "chapters", False),
+    ("Companion", "Readers who took the free look", "fact", "free-looks", False),
     ("Companion", "Messages from readers", "fact", "messages", False),
     ("Companion", "Readers who talked", "fact", "talkers", False),
     ("Companion", "Highlights, bookmarks and notes", "fact", "marks", False),

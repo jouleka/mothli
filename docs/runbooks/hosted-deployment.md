@@ -1872,11 +1872,20 @@ To compare, run it for the same number of days before the change and again after
 ## 6c. Daily totals on your own dashboard
 
 `deploy/totals.py` counts each UTC day's totals and sends them to a dashboard of yours every hour
-at :50: readers active, sign-ups and sign-ins (web, iOS, Android), books added, messages to
-Mothli, marks, checkouts started, plans paid, AI cost and failed jobs. Numbers only: no account,
-address, name, title or word a reader wrote leaves the server (decision D58). The shared library
-and the demo reader are not counted. "Readers active" is known for today only, so it starts on the
-day you switch this on; the rest go ten days back.
+at :50: readers active, sign-ups and sign-ins (web, iOS, Android), books added, readers who
+finished a first chapter, readers who took the free look, messages to Mothli, marks, checkouts
+started, plans paid, AI cost and failed jobs. Numbers only: no account, address, name, title or
+word a reader wrote leaves the server (decision D58). The shared library and the demo reader are
+not counted. "Readers active" is known for today only, so it starts on the day you switch this on;
+the rest go ten days back.
+
+A first chapter is finished once 80% of its text was read in Mothli; a chapter marked as read, and
+a piece under 1,000 characters (usually a dedication or a title page), don't count. The day is
+approximate. The database keeps only the last time each chapter was read, and a reader counts on the
+earliest of those days, so reading a chapter's last pages later, or going back to it, can move them
+to a later day. Days older than the ten resent are no longer corrected: a reader who moves after
+that is on both. Removing the book, or reading it fresh, forgets its chapters, so the next one they
+finish counts as their first.
 
 It sends nothing until `deploy/.env` has `MOTHLI_TOTALS_URL` (an address that takes
 `{"metrics": [{"day", "section", "name", "segment", "value", "position"}]}` by POST with a bearer

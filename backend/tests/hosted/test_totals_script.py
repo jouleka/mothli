@@ -5,6 +5,19 @@ from __future__ import annotations
 import importlib.util
 from pathlib import Path
 
+import psycopg
+import pytest
+
+from tests.api._epub import epub_ncx
+from tests.hosted import test_companion_read_map_postgres as read_map_gate
+from tests.hosted.test_companion_stream_postgres import Reader
+
+admin_dsn = read_map_gate.admin_dsn
+database = read_map_gate.database
+tenant_dsn = read_map_gate.tenant_dsn
+readers = read_map_gate.readers
+reading_app = read_map_gate.reading_app
+
 DEPLOY = Path(__file__).resolve().parents[3] / "deploy"
 spec = importlib.util.spec_from_file_location("totals", DEPLOY / "totals.py")
 totals = importlib.util.module_from_spec(spec)
@@ -80,3 +93,41 @@ def test_without_its_settings_it_does_nothing(tmp_path: Path, monkeypatch) -> No
 
     monkeypatch.setattr(totals.subprocess, "run", never)
     totals.main()
+
+
+@pytest.mark.postgres
+def test_a_first_chapter_and_a_free_look_are_counted_once_a_reader(
+        database: str, reading_app, readers: dict) -> None:
+    """Reader a finished two chapters, the first yesterday. Reader b finished none: a dedication
+    read, three quarters of a chapter read, and a chapter only marked as read."""
+    client, tokens, _app = reading_app
+    a, b = (Reader(client, tokens, label, readers[label]) for label in "ab")
+    lamps = read_map_gate.upload(client, tokens, "a", read_map_gate.lamp_book())
+    a.read(lamps, 1, 1, 60)
+    a.read(lamps, 2, 1, 60)
+    dedicated = read_map_gate.upload(client, tokens, "b", epub_ncx(
+        [(f"c{n}.xhtml", title, title,
+          " ".join(read_map_gate.line(n, i) for i in range(1, last + 1)))
+         for n, title, last in ((1, "To a friend", 20), (2, "Part 2", 60), (3, "Part 3", 60))],
+        title="The Dedicated Lamp Book"))
+    b.read(dedicated, 1, 1, 20)
+    b.read(dedicated, 2, 1, 45)
+    b.mark(dedicated, [3])
+    with psycopg.connect(database) as conn:
+        for owner in readers.values():
+            conn.execute("INSERT INTO external_identities (owner_id,issuer,subject)"
+                         " VALUES (%s,'https://idp.example',%s)", (owner, str(owner)))
+        conn.execute("UPDATE read_ranges SET updated_at=now()-interval '1 day'"
+                     " WHERE owner_id=%s AND atom=1", (a.owner,))
+        conn.execute("INSERT INTO reader_tastes (owner_id,book_id,through) VALUES (%s,%s,3)",
+                     (b.owner, dedicated))
+        asked = conn.execute(totals.query())
+        days = [str(day) for (day,) in asked]
+        asked.nextset()
+        sent = totals.metrics(["|".join(row) for row in asked], days)
+    assert {(row["name"], row["day"]): row["value"] for row in sent if row["value"]
+            and ("first chapter" in row["name"] or "free look" in row["name"])} == {
+        ("Finished a first chapter", days[-2]): 1,
+        ("Readers who finished a first chapter", days[-2]): 1,
+        ("Took the free look", days[-1]): 1,
+        ("Readers who took the free look", days[-1]): 1}
