@@ -465,7 +465,7 @@ export function SignIn({ ended = false, again = false, refused = null, pending =
               <Moth size={64} />
               <div className="m-hand ml-note-text ml-note-text--large">
                 <p>Hi, I’m Mothli.</p>
-                <p>Lost track of who someone is? Just ask me.</p>
+                <p>Lost track of who someone is? I’ll remind you.</p>
                 <p>I only know the pages you’ve read, so no spoilers. Promise.</p>
               </div>
             </div>

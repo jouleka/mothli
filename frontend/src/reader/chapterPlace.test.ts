@@ -77,6 +77,16 @@ describe("the chapter finished note", () => {
     expect(finishedNoteFor(pride, 2, 3)).toEqual({ chapter: 3, title: "Chapter 3" });
   });
 
+  // The break: "That's He rode a black horse. CHAPTER III. done!" in the first book on the shelf.
+  it("says the chapter without the caption an illustrated edition runs into its heading", () => {
+    const said = (title: string) => finishedNoteFor([atom(1, title, 1)], 0, 1)?.title;
+    expect(said("He rode a black horse. CHAPTER III.")).toBe("Chapter III");
+    expect(said("“On the Stairs.” CHAPTERXXVII.")).toBe("Chapter XXVII");
+    expect(said("Chapter I.")).toBe("Chapter I");
+    expect(said("Notes to Chapter 5")).toBe("Notes to Chapter 5");
+    expect(said("CHAPTER 2. The Carpet-Bag")).toBe("CHAPTER 2. The Carpet-Bag");
+  });
+
   it("is offered by an older server's manifest as before", () => {
     expect(finishedNoteFor(older, 1, 2)?.chapter).toBe(2);
   });

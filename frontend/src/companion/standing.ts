@@ -53,6 +53,17 @@ export function tasteIn(standing: MothliStanding | null, bookId: string): number
   return taste.book_id === null ? "offer" : taste.book_id === bookId ? taste.through : "elsewhere";
 }
 
+/** Whether a finished chapter may offer the free taste in this book: not to a reader who said no to
+ * the notice about AI companies, or whose yes is out of date. One who never answered it is offered
+ * it, and answers it in the cast, before anything is shown. */
+export function mayOfferTaste(standing: MothliStanding | null, need: "no" | "changed" | "asked" | null, bookId: string): boolean {
+  return (need === null || need === "asked") && tasteIn(standing, bookId) === "offer";
+}
+/** What the device notes once it has: once before that answer, and once after it, when the notes
+ * the answer started may be ready. */
+export const tasteNote = (need: "no" | "changed" | "asked" | null, bookId: string) =>
+  `taste:${bookId}${need ? ":unanswered" : ""}` as const;
+
 /** Whether Mothli is closed to the reader in this state (new or ended): the invitation stands in
  * place of each Mothli panel. Null (the server told nothing) and paying show Mothli. */
 export function closedIn(state: MothliStanding["state"] | undefined): boolean {

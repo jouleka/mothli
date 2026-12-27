@@ -75,6 +75,10 @@ export const FIRST_BOOKS_TITLE = "Free, and open on page one";
 /** On a new reader's first pages, until they pick something: where a finger does it, and a mouse. */
 export const HOLD_A_WORD = "Hold any word to see what it means.";
 export const DOUBLE_CLICK_A_WORD = "Double-click any word to see what it means.";
+/** A chapter's title as Mothli says it. An illustrated edition runs a picture's caption into the
+ * heading under it ("He rode a black horse. CHAPTER III."): the chapter alone is said. */
+export const chapterSaid = (title: string) =>
+  title.replace(/^(?:.*[^\w\s]\s*)?chapter\s*([ivxlcdm]+|\d+)\.?$/i, (_, number: string) => `Chapter ${number.toUpperCase()}`);
 /** At the end of a chapter, once in a book, while the free taste may be had in it (`TASTE_DOOR`). */
 export const tasteAsk = (chapter: string) => `That’s ${chapter} read. Shall I show you who’s who so far?`;
 /** At the foot of the first cast a reader sees. */
