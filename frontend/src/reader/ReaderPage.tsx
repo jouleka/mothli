@@ -631,12 +631,13 @@ export function ReaderPage({
     // Once in a book, at the end of one of the free taste's chapters, while the server says it can
     // be had here (ADR 0069): who's who, in place of the usual note. Asked only of a reader who has
     // not chosen a book yet; the choice itself is made in the cast, never here. The server answers
-    // nobody who has not answered the notice about AI companies: they are offered it all the same.
+    // nobody who has not answered the notice about AI companies (403): they are offered it all the
+    // same. No answer at all, and the notice could not be shown either.
     const offered = () => mayOfferTaste(mothliStanding(), aiConsentNeed(), bookId) &&
       !firstNotes().has(tasteNote(aiConsentNeed(), bookId));
     if (offered() && chaptersFinished(manifest.atoms, bookmark) <= TASTE_CHAPTERS) {
-      const asked = aiConsentNeed() ? Promise.resolve(navigator.onLine) : api.taste(bookId)
-        .then((found) => found.status === "open" && !found.book_id, () => aiConsentNeed() === "asked");
+      const asked = api.taste(bookId).then((found) => found.status === "open" && !found.book_id,
+        (reason: { status?: number }) => reason.status === 403 && aiConsentNeed() === "asked");
       const late = new Promise<boolean>((resolve) => window.setTimeout(resolve, TASTE_WAIT_MS, false));
       void Promise.race([asked, late]).then((open) => {
         // Another chapter was finished while the server thought: the note is that one's.

@@ -158,7 +158,7 @@ describe("reader startup and search boundaries", () => {
   test("a new book opens on its first chapter and keeps the place there", async () => {
     const book = await mocks.manifest();
     mocks.manifest.mockResolvedValue({ ...book, atoms: book.atoms.map((one: object, index: number) => (
-      index === 2 ? { ...one, content_number: 1 } : { ...one, title: "", content_number: null })) });
+      { ...one, content_number: index === 2 ? 1 : null })) });
     mocks.position.mockResolvedValue({ bookmark: 0, cfi: null, position_epoch: 0 });
     render(<ReaderPage bookId="b" onBack={() => {}} />);
     await waitFor(() => expect(mocks.goTo).toHaveBeenCalledWith(book.atoms[2].href));
@@ -1224,7 +1224,7 @@ describe("the reading screen and where the reader stands with Mothli", () => {
     const usual = "That’s Chapter 2 done!", ask = "That’s Chapter 2 read. Shall I show you who’s who so far?";
     const taste = vi.fn(async () => {                   // the server's 403, as api.ts notes it
       noteAiConsentRequired();
-      throw new Error("ai_consent_required");
+      throw Object.assign(new Error("ai_consent_required"), { status: 403 });
     });
     Object.assign(extra, { taste, aiConsent: async () => ({ required_version: 1, current: null, processors: [] }) });
     setMothliStanding({ state: "new", why: null, taste: { book_id: null, through: null } });
@@ -1237,6 +1237,11 @@ describe("the reading screen and where the reader stands with Mothli", () => {
       await finishChapterTwo();                         // once, until they answer
       expect(await screen.findByText(usual)).toBeTruthy();
       cleanup();
+      localStorage.clear();
+      taste.mockRejectedValueOnce(new Error("no connection"));
+      await finishChapterTwo();                         // the notice could not be shown now
+      expect(await screen.findByText(usual)).toBeTruthy();
+      cleanup();
       noteAiConsentGiven();                             // and once more when it can be had
       taste.mockResolvedValue({ status: "open", book_id: null, through: null } as never);
       await finishChapterTwo();
@@ -1246,7 +1251,7 @@ describe("the reading screen and where the reader stands with Mothli", () => {
       setAiConsent({ decision: "declined" });
       await finishChapterTwo();
       expect(await screen.findByText(usual)).toBeTruthy();
-      expect(taste).toHaveBeenCalledTimes(2);
+      expect(taste).toHaveBeenCalledTimes(3);
     } finally {
       delete extra.aiConsent;
       setAiConsent(null);

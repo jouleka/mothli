@@ -41,7 +41,7 @@ import {
 import { PositionReporter, type PendingPosition } from "../reporter";
 import type { EngineState } from "./engine";
 import type { ReaderPagePort } from "./pagePort";
-import { furthestAtOpening, resumeTarget } from "./placing";
+import { firstChapter, resumeTarget } from "./placing";
 import type {
   AnchorSource,
   BookDownload,
@@ -548,7 +548,7 @@ export class ReaderSession {
           position_epoch: saved.position_epoch ?? 0,
         });
         state.lastAtom = saved.bookmark;
-        state.maxAtom = furthestAtOpening(saved, state.fromChapterStart, m.atoms);
+        state.maxAtom = Math.max(saved.bookmark, firstChapter(m.atoms)); // opening there is no leap
         state.finished = saved.bookmark;
         ui.setCurrentAtom(saved.bookmark);
 

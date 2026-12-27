@@ -26,7 +26,7 @@ import { horizontalTurns, pageDirection } from "./pageInput";
 import { ReaderEngine, selectionOf, type EngineState, type FoliateModules, type FoliateView, type OpenedBook, type PageSink } from "../core/engine";
 import type { PageAnchors } from "../core/applyRelocation";
 import type { KeyValueStore, ReaderUi } from "../core/ports";
-import { furthestAtOpening, resumeTarget } from "../core/placing";
+import { firstChapter, resumeTarget } from "../core/placing";
 import { neutraliseBook } from "../core/sanitize";
 import { FRAME_GUARD } from "./frameGuard";
 import type { Replier } from "./pageChannel";
@@ -236,8 +236,7 @@ export class ReaderHostPage {
       ? fetchSource(book, this.deps.fetch)
       : bridgeSource(book, (offset, length) => this.emitter!.request("readBytes", { offset, length }));
     const state: EngineState = {
-      lastAtom: payload.saved.bookmark, allowJump: false,
-      maxAtom: furthestAtOpening(payload.saved, payload.fromChapterStart, payload.manifest.atoms),
+      lastAtom: payload.saved.bookmark, maxAtom: Math.max(payload.saved.bookmark, firstChapter(payload.manifest.atoms)), allowJump: false,
       mapped: payload.state.mapped, finished: payload.state.finished, epoch: payload.state.epoch,
       paused: payload.state.reportingPaused, marks: payload.highlights.map(highlightMark), sectionAtom: [],
     };
