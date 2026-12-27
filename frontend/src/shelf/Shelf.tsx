@@ -467,10 +467,10 @@ export function Shelf({
   };
   // Things to try (ADR 0069): the cast to look at is the free taste's own book, once it is chosen.
   const notes = useFirstNotes();
-  const consentMissing = !!useAiConsentNeed();
+  const consent = useAiConsentNeed();
   const castBook = books?.find((book) => book.book_id === (standing?.taste?.book_id ?? spotlightId));
   const toTry = spoken && spoken.id === spotlightId ? thingsToTry(notes, {
-    language: spoken.language, chat: chat && !!castBook, standing: session === undefined ? undefined : standing, consentMissing,
+    language: spoken.language, chat: chat && !!castBook, standing: session === undefined ? undefined : standing, consent,
     names: namesOnPage(), history: !!onHistory && offersHistory(session),
   }) : [];
   const tryOut = (deed: Deed) => {

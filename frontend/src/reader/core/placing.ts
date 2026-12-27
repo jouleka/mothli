@@ -9,11 +9,19 @@ export type ResumeTarget =
   | { goTo: string | number };
 
 const EXTERNAL_HREF = /^(?:[a-z][a-z\d+.-]*:|\/\/)/i;
+/** The engine decodes a file's name to find it: one with a bare "%" would open a blank page. */
+const opens = (href: string) => { try { decodeURI(href); return true; } catch { return false; } };
 
 /** The first of the book's own chapters: a book nobody has begun opens there, past the cover, the
- * publisher's or free library's notice and the contents, which are a page turn back. -1 from a
- * server that did not number the chapters. */
-export const firstChapter = (atoms: Atom[]) => atoms.findIndex((atom) => atom.content_number != null);
+ * publisher's or free library's notice and the contents, which are a page turn back. A chapter of
+ * pictures alone has no number, only its name. -1 from a server that did not number the chapters. */
+export const firstChapter = (atoms: Atom[]) => atoms.findIndex(({ content_number, title }) =>
+  content_number != null || (content_number === null && /^chapter\b/i.test(title)));
+
+/** The furthest piece the reader has been in as the book opens: opening on the first chapter is no
+ * leap. A saved spot says where they were, so there the bookmark alone counts. */
+export const furthestAtOpening = (saved: { cfi?: string | null; bookmark: number }, fromChapterStart: boolean, atoms: Atom[]) =>
+  saved.cfi && !fromChapterStart ? saved.bookmark : Math.max(saved.bookmark, firstChapter(atoms));
 
 /** The saved CFI when there is one (and a retry did not ask for the chapter's start). Older imports
  * may have a completed-chapter bookmark without a CFI: resume at the next unread atom only when the
@@ -49,7 +57,7 @@ export function resumeTarget(
     ? href.slice(href.indexOf("#"))
     : "";
   const target =
-    sectionHref && !EXTERNAL_HREF.test(sectionHref)
+    sectionHref && !EXTERNAL_HREF.test(sectionHref) && opens(sectionHref)
       ? `${sectionHref.split("#")[0]}${fragment}`
       : 0;
   return { goTo: target };

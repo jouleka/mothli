@@ -635,7 +635,7 @@ export function ReaderPage({
     const offered = () => mayOfferTaste(mothliStanding(), aiConsentNeed(), bookId) &&
       !firstNotes().has(tasteNote(aiConsentNeed(), bookId));
     if (offered() && chaptersFinished(manifest.atoms, bookmark) <= TASTE_CHAPTERS) {
-      const asked = aiConsentNeed() ? Promise.resolve(true) : api.taste(bookId)
+      const asked = aiConsentNeed() ? Promise.resolve(navigator.onLine) : api.taste(bookId)
         .then((found) => found.status === "open" && !found.book_id, () => aiConsentNeed() === "asked");
       const late = new Promise<boolean>((resolve) => window.setTimeout(resolve, TASTE_WAIT_MS, false));
       void Promise.race([asked, late]).then((open) => {

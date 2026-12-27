@@ -158,7 +158,7 @@ describe("reader startup and search boundaries", () => {
   test("a new book opens on its first chapter and keeps the place there", async () => {
     const book = await mocks.manifest();
     mocks.manifest.mockResolvedValue({ ...book, atoms: book.atoms.map((one: object, index: number) => (
-      { ...one, content_number: index === 2 ? 1 : null })) });
+      index === 2 ? { ...one, content_number: 1 } : { ...one, title: "", content_number: null })) });
     mocks.position.mockResolvedValue({ bookmark: 0, cfi: null, position_epoch: 0 });
     render(<ReaderPage bookId="b" onBack={() => {}} />);
     await waitFor(() => expect(mocks.goTo).toHaveBeenCalledWith(book.atoms[2].href));
@@ -166,6 +166,32 @@ describe("reader startup and search boundaries", () => {
       detail: { cfi: "2:start", section: { current: 2 } },
     })));
     await waitFor(() => expect(mocks.putPosition).toHaveBeenCalled());
+  });
+
+  // Catches: Chapter 1 beginning on the right of a two-page spread and nothing on it counted, so the
+  // chapter was never finished.
+  test("a spread that opens the first chapter beside the front matter counts from its heading", async () => {
+    const atoms = ["one", "two"].map((id, index) => ({
+      ordinal: index + 1, href: `c1.html#${id}`, title: `Chapter ${index + 1}`, char_len: 100, content_number: index + 1 }));
+    mocks.manifest.mockResolvedValue({ book_id: "b", mode: "anchor-driven", book_type: "novel", atoms });
+    mocks.makeBook.mockResolvedValue({ sections: [{ id: "c1.html" }],
+      toc: atoms.map((atom) => ({ href: atom.href })), destroy: mocks.destroyBook });
+    mocks.position.mockResolvedValue({ bookmark: 0, cfi: null, position_epoch: 0 });
+    render(<ReaderPage bookId="b" onBack={() => {}} />);
+    await waitFor(() => expect(mocks.goTo).toHaveBeenCalledWith("c1.html#one"));
+    const doc = document.implementation.createHTMLDocument("book");
+    doc.body.innerHTML = "<p>The Project Gutenberg eBook of B</p><h2 id='one'>One</h2><p>It begins.</p><h2 id='two'>Two</h2>";
+    const spread = doc.createRange();
+    spread.setStart(doc.querySelector("p")!.firstChild!, 0);
+    spread.setEnd(doc.querySelectorAll("p")[1].firstChild!, 10);
+    const view = document.querySelector("foliate-view")!;
+    const getCFI = vi.fn((_index: number, range: Range) => `heading ${(range.startContainer as Element).id}`);
+    Object.assign(view, { getCFI });
+    act(() => view.dispatchEvent(new CustomEvent("relocate", {
+      detail: { cfi: "front", section: { current: 0 }, range: spread } })));
+    expect(document.body.textContent).toMatch(/Chapter 1 of 2/);
+    await waitFor(() => expect(mocks.putPosition).toHaveBeenCalled());
+    expect(mocks.putPosition.mock.calls[0]).toContain("heading one");
   });
 
   test("an immediate conversation confirms the jump's position before its page source", async () => {

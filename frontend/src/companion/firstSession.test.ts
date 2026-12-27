@@ -3,7 +3,7 @@ import { createFirstSession, thingsToTry, type MothliStanding } from ".";
 
 const shown = (notes: string[], now: Partial<Parameters<typeof thingsToTry>[1]> = {}) =>
   thingsToTry(new Set(["began", ...notes]), { language: "en", chat: true, standing: { state: "paying", why: null },
-    consentMissing: false, names: true, history: true, ...now })
+    consent: null, names: true, history: true, ...now })
     .map(({ deed, done }) => done ? `${deed} done` : deed).join(", ");
 const fresh = (taste?: MothliStanding["taste"]): MothliStanding => ({ state: "new", why: null, taste });
 
@@ -18,12 +18,14 @@ test("Things to try are what this reader can do now, and what they have done", (
   expect(shown([], { standing: null })).toBe("word, line, list");
   expect(shown([], { standing: undefined })).toBe("word, cast, name, line, list");   // local mode
   expect(shown(["done:word", "done:cast", "done:line"], { standing: null, history: false })).toBe("");
-  expect(shown([], { language: "fr", consentMissing: true })).toBe("line, list");
+  expect(shown([], { language: "fr", consent: "no" })).toBe("line, list");
+  // Never answered: the cast asks them. No name is marked before they agree, plan or not.
+  expect(shown([], { consent: "asked" })).toBe("word, cast, line, list");
   // Nothing left to do now; the word row comes back with an English book.
   expect(shown(["done:line"], { language: "fr", chat: false, history: false })).toBe("");
   expect(shown(["done:line"], { chat: false, history: false })).toBe("word, line done");
   expect(shown(["hidden"])).toBe("");
-  expect(thingsToTry(new Set(), { language: "en", chat: true, standing: null, consentMissing: false, names: true, history: true })).toEqual([]);
+  expect(thingsToTry(new Set(), { language: "en", chat: true, standing: null, consent: null, names: true, history: true })).toEqual([]);
 });
 
 // Catches: one reader's notes shown to another, or lost where storage is full.

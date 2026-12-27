@@ -1,7 +1,7 @@
 // @vitest-environment node
 import { describe, expect, test } from "vitest";
 import type { Atom } from "../../api";
-import { resumeTarget } from "./placing";
+import { firstChapter, furthestAtOpening, resumeTarget } from "./placing";
 import { admitInto, pageReport, sharedPageAtom, type GuardState } from "./relocation";
 
 const atoms = (hrefs: string[]): Atom[] =>
@@ -84,14 +84,26 @@ describe("resumeTarget (placing)", () => {
     const book = atoms(["c1.xhtml", "https://example.org/c2.xhtml", "c3.xhtml"]);
     expect(resumeTarget({ cfi: null, bookmark: 0 }, false, book, "file-driven", sectionAtom, sections)).toEqual({ goTo: 0 });
     expect(resumeTarget({ cfi: null, bookmark: 1 }, false, book, "file-driven", sectionAtom, sections)).toEqual({ goTo: 0 });
+    expect(resumeTarget({ cfi: null, bookmark: 1 }, false, atoms(["c1.xhtml", "100% c2.xhtml"]), "file-driven", [0, 1], ["c1.xhtml", "100% c2.xhtml"]))
+      .toEqual({ goTo: 0 });
   });
   // Catches: a free-library book opening on the library's notice and the contents list.
   test("a new book opens on the first of its own chapters, where the server numbers them", () => {
-    const book = atoms(["cover.xhtml", "notice.xhtml", "c1.xhtml#start"]).map((one, index) => ({ ...one, content_number: index === 2 ? 1 : null }));
+    const book = atoms(["cover.xhtml", "notice.xhtml", "c1.xhtml#start"]).map((one, index) => (index === 2 ? { ...one, content_number: 1 } : { ...one, title: "", content_number: null }));
     const open = (saved: { cfi: string | null; bookmark: number }) =>
       resumeTarget(saved, false, book, "file-driven", [0, 1, 2], ["cover.xhtml", "notice.xhtml", "c1.xhtml"]);
     expect(open({ cfi: null, bookmark: 0 })).toEqual({ goTo: "c1.xhtml#start" });
     expect(open({ cfi: "epubcfi(/6/2!/4)", bookmark: 0 })).toEqual({ exact: "epubcfi(/6/2!/4)" }); // turned back to the cover
+  });
+  // Catches: Chapter 1 skipped because it is pictures alone, which the server does not number; and
+  // a leap past Chapter 1 let through for a reader who had stopped on the contents page.
+  test("a first chapter of pictures alone is where the book opens; from a saved spot only the bookmark counts", () => {
+    const book = atoms(["contents.xhtml", "c1.xhtml", "c2.xhtml"]).map((one, index) => (
+      { ...one, title: ["Contents", "Chapter 1", "Chapter 2"][index], content_number: index === 2 ? 1 : null }));
+    expect(firstChapter(book)).toBe(1);
+    expect(furthestAtOpening({ cfi: null, bookmark: 0 }, false, book)).toBe(1);
+    expect(furthestAtOpening({ cfi: "epubcfi(/6/2!/4)", bookmark: 0 }, false, book)).toBe(0);
+    expect(furthestAtOpening({ cfi: "epubcfi(/6/2!/4)", bookmark: 0 }, true, book)).toBe(1); // a retry opens on Chapter 1
   });
   test("anchor-driven books find the chapter's file by its href", () => {
     const book = atoms(["text.xhtml#c1", "text.xhtml#c2", "text.xhtml#c3"]);

@@ -311,6 +311,9 @@ export class ReaderEngine {
     let shownDoc: Document | null = null;
     // Where front matter shares the first chapter's file, that chapter starts a page of its own.
     const [firstFile, firstId] = (m.atoms[firstChapter(m.atoms)]?.href ?? "").split("#");
+    const firstHeading = (doc: Document | null | undefined, index: number) =>
+      firstId && normalizeHref(bookSections[index]?.id ?? "") === normalizeHref(firstFile)
+        ? doc?.getElementById(firstId) ?? null : null;
     const gestures = touchGestures(() => view.renderer as unknown as SnapRenderer, () => sectionIsRtl(shownDoc));
     const watchTouches = gestures.watch;
     view.addEventListener("load", (event) => {
@@ -318,8 +321,7 @@ export class ReaderEngine {
         event as CustomEvent<{ doc: Document; index: number }>
       ).detail;
       shownDoc = doc;
-      if (firstId && normalizeHref(bookSections[index]?.id ?? "") === normalizeHref(firstFile))
-        doc.getElementById(firstId)?.style.setProperty("break-before", "column");
+      firstHeading(doc, index)?.style.setProperty("break-before", "column");
       watchTouches(doc);
       doc.addEventListener("pointerdown", () => {
         if (!dead()) reportReaderPagePress(view);
@@ -413,9 +415,18 @@ export class ReaderEngine {
         relocation.blank = true;
         return deliver(relocation, null);
       }
-      const range = d.range;
-      let atom = range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", range, "start")
+      let atom = d.range ? atomAtRange(m.atoms, bookSections[idx]?.id ?? "", d.range, "start")
         ?? sectionAtom[idx] ?? -1 : sectionAtom[idx] ?? -1;
+      // A two-page spread can hold the end of the front matter on its left and the first chapter's
+      // opening on its right: it counts from the chapter's heading.
+      const heading = atom < 0 && d.range ? firstHeading(d.range.startContainer.ownerDocument, idx) : null;
+      if (heading && d.range?.comparePoint(heading, 0) === 0) {
+        d.range = d.range.cloneRange();
+        d.range.setStart(heading, 0);
+        d.cfi = relocation.cfi = view.getCFI(idx, d.range);
+        atom = atomAtRange(m.atoms, bookSections[idx]?.id ?? "", d.range, "start") ?? -1;
+      }
+      const range = d.range;
       atom = sharedPageAtom(atom, state.finished,
         range ? () => atomAtRange(m.atoms, bookSections[idx]?.id ?? "", range, "end") : null);
       // Front/back matter, in a file of its own or ahead of chapter one in that chapter's file:
