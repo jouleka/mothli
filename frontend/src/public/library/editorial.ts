@@ -218,6 +218,44 @@ const reviews: Record<number, Review> = {
       116: { label: "Chapter 116", people: { "Papal States": null } },
     },
   },
+  146: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "A Little Princess characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // This edition's page runs from Chapter 4, so a stop's number is three behind its chapter's.
+    stops: {
+      1: {
+        label: "Chapter 4",
+        people: {
+          Sara: "A pupil at Miss Minchin’s school. Lottie calms down for her when no one else can manage it.",
+          "Miss Minchin": { role: "The head of the Select Seminary, where Sara is a pupil. Miss Amelia is her sister.", also: [] },
+          Lottie: { role: "One of the youngest pupils, known for her tantrums. Sara offers to be her mamma.", also: ["Miss Legh"] },
+          "Miss Legh": null,
+        },
+        // Chapter 1 says they are sisters, so it is no surprise here.
+        add: [["Miss Amelia", "Also it was true that while Lottie disliked Miss Minchin, who was cross, and Miss Amelia, who was foolishly indulgent, she rather liked Sara, little as she knew her.", "Miss Minchin’s sister, who helps her run the school. She has no luck stopping Lottie’s tantrum."]],
+      },
+      // Below: second cards for people already met, and a doll in a box.
+      2: { label: "Chapter 5", people: { "Mademoiselle Sara": null } },
+      3: { label: "Chapter 6", people: { "Miss Sara": null } },
+      4: { label: "Chapter 7", people: { Doll: null } },
+      // Sara makes up names for the Large Family. The book gives Donald's real one in Chapter 10,
+      // his father's in Chapter 12 and his mother's in Chapter 18.
+      7: { label: "Chapter 10", people: { Donald: { role: "The boy with the sixpence, from the Large Family. Guy Clarence is the name Sara made up for him.", also: ["Guy Clarence"] } } },
+      9: { label: "Chapter 12", people: {
+        "Mr. Carmichael": { role: "The father of the Large Family. Mr. Montmorency is the name Sara made up for him.", also: ["Carmichael", "Mr. Montmorency"] },
+        "Mr. Montmorency": null,
+        "Mrs. Montmorency": "The mother of the Large Family, by the name Sara made up for her.",
+      } },
+      10: { label: "Chapter 13", people: { "Guy Clarence": null } },
+      12: { label: "Chapter 15", people: { "Miss Ermengarde": null } },
+      // A misprint in this edition.
+      14: { label: "Chapter 17", people: { "Mr. Carrrisford": null } },
+      15: { label: "Chapter 18", people: {
+        "Mrs. Carmichael": { updates: "Mrs. Montmorency", role: "The mother of the Large Family. Sara had called her Mrs. Montmorency." },
+        "Miss Crewe": null,
+      } },
+    },
+  },
   12: {
     description: "Follow Alice through the looking-glass with character notes, recaps and discussion questions for all 12 chapters, including Shaking and Waking.",
     stops: {
