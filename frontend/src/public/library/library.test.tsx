@@ -435,6 +435,35 @@ describe("the picker", () => {
     expect(JSON.stringify(dracula.cast[0])).not.toMatch(/fiancée|Slovaks|Renfield/);
   });
 
+  // Catches: Villefort given his father's name, places and a book title listed as people, and
+  // anything about the two of them shown before the chapter that says it.
+  test("Monte Cristo keeps Villefort and Noirtier apart, and lists no places as people", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 1184)!;
+    const met = (chapter: number, name: string) =>
+      book.cast.find(s => s.chapter === chapter)!.people.find(p => p.name === name);
+    expect(met(6, "M. Villefort")!.also).toEqual(["M. de Villefort", "Villefort"]);
+    expect(met(6, "Noirtier")!.role).toContain("Villefort’s father");
+    expect(met(12, "M. Villefort")!.also).toContain("Gérard");
+    expect(JSON.stringify(book.cast.filter(s => s.chapter < 6).map(s => s.people))).not.toMatch(/Noirtier|Villefort/);
+    expect(JSON.stringify(book.cast.filter(s => s.chapter < 12).map(s => s.people))).not.toContain("Gérard");
+    const names = book.cast.flatMap(s => s.people.map(p => p.name));
+    for (const wrong of ["Marseilles", "General Monarchy", "M. Nortier", "De Villefort", "Gérard", "Madame Franz",
+      "Mademoiselle Noirtier de Villefort"]) expect(names).not.toContain(wrong);
+    for (const [index, section] of book.cast.entries()) for (const p of section.people) {
+      expect(p.from, `${p.name}, section ${index + 1}`).toBeLessThanOrEqual(section.chapter);
+    }
+
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const shown = () => [...container.querySelectorAll("[data-view] .lb-person h4")].map(h => h.textContent);
+    fireEvent.change(select, { target: { value: "11" } });
+    expect(shown().filter(n => n === "M. Villefort" || n === "Noirtier").sort()).toEqual(["M. Villefort", "Noirtier"]);
+    fireEvent.change(select, { target: { value: "4" } });
+    expect(shown()).not.toContain("Noirtier");
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {
