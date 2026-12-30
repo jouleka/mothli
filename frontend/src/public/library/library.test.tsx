@@ -555,6 +555,49 @@ describe("the picker", () => {
     expect(roleOf("Miss Briggs")).toEqual([expect.stringContaining("Miss Crawley’s companion")]);
   });
 
+  // Catches: one person listed again under another form of address, words that aren't people, a
+  // card quoting a line about the man's father, and a name shown before the chapter that gives it.
+  test("Jane Eyre lists each person once, and no one's later name early", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 1260)!;
+    const met = (label: string, name: string) =>
+      book.cast.find(s => s.label === label)!.people.find(p => p.name === name);
+    expect(met("Chapter I", "John Reed")!.also).toEqual(["Master John"]);
+    expect(met("Chapter III", "Mrs. Reed")!.also).toEqual(["Aunt Reed", "Missis"]);
+    expect(met("Chapter X", "Bessie")!.also).toEqual(["Mrs. Leaven"]);
+    expect(met("Chapter XVI", "Lord Ingram")!.line).not.toContain("Old Lord Ingram");
+    expect(met("Chapter XXIX", "Mr. Rivers")!.line).not.toContain("Old Mr. Rivers");
+    expect(met("Chapter XXIX", "Mary Rivers")!.role).toContain("St. John");
+    const names = book.cast.flatMap(s => s.people.filter(p => !p.updates).map(p => p.name));
+    expect(new Set(names).size).toBe(names.length);
+    for (const gone of ["Master Reed", "Mr. John", "Missis", "Aunt Reed", "Miss Jane", "Miss Adèle", "Tedo", "Janet",
+      "Madam Mope", "Lord Himself", "Hope", "Lamb", "Hindostanee", "Queen Boadicea"]) expect(names).not.toContain(gone);
+    // The old card "Mary Ingram" came back whenever a later chapter said Mary Rivers.
+    expect(names).not.toContain("Mary Ingram");
+    const before = (label: string) =>
+      JSON.stringify(book.cast.slice(0, book.cast.findIndex(s => s.label === label)).map(s => s.people));
+    for (const [label, later] of [["Chapter X", /Leaven/], ["Chapter XIII", /Edward|Rowland/], ["Chapter XXIV", /John Eyre/],
+      ["Chapter XXVI", /Bertha|Mrs\. Rochester/], ["Chapter XXIX", /Rivers|Elliott/], ["Chapter XXXI", /Rosamond/]] as const) {
+      expect(before(label), label).not.toMatch(later);
+    }
+
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const cardsOf = (name: string) =>
+      [...container.querySelectorAll("[data-view] .lb-person")].filter(c => c.querySelector("h4")!.textContent === name);
+    const upTo = (label: string) =>
+      fireEvent.change(select, { target: { value: String(book.cast.findIndex(s => s.label === label)) } });
+    upTo("Chapter IX");
+    expect(cardsOf("Bessie")).toHaveLength(1);
+    expect(cardsOf("Bessie")[0].textContent).not.toContain("Leaven");
+    upTo("Chapter X");
+    expect(cardsOf("Bessie")).toHaveLength(1);
+    expect(cardsOf("Bessie")[0].textContent).toContain("Also called Mrs. Leaven");
+    upTo("Chapter XXXVIII");
+    for (const name of ["Mrs. Reed", "John Reed", "Mr. Rochester", "Jane Eyre", "Miss Oliver"]) expect(cardsOf(name), name).toHaveLength(1);
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {
