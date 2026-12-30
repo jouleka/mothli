@@ -256,6 +256,112 @@ const reviews: Record<number, Review> = {
       } },
     },
   },
+  599: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "Vanity Fair characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // Two people on one card, or a card with a line about someone else of the same name.
+    stops: {
+      1: { label: "Chapter I", people: {
+        "Miss Sedley": "A merchant’s daughter, going home after six years at Miss Pinkerton’s school.",
+        // The letter and "her elder sister" make them two people from the first page.
+        "Miss Pinkerton": { role: "The head of the school on Chiswick Mall. Jemima is her younger sister.", also: [] },
+        Jemima: { role: "Miss Pinkerton’s kinder younger sister, who does the work of the house.", also: ["Miss Jemima Pinkerton"] },
+        "Miss Briggs": "One of Amelia’s schoolfellows.",
+      } },
+      8: {
+        label: "Chapter VIII", people: { "Miss Crawley": null },
+        add: [["Miss Rose Crawley", "\"Miss Crawley, Miss Rose Crawley,\" said Mr. Crawley, \"your laughter strikes me as being exceedingly out of place.\"", "One of Sir Pitt’s two daughters. Becky has come to teach them."]],
+      },
+      9: {
+        label: "Chapter IX",
+        add: [["Miss Crawley", "…though the Baronet proposed to borrow this money of her on mortgage, Miss Crawley declined the offer, and preferred the security of the funds.", "Sir Pitt’s rich, unmarried half-sister. Rose, his daughter, is a different Miss Crawley."]],
+      },
+      // The companion takes over the schoolgirl's card: every later "Miss Briggs" is this one.
+      11: { label: "Chapter XI", people: {
+        "Miss Briggs": { updates: "Miss Briggs", role: "Miss Crawley’s companion. The Miss Briggs at school with Amelia was someone else.", line: "\"When I come into the country,\" she says (for she has a great deal of humour), \"I leave my toady, Miss Briggs, at home.\"" },
+      } },
+      19: { label: "Chapter XIX", people: {
+        James: { role: "Mrs. Bute Crawley’s son.", line: "When my poor James was in the smallpox, did I allow any hireling to nurse him?" },
+      } },
+      28: { label: "Chapter XXVIII", people: {
+        "Peggy O'Dowd": { role: "Major O’Dowd’s wife, the Mrs. O’Dowd who looks after Amelia.", line: "\"'Deed then they are, and bigger, Peggy,\" the Major said." },
+      } },
+      35: { label: "Chapter XXXV", people: {
+        Mary: { role: "The landlord’s little girl, a favourite of Amelia’s.", line: "\"Go downstairs, little Mary,\" said he presently to the child, \"I want to speak to Mrs. Osborne.\"" },
+      } },
+      39: { label: "Chapter XXXIX", people: {
+        Betsy: { role: "Miss Horrocks, the butler’s daughter, now housekeeper at Queen’s Crawley.", line: "\"Law, Betsy, how could you go for to tell such a wicked story!\" said Hester, the little kitchen-maid late on her promotion…" },
+      } },
+      47: {
+        label: "Chapter XLVII",
+        people: {
+          "George Gaunt": { role: "Lord Steyne’s younger son, called home from Vienna to marry. Lord Gaunt is his brother.", also: ["Lord George Gaunt"], line: "…the Lord George Gaunt was desired to return from Vienna, where he was engaged in waltzing and diplomacy, and to contract a matrimonial alliance with the Honourable Joan…" },
+          "Father Mole": { role: "Lady Steyne’s priest. Lord Steyne likes to set him arguing with the boys’ tutor.", line: "…setting the boys' tutor, the Reverend Mr. Trail (now my Lord Bishop of Ealing) on her ladyship's director, Father Mole, over their wine…" },
+        },
+        add: [["Lord Gaunt", "My Lord Gaunt married, as every person who frequents the Peerage knows, the Lady Blanche Thistlewood, a daughter of the noble house of Bareacres…", "Lord Steyne’s elder son and heir, married to Lady Blanche. George Gaunt is his brother."]],
+      },
+      50: { label: "Chapter L", people: {
+        "Mr. Brown": { role: "The name on the address Amelia gives when she advertises for pupils.", also: [], line: "Amelia passes the door wistfully many a time, in hopes that Mr. Brown will have some news to give her, but he never beckons her in." },
+      } },
+      55: { label: "Chapter LV", people: {
+        "Mr. Trotter": { role: "Becky’s footman.", line: "\"I shawn't,\" said Trotter the footman; \"turn out yourself.\"" },
+      } },
+      59: { label: "Chapter LIX", people: {
+        Polly: { role: "Mary Clapp, Amelia’s young confidante.", line: "She and her young confidante, Miss Mary, had talked over the matter most fully, the very night of the Major's visit, beyond which time the impetuous Polly could not refrain from talking of the discovery which she had made…" },
+      } },
+      61: { label: "Chapter LXI", people: {
+        Rosa: { role: "The Bullocks’ little daughter, and Georgy’s cousin.", line: "\"Rosa, go and kiss your dear cousin,\" Mrs. Frederick said." },
+      } },
+    },
+  },
+  141: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "Mansfield Park characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    stops: {
+      // The first page marries off all three sisters, so their married names are no surprise here.
+      1: {
+        label: "Chapter I",
+        people: {
+          "Sir Thomas": "The baronet at Mansfield Park. He marries Miss Maria Ward.",
+          "Miss Ward": { role: "One of three sisters. She becomes Mrs. Norris.", also: [] },
+          "Miss Frances": "The sister who marries a lieutenant of marines. She becomes Mrs. Price, and her family call her Fanny.",
+        },
+        add: [["Miss Maria Ward", "About thirty years ago Miss Maria Ward, of Huntingdon, with only seven thousand pounds, had the good luck to captivate Sir Thomas Bertram, of Mansfield Park…", "The sister who marries Sir Thomas. She becomes Lady Bertram.", "Miss Maria"]],
+      },
+      // The extractor's line was about her mother, the Fanny of Chapter I.
+      2: { label: "Chapter II", people: {
+        Fanny: { role: "Mrs. Price’s eldest daughter, who comes to live at Mansfield Park.", also: ["Fanny Price"], line: "Fanny Price was at this time just ten years old, and though there might not be much in her first appearance to captivate, there was, at least, nothing to disgust her relations." },
+      } },
+      // Here "Mr. Price" is William, who has a card. Every later one is his father, met in Chapter XXXVIII.
+      25: { label: "Chapter XXV", people: { "Mr. Price": null } },
+      38: {
+        label: "Chapter XXXVIII",
+        add: [["Mr. Price", "With an acknowledgment that he had quite forgot her, Mr. Price now received his daughter…", "Fanny’s father, at home in Portsmouth."]],
+      },
+    },
+  },
+  834: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "The Memoirs of Sherlock Holmes characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // Two stories have a father and a son on one card.
+    stops: {
+      1: { label: "Chapter I", people: { "Dr. Watson": "Holmes’s friend, who tells most of these stories." } },
+      5: {
+        label: "Chapter V",
+        people: {
+          "Mr. Trevor": { role: "Victor Trevor’s father, a wealthy landowner at Donnithorpe in Norfolk.", also: [], line: "…a maid came out to say that there was a man at the door who wanted to see Mr. Trevor." },
+        },
+        add: [["Victor Trevor", "“You never heard me talk of Victor Trevor?” he asked. “He was the only friend I made during the two years I was at college.", "Holmes’s college friend, who invites him to stay at his father’s house."]],
+      },
+      7: {
+        label: "Chapter VII",
+        people: {
+          "Alec Cunningham": { role: "Old Mr. Cunningham’s son.", also: ["Mr. Alec Cunningham", "Mr. Alec"], line: "“You’ll want it,” said young Alec Cunningham. “Why, I don’t see that we have any clue at all.”" },
+        },
+        add: [["Mr. Cunningham", "Old Mr. Cunningham was at that window—the second on the left—and he saw the fellow get away just to the left of that bush.", "The leading man of the neighbourhood, by Colonel Hayter’s account. Alec is his son."]],
+      },
+    },
+  },
   12: {
     description: "Follow Alice through the looking-glass with character notes, recaps and discussion questions for all 12 chapters, including Shaking and Waking.",
     stops: {
