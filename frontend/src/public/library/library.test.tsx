@@ -498,6 +498,63 @@ describe("the picker", () => {
     expect(shown()).not.toContain("Mrs. Montmorency");
   });
 
+  // Catches: relatives given each other's names, a card quoting a line about someone else of the
+  // same name, and either of two namesakes shown before the chapter they are met in.
+  test("Vanity Fair, Mansfield Park and the Memoirs keep relatives and namesakes apart", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const bookOf = (pg: number) => BOOKS.find(b => b.pg === pg)!;
+    const met = (pg: number, label: string, name: string) =>
+      bookOf(pg).cast.find(s => s.label === label)!.people.find(p => p.name === name);
+    const before = (pg: number, label: string) => {
+      const { cast } = bookOf(pg);
+      return cast.slice(0, cast.findIndex(s => s.label === label)).flatMap(s => s.people.map(p => p.name));
+    };
+
+    // Vanity Fair: sisters, an aunt and her niece, brothers, and two women called Miss Briggs.
+    expect(met(599, "Chapter I", "Miss Pinkerton")!.also).toEqual([]);
+    expect(met(599, "Chapter I", "Jemima")!.also).toEqual(["Miss Jemima Pinkerton"]);
+    expect(met(599, "Chapter VIII", "Miss Rose Crawley")).toBeTruthy();
+    expect(before(599, "Chapter IX")).not.toContain("Miss Crawley");
+    expect(met(599, "Chapter IX", "Miss Crawley")!.also).toEqual([]);
+    expect(met(599, "Chapter XI", "Miss Briggs")!.line).toContain("my toady");
+    expect(met(599, "Chapter XLVII", "George Gaunt")!.also).toEqual(["Lord George Gaunt"]);
+    expect(met(599, "Chapter XLVII", "Lord Gaunt")!.also).toEqual([]);
+    expect(before(599, "Chapter XLVII").join("|")).not.toMatch(/Gaunt/);
+    for (const [label, name, other] of [
+      ["Chapter XIX", "James", "James the First"], ["Chapter XXVIII", "Peggy O'Dowd", "puddle"], ["Chapter XXXV", "Mary", "John or Mary"],
+      ["Chapter XXXIX", "Betsy", "for dinner"], ["Chapter XLVII", "Father Mole", "Lady de la Mole"], ["Chapter L", "Mr. Brown", "novelist"],
+      ["Chapter LV", "Mr. Trotter", "Mr. Sedley"], ["Chapter LIX", "Polly", "Master Omnium"], ["Chapter LXI", "Rosa", "Sir Pitt"],
+    ]) expect(met(599, label, name)!.line, name).not.toContain(other);
+
+    // Mansfield Park: the three Ward sisters, the two Fannys, and William and his father.
+    expect(met(141, "Chapter I", "Miss Ward")!.also).toEqual([]);
+    expect(met(141, "Chapter I", "Miss Maria Ward")!.also).toEqual(["Miss Maria"]);
+    expect(met(141, "Chapter II", "Fanny")!.line).not.toContain("angry letter");
+    expect(before(141, "Chapter XXXVIII")).not.toContain("Mr. Price");
+    expect(met(141, "Chapter XXXVIII", "Mr. Price")!.role).toContain("father");
+
+    // The Memoirs: a father and a son in each of two stories.
+    expect(met(834, "Chapter V", "Mr. Trevor")!.also).toEqual([]);
+    expect(met(834, "Chapter V", "Victor Trevor")!.also).toEqual([]);
+    expect(met(834, "Chapter VII", "Alec Cunningham")!.also).toEqual(["Mr. Alec Cunningham", "Mr. Alec"]);
+    expect(met(834, "Chapter VII", "Mr. Cunningham")!.role).toContain("Alec is his son");
+
+    const { container } = render(<BookPage book={bookOf(599)} books={[bookOf(599)]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const cards = () => [...container.querySelectorAll("[data-view] .lb-person")];
+    const roleOf = (name: string) =>
+      cards().filter(c => c.querySelector("h4")!.textContent === name).map(c => c.querySelector(".lb-person-role")?.textContent);
+    const upTo = (label: string) =>
+      fireEvent.change(select, { target: { value: String(bookOf(599).cast.findIndex(s => s.label === label)) } });
+    upTo("Chapter I");
+    expect(roleOf("Miss Pinkerton")).toHaveLength(1);
+    expect(roleOf("Jemima")).toHaveLength(1);
+    expect(roleOf("Miss Briggs")).toEqual(["One of Amelia’s schoolfellows."]);
+    upTo("Chapter XI");
+    expect(roleOf("Miss Briggs")).toEqual([expect.stringContaining("Miss Crawley’s companion")]);
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {
