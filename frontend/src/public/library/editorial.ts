@@ -256,6 +256,133 @@ const reviews: Record<number, Review> = {
       } },
     },
   },
+  1260: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "Jane Eyre characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // Most null cards are a second card for someone already met; the rest are noted.
+    stops: {
+      1: {
+        label: "Chapter I",
+        people: {
+          "Mrs. Reed": "The mother of Eliza, John and Georgiana. Jane lives in her house.",
+          "Master Reed": null, "Master John": null,
+          // What John calls Jane.
+          "Madam Mope": null,
+        },
+        add: [["John Reed", "John Reed was a schoolboy of fourteen years old; four years older than I, for I was but ten…", "Mrs. Reed’s son. He bullies Jane and makes her call him Master Reed.", "Master John"]],
+      },
+      2: { label: "Chapter II", people: {
+        "Jane Eyre": "The narrator, an orphan of ten in her aunt’s house.",
+        Eliza: "One of Mrs. Reed’s two daughters.",
+        Georgiana: "One of Mrs. Reed’s two daughters.",
+        Abbot: "Mrs. Reed’s maid. Bessie calls her Miss Abbot.", "Miss Abbot": null,
+        "Miss Jane": null,
+        "Mr. Reed": "Mrs. Reed’s late husband. He was Jane’s uncle, her mother’s brother.",
+      } },
+      3: { label: "Chapter III", people: {
+        "Mrs. Reed": { updates: "Mrs. Reed", role: "Jane’s aunt by marriage. The servants call her Missis.", also: ["Aunt Reed", "Missis"], line: "“I don’t know: I asked Aunt Reed once, and she said possibly I might have some poor, low relations called Eyre, but she knew nothing about them.”" },
+        "Aunt Reed": null, "Miss Georgiana": null,
+      } },
+      4: { label: "Chapter IV", people: { "Uncle Reed": null } },
+      // From a sermon: not a character.
+      7: { label: "Chapter VII", people: { "Lord Himself": null } },
+      10: {
+        label: "Chapter X",
+        people: {
+          Bessie: { updates: "Bessie", role: "The nurse from Gateshead, now married to Robert Leaven.", also: ["Mrs. Leaven"], line: "“You’re not grown so very tall, Miss Jane, nor so very stout,” continued Mrs. Leaven." },
+          "Mrs. Leaven": null, Missis: null, "Mr. John": null,
+          // Eliza, the elder sister.
+          "Miss Reed": null,
+          "Mr. Eyre": "A visitor who once asked for Jane at Gateshead. Bessie believes he is her father’s brother.",
+        },
+        add: [["Robert Leaven", "“Yes; nearly five years since to Robert Leaven, the coachman; and I’ve a little girl besides Bobby there, that I’ve christened Jane.”", "The coachman at Gateshead and Bessie’s husband."]],
+      },
+      11: { label: "Chapter XI", people: {
+        Adèle: { role: "Jane’s pupil at Thornfield. Mrs. Fairfax calls her Miss Adela.", also: ["Miss Varens", "Miss Adela"] },
+        "Miss Varens": null, "Miss Adela": null, "Mademoiselle Adela": null, "Madame Fairfax": null,
+        // Jane's wrong guess at her pupil's name.
+        "Miss Fairfax": null,
+      } },
+      12: { label: "Chapter XII", people: { "Miss Adèle": null } },
+      13: { label: "Chapter XIII", people: {
+        "Mr. Rochester": { updates: "Mr. Rochester", role: "The master of Thornfield. Edward is his first name.", also: ["Mr. Edward"], line: "Mr. Rowland Rochester was not quite just to Mr. Edward; and perhaps he prejudiced his father against him." },
+        "Mr. Edward": null, "Monsieur Edouard Fairfax de Rochester": null,
+        "Mr. Rowland Rochester": { role: "Mr. Rochester’s late brother, who owned Thornfield before him.", also: ["Mr. Rowland"] },
+      } },
+      16: { label: "Chapter XVI", people: {
+        "Miss Ingram": { role: "Blanche Ingram, the belle of a Christmas party at Thornfield some years ago.", also: ["Blanche"] },
+        "Mrs. Poole": { role: "Grace Poole, who sews at Thornfield. Jane blames her for the laugh and the fire.", also: ["Grace"] },
+        // The card quoted a line about his late father.
+        "Lord Ingram": { role: "One of the party at Mr. Eshton’s house.", line: "“…I believe there is quite a party assembled there; Lord Ingram, Sir George Lynn, Colonel Dent, and others.”" },
+      } },
+      17: {
+        label: "Chapter XVII",
+        people: {
+          Blanche: null,
+          "Lord Ingram": { updates: "Lord Ingram", role: "Blanche and Mary’s brother. Theodore is his first name.", also: ["Theodore", "Tedo"], line: "“Yaas, to be sure I do,” drawled Lord Ingram; “and the poor old stick used to cry out, ‘Oh you villains childs!’…”" },
+          Theodore: null, Tedo: null,
+          "Lady Ingram": { role: "The mother of Blanche, Mary and Lord Ingram.", also: ["Baroness Ingram"] },
+          "Baroness Ingram": null,
+          // Named Mary below: the list of returning names has "Mary Ingram" wherever a later chapter says Mary Rivers.
+          "Mary Ingram": null,
+          Louisa: { role: "Mrs. Eshton’s second daughter.", also: ["Louisa Eshton"] },
+        },
+        add: [
+          ["Mary", "But the three most distinguished—partly, perhaps, because the tallest figures of the band—were the Dowager Lady Ingram and her daughters, Blanche and Mary.", "Blanche’s quieter sister.", "Mary Ingram"],
+          ["Amy Eshton", "Of her daughters, the eldest, Amy, was rather little: naïve, and child-like in face and manner, and piquant in form…", "Mrs. Eshton’s eldest daughter.", "Amy"],
+        ],
+      },
+      18: { label: "Chapter XVIII", people: {
+        "Monsieur Rochester": null,
+        // Amy and Louisa.
+        "Misses Eshton": null,
+        // Lady Lynn: the book gives her this title once.
+        "Mrs. Lynn": null,
+      } },
+      21: { label: "Chapter XXI", people: {
+        Robert: null, "Madam Reed": null,
+        // Mrs. Reed's own family name.
+        Gibson: null,
+      } },
+      22: {
+        label: "Chapter XXII",
+        // The bride Mr. Rochester jokes about, and a queen he compares her to.
+        people: { "Mrs. Rochester": null, "Queen Boadicea": null },
+        add: [["Mr. Gibson", "…Georgiana entreated me to stay till she could get off to London, whither she was now at last invited by her uncle, Mr. Gibson, who had come down to direct his sister’s interment and settle the family affairs.", "Mrs. Reed’s brother."]],
+      },
+      24: { label: "Chapter XXIV", people: {
+        // Jane's teasing name for Mr. Rochester.
+        "King Ahasuerus": null,
+        "John Eyre": { updates: "Mr. Eyre", role: "Jane’s uncle in Madeira. He wrote to Mrs. Reed that he wanted to adopt Jane.", line: "…I remembered what, in the hurry of events, dark and bright, I had wholly forgotten—the letter of my uncle, John Eyre, to Mrs. Reed: his intention to adopt me and make me his legatee." },
+      } },
+      // The first chapter to name her.
+      26: { label: "Chapter XXVI", add: [["Bertha Mason", "Bertha Mason is mad; and she came of a mad family; idiots and maniacs through three generations!", "Mr. Rochester’s wife and Mr. Mason’s sister, hidden at Thornfield.", "Mrs. Rochester"]] },
+      // Hope is the feeling, not a person.
+      27: { label: "Chapter XXVII", people: { Hope: null, Rowland: null, "Miss Mason": null } },
+      29: {
+        label: "Chapter XXIX",
+        people: {
+          "Jane Eyre": { updates: "Jane Eyre", role: "The narrator. She tells the Rivers family that her name is Jane Elliott.", also: ["Jane", "Miss Elliott"], line: "“Don’t make her talk any more now, St. John,” said Diana, as I paused; “she is evidently not yet fit for excitement. Come to the sofa and sit down now, Miss Elliott.”" },
+          "Miss Elliott": null,
+          // The card quoted a line about his late father.
+          "Mr. Rivers": { role: "St. John Rivers, a clergyman. Diana and Mary are his sisters.", also: ["St. John"], line: "Mr. Rivers now closed his book, approached the table, and, as he took a seat, fixed his blue pictorial-looking eyes full on me." },
+          Diana: { role: "One of St. John’s two sisters.", also: ["Diana Rivers"] },
+          "Rev. Robert Brocklehurst": null,
+        },
+        add: [["Mary Rivers", "“And his sisters are called Diana and Mary Rivers?”", "One of St. John’s two sisters, more reserved than Diana."]],
+      },
+      31: { label: "Chapter XXXI", people: {
+        "Miss Oliver": { updates: "Miss Oliver", role: "Rosamond, Mr. Oliver’s only daughter. She furnished Jane’s cottage.", also: ["Rosamond"], line: "“Not to-night, Miss Rosamond, not to-night.”" },
+        "Miss Rosamond": null,
+      } },
+      32: { label: "Chapter XXXII", people: { Rosamond: null } },
+      33: { label: "Chapter XXXIII", people: { "John Rivers": null, "John Eyre": null } },
+      // Mr. Rochester's pet name for Jane, and a language.
+      37: { label: "Chapter XXXVII", people: { Janet: null, Hindostanee: null } },
+      // From a verse of scripture: not a character.
+      38: { label: "Chapter XXXVIII", people: { Lamb: null } },
+    },
+  },
   599: {
     // The same words this page had before it was reviewed: only its names are corrected here.
     description: "Vanity Fair characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
