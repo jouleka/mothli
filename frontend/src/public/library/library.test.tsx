@@ -464,6 +464,40 @@ describe("the picker", () => {
     expect(shown()).not.toContain("Noirtier");
   });
 
+  // Catches: Miss Minchin given her sister's name, one person listed again under another form of
+  // address, and a Large Family name matched to its owner before the chapter that does so.
+  test("A Little Princess keeps Miss Minchin and Miss Amelia apart, and lists each person once", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 146)!;
+    const met = (label: string, name: string) =>
+      book.cast.find(s => s.label === label)!.people.find(p => p.name === name);
+    expect(met("Chapter 4", "Miss Minchin")!.also).toEqual([]);
+    expect(met("Chapter 4", "Miss Amelia")!.role).toContain("Miss Minchin’s sister");
+    const names = book.cast.flatMap(s => s.people.map(p => p.name));
+    expect(new Set(names).size).toBe(names.length);
+    for (const again of ["Miss Legh", "Mademoiselle Sara", "Miss Sara", "Miss Crewe", "Miss Ermengarde", "Guy Clarence",
+      "Mr. Montmorency", "Mr. Carrrisford", "Doll"]) expect(names).not.toContain(again);
+    const before = (label: string) =>
+      JSON.stringify(book.cast.slice(0, book.cast.findIndex(s => s.label === label)).map(s => s.people));
+    expect(before("Chapter 10")).not.toMatch(/Donald|Guy Clarence/);
+    expect(before("Chapter 12")).not.toMatch(/Carmichael|Montmorency/);
+    expect(before("Chapter 18")).not.toContain("Mrs. Carmichael");
+
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const shown = () => [...container.querySelectorAll("[data-view] .lb-person h4")].map(h => h.textContent);
+    const upTo = (label: string) =>
+      fireEvent.change(select, { target: { value: String(book.cast.findIndex(s => s.label === label)) } });
+    upTo("Chapter 4");
+    expect(shown()).toEqual(expect.arrayContaining(["Miss Minchin", "Miss Amelia"]));
+    upTo("Chapter 17");
+    expect(shown()).toContain("Mrs. Montmorency");
+    upTo("Chapter 18");
+    expect(shown()).toContain("Mrs. Carmichael");
+    expect(shown()).not.toContain("Mrs. Montmorency");
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {
