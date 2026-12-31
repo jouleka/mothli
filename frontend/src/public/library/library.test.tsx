@@ -598,6 +598,49 @@ describe("the picker", () => {
     for (const name of ["Mrs. Reed", "John Reed", "Mr. Rochester", "Jane Eyre", "Miss Oliver"]) expect(cardsOf(name), name).toHaveLength(1);
   });
 
+  // Catches: one person listed again under a patronymic, nickname or surname, words that aren't
+  // people, one woman's card quoting another of her name, and a name shown before its chapter.
+  test("The Brothers Karamazov lists each person once, and no one's later name early", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 28054)!;
+    const section = (chapter: number) => book.cast.find(s => s.chapter === chapter)!;
+    const met = (chapter: number, name: string) => section(chapter).people.find(p => p.name === name);
+    expect(met(2, "Mitya")!.also).toEqual(["Dmitri Fyodorovitch", "Dmitri"]);
+    expect(met(4, "Alyosha")!.also).toEqual(["Alexey Fyodorovitch Karamazov", "Alexey"]);
+    expect(met(23, "Grushenka")!.also).toEqual(["Agrafena Alexandrovna"]);
+    expect(met(15, "Lizaveta")!.line).not.toContain("babe");
+    const names = book.cast.flatMap(s => s.people.filter(p => !p.updates).map(p => p.name));
+    expect(new Set(names).size).toBe(names.length);
+    for (const gone of ["Dmitri Fyodorovitch", "Dmitri Karamazov", "Alexey Fyodorovitch", "Katya", "Agrafena Alexandrovna",
+      "Krassotkin", "Mr. Perhotin", "Mr. Tchernomazov", "Moscow", "Troy", "Thou", "Jew", "Jesuit", "Napoleon"]) expect(names).not.toContain(gone);
+    const before = (chapter: number) =>
+      JSON.stringify(book.cast.filter(s => s.chapter < chapter).map(s => s.people));
+    for (const [chapter, later] of [[23, /Agrafena/], [50, /Perhotin/], [61, /Mussyalovitch/], [63, /Kolya/], [81, /Svyetlov/]] as const) {
+      expect(before(chapter), String(chapter)).not.toMatch(later);
+    }
+    // The saint, the shop's customer and Madame Krassotkin's servant share a name with an earlier card.
+    for (const chapter of [48, 50, 54]) expect(section(chapter).mentions).not.toContain("Varvara");
+    expect(section(64).mentions).toEqual(["Kolya", "Madame Krassotkin"]);
+    expect(section(28).mentions).toContain("Mitya");
+
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const cardsOf = (name: string) =>
+      [...container.querySelectorAll("[data-view] .lb-person")].filter(c => c.querySelector("h4")!.textContent === name);
+    const upTo = (chapter: number) =>
+      fireEvent.change(select, { target: { value: String(book.cast.findIndex(s => s.chapter === chapter)) } });
+    upTo(22);
+    expect(cardsOf("Grushenka")).toHaveLength(1);
+    expect(cardsOf("Grushenka")[0].textContent).not.toContain("Agrafena");
+    upTo(23);
+    expect(cardsOf("Grushenka")).toHaveLength(1);
+    expect(cardsOf("Grushenka")[0].textContent).toContain("Also called Agrafena Alexandrovna");
+    upTo(96);
+    expect(container.querySelectorAll("[data-view] .lb-person")).toHaveLength(76);
+    for (const name of ["Mitya", "Alyosha", "Ivan Fyodorovitch", "Grushenka", "Smerdyakov", "Pyotr Ilyitch"]) expect(cardsOf(name), name).toHaveLength(1);
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {

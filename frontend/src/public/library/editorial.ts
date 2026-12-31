@@ -15,6 +15,8 @@ type Stop = {
   add?: [name: string, line: string, role: string, ...aliases: string[]][];
   recap?: string;
   question?: string;
+  /** A name this section repeats -> the earlier card it means, or null when it is someone else's. */
+  mentions?: Record<string, string | null>;
 };
 
 type Review = {
@@ -254,6 +256,232 @@ const reviews: Record<number, Review> = {
         "Mrs. Carmichael": { updates: "Mrs. Montmorency", role: "The mother of the Large Family. Sara had called her Mrs. Montmorency." },
         "Miss Crewe": null,
       } },
+    },
+  },
+  28054: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "The Brothers Karamazov characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // Most null cards are a second card for someone already met; the rest are noted.
+    stops: {
+      1: { label: "Chapter 1", people: {
+        "Fyodor Pavlovitch": { role: "A landowner, the father of the three Karamazov brothers.", also: ["Fyodor Pavlovitch Karamazov"] },
+        "Adelaïda Ivanovna": "Fyodor Pavlovitch’s first wife and Mitya’s mother.",
+      } },
+      2: { label: "Chapter 2", people: {
+        Mitya: { role: "The eldest of the three brothers. Mitya is short for Dmitri.", also: ["Dmitri Fyodorovitch", "Dmitri"] },
+      } },
+      3: {
+        label: "Chapter 3",
+        people: {
+          "Ivan Fyodorovitch": "The second brother, the elder son of the second marriage.",
+          "Yefim Petrovitch": { role: "The guardian who paid for Ivan and Alexey’s education.", also: ["Yefim Petrovitch Polenov"] },
+        },
+        add: [["Sofya Ivanovna", "He took this second wife, Sofya Ivanovna, also a very young girl, from another province…", "Fyodor Pavlovitch’s second wife, the mother of Ivan and Alexey."]],
+      },
+      4: { label: "Chapter 4", people: {
+        Alyosha: { role: "The youngest brother, a novice at the monastery. Alyosha is short for Alexey.", also: ["Alexey Fyodorovitch Karamazov", "Alexey"] },
+        Grigory: "Fyodor Pavlovitch’s old servant. He looked after all three boys.",
+        Zossima: "The elder at the monastery, whom Alyosha follows.",
+      } },
+      5: { label: "Chapter 5", people: { "Pyotr Alexandrovitch Miüsov": "A cousin of Fyodor Pavlovitch’s first wife. He once took charge of Mitya." } },
+      6: { label: "Chapter 6", people: {
+        "Madame Hohlakov": "A lady who has brought her sick daughter to the elder.",
+        "Father Superior": "The head of the monastery.",
+        "Pyotr Alexandrovitch": { updates: "Pyotr Alexandrovitch Miüsov", role: "Mitya’s relation, a landowner with an old lawsuit against the monastery.", also: ["Pyotr Alexandrovitch Miüsov"] },
+      } },
+      7: { label: "Chapter 7", people: {
+        "Father Païssy": "A learned monk at the hermitage.",
+        Kalganov: { role: "A young relative of Miüsov.", also: ["Pyotr Fomitch Kalganov"] },
+        "Father Librarian": "One of the two monks waiting in the elder’s cell.",
+        // A police captain's title and a real conductor, from Fyodor Pavlovitch's pun, and a real princess.
+        "Mr. Ispravnik": null, "Mr. Napravnik": null, "Princess Dashkov": null,
+      } },
+      8: { label: "Chapter 8", people: { Nikita: "The husband of a grieving mother who comes to the elder." } },
+      9: { label: "Chapter 9", people: {
+        Lise: "Madame Hohlakov’s young daughter.",
+        "Doctor Herzenstube": "The doctor who treats Lise.",
+      } },
+      10: { label: "Chapter 10", people: {
+        Rakitin: "A divinity student Alyosha knows well.",
+        "Father Iosif": { updates: "Father Librarian", role: "The hermitage’s librarian.", also: ["Father Librarian"] },
+      } },
+      // A form of address.
+      11: { label: "Chapter 11", people: { "Reverend Father": null } },
+      12: { label: "Chapter 12", people: {
+        Grushenka: "The woman Mitya wants to marry instead of Katerina Ivanovna.",
+        "Katerina Ivanovna": { role: "A colonel’s daughter, engaged to Mitya.", also: ["Katya"] },
+      } },
+      13: { label: "Chapter 13", people: {
+        Maximov: "A landowner of Tula. Fyodor Pavlovitch calls him von Sohn.",
+        // The murdered man Fyodor Pavlovitch compares Maximov to.
+        Sohn: null,
+      } },
+      14: { label: "Chapter 14", people: {
+        "Marfa Ignatyevna": "Grigory’s wife, also a servant in the house.",
+        // Isaac the Syrian, whose sayings Grigory reads.
+        "Father Isaac": null,
+      } },
+      15: { label: "Chapter 15", add: [
+        ["Lizaveta", "This Lizaveta was a dwarfish creature, “not five foot within a wee bit,” as many of the pious old women said pathetically about her, after her death.", "A homeless young woman the town looked after. She died when Smerdyakov was born.", "Lizaveta Smerdyastchaya"],
+        ["Smerdyakov", "Later on, Fyodor Pavlovitch invented a surname for the child, calling him Smerdyakov, after his mother’s nickname.", "Fyodor Pavlovitch’s cook, Lizaveta’s son. Grigory and Marfa brought him up.", "Pavel Fyodorovitch"],
+      ] },
+      17: { label: "Chapter 17", people: { Trifonov: "A merchant the lieutenant-colonel used to lend government money to." } },
+      18: { label: "Chapter 18", people: { Smerdyakov: null } },
+      // An insult.
+      20: { label: "Chapter 20", people: { Jesuit: null } },
+      23: { label: "Chapter 23", people: {
+        "Dmitri Fyodorovitch": null,
+        "Agafya Ivanovna": "Katerina Ivanovna’s half-sister.",
+        Grushenka: { updates: "Grushenka", role: "The woman Mitya wants to marry. Agrafena Alexandrovna is her formal name.", also: ["Agrafena Alexandrovna"], line: "“…Agrafena Alexandrovna, my angel!” she cried suddenly to some one, peeping into the next room, “come in to us…”" },
+      } },
+      24: { label: "Chapter 24", people: { Katya: null } },
+      25: { label: "Chapter 25", people: {
+        "Father Ferapont": "A strict old monk who lives apart and opposes the elders.",
+        Vassya: "An old woman’s son, away in Siberia with no news for a year.",
+        "Father Iona": "A monk of an earlier time, said to have lived to a hundred and five.",
+        // A place.
+        Obdorsk: null,
+      } },
+      26: { label: "Chapter 26", people: { "Alexey Fyodorovitch": null } },
+      27: { label: "Chapter 27", people: { Smurov: "A left-handed schoolboy." } },
+      28: { label: "Chapter 28", mentions: { "Dmitri Fyodorovitch": "Mitya" } },
+      29: { label: "Chapter 29", mentions: { "Dmitri Fyodorovitch": "Mitya" } },
+      30: { label: "Chapter 30", mentions: { "Dmitri Fyodorovitch": "Mitya" }, people: {
+        Ilusha: "Captain Snegiryov’s young son.",
+        Varvara: "One of the captain’s two daughters.",
+        "Captain Snegiryov": { role: "A poor retired officer. Mitya dragged him out of a tavern by the beard.", also: ["Nikolay Ilyitch Snegiryov"] },
+        "Arina Petrovna": "Captain Snegiryov’s wife.",
+        // Her slip for Karamazov.
+        "Mr. Tchernomazov": null,
+      } },
+      31: { label: "Chapter 31", mentions: { "Dmitri Fyodorovitch": "Mitya" }, people: { Nina: "The captain’s other daughter, who is disabled." } },
+      33: { label: "Chapter 33", mentions: { "Dmitri Fyodorovitch": "Mitya" }, people: { "Marya Kondratyevna": "The neighbor’s daughter, who listens to Smerdyakov’s guitar." } },
+      35: { label: "Chapter 35", people: { Richard: "A man in one of the stories Ivan tells." } },
+      36: { label: "Chapter 36", people: {
+        "Grand Inquisitor": "The old cardinal in Ivan’s poem.",
+        Thou: null, "Judge Thyself": null,
+      } },
+      37: { label: "Chapter 37", people: { "Agrafena Alexandrovna": null } },
+      39: {
+        label: "Chapter 39",
+        people: {
+          "Alexey Fyodorovitch Karamazov": null,
+          "Father Anfim": "A very old and humble monk, one of the elder’s visitors.",
+          Markel: "Zossima’s elder brother.",
+          "Father Mihaïl": "The warden of the hermitage.",
+          // The baby a peasant mother brought in chapter 8, not Smerdyakov's mother.
+          Lizaveta: null,
+          // From the Bible stories Zossima remembers.
+          Job: null, Joseph: null,
+        },
+      },
+      40: { label: "Chapter 40", add: [
+        ["Afanasy", "…I flew into a rage with my orderly Afanasy, and gave him two blows in the face with all my might…", "Zossima’s orderly when he was a young officer."],
+        ["Mihail", "But I remember in my prayer to this day, the servant of God, Mihail, who suffered so greatly.", "The visitor who told the young Zossima his secret."],
+      ] },
+      41: { label: "Chapter 41", mentions: { "Alexey Fyodorovitch": "Alyosha" } },
+      42: { label: "Chapter 42", people: {
+        "Father Varsonofy": "The elder before Zossima.",
+        // An office, with no name given.
+        "Father Superintendent": null,
+      } },
+      44: { label: "Chapter 44", people: {
+        Samsonov: { role: "The rich old merchant who is Grushenka’s protector.", also: ["Kuzma Kuzmitch"] },
+        "Kuzma Kuzmitch": null,
+      } },
+      45: { label: "Chapter 45", people: { Porfiry: "A novice who looks after Zossima’s cell." } },
+      // A village.
+      46: { label: "Chapter 46", people: { "Fyodor Pavlovitch Karamazov": null, Ilyinskoe: null } },
+      47: {
+        label: "Chapter 47",
+        people: {
+          "Dmitri Karamazov": null,
+          Mitya: { updates: "Mitya", role: "The eldest brother, a former lieutenant.", also: ["Dmitri Fyodorovitch", "Dmitri Karamazov", "Dmitri"], line: "“…I’m Lieutenant Dmitri Karamazov, the son of the old Karamazov whose copse you are buying.”" },
+          "Father Pavel": "The priest of Ilyinskoe.",
+        },
+        add: [["Gorstkin", "…though the man’s name really was Lyagavy, he was never called so, as he would be grievously offended at the name, and that he must be sure to call him Gorstkin…", "The timber dealer Mitya hopes to do business with.", "Lyagavy"]],
+      },
+      48: { label: "Chapter 48", people: {
+        Fenya: "Grushenka’s maid.",
+        "Madame Belmesov": "Madame Hohlakov’s cousin.",
+      }, mentions: { Varvara: null } },
+      50: { label: "Chapter 50", people: {
+        "Pyotr Ilyitch": { role: "A young official who lent Mitya money on his pistols.", also: ["Pyotr Ilyitch Perhotin", "Perhotin"] },
+        Andrey: "The driver of the cart Mitya hires.",
+        // The skull in Hamlet.
+        Yorick: null,
+      }, mentions: { Varvara: null } },
+      51: { label: "Chapter 51", people: { Timofey: "Another driver.", "Mr. Miüsov": null } },
+      52: { label: "Chapter 52", people: {
+        Pole: "Grushenka’s first love, an officer who left her and has come back.",
+        "Trifon Borissovitch": "The innkeeper at Mokroe.",
+        "Pan Vrublevsky": "The other Pole at the inn, a very tall man.",
+        Podvysotsky: "A gambler in a story the Poles tell.",
+        // A village, and the author of Dead Souls.
+        Mokroe: null, Gogol: null,
+      } },
+      53: { label: "Chapter 53", mentions: { Katya: "Katerina Ivanovna" }, people: { "Mihail Makarovitch": "The police captain." } },
+      54: { label: "Chapter 54", mentions: { Varvara: null } },
+      56: { label: "Chapter 56", people: { "Nikolay Parfenovitch": "The investigating lawyer." } },
+      57: { label: "Chapter 57", people: { "Ippolit Kirillovitch": "The prosecutor.", "Pyotr Ilyitch Perhotin": null } },
+      58: { label: "Chapter 58", people: { "Mr. Prosecutor": null, "Mr. Perhotin": null, "Mr. Karamazov": null } },
+      61: { label: "Chapter 61", people: {
+        Mussyalovitch: { updates: "Pole", role: "Grushenka’s first love. The lawyers find he was a veterinary surgeon in Siberia.", also: ["Pan Mussyalovitch"], line: "The little Pole turned out to be a retired official of the twelfth class, who had served in Siberia as a veterinary surgeon. His name was Mussyalovitch." },
+      } },
+      62: { label: "Chapter 62", people: { "Mavriky Mavrikyevitch": "The inspector of police." } },
+      63: {
+        label: "Chapter 63",
+        people: {
+          Kolya: { role: "The schoolboy Ilusha stabbed with a penknife.", also: ["Kolya Krassotkin", "Krassotkin"] },
+          "Madame Krassotkin": { role: "Kolya’s mother, a widow.", also: ["Anna Fyodorovna"] },
+        },
+        add: [["Dardanelov", "Dardanelov was a middle-aged bachelor, who had been passionately in love with Madame Krassotkin for many years past…", "A teacher at Kolya’s school."]],
+      },
+      64: {
+        label: "Chapter 64",
+        people: {
+          Krassotkin: null,
+          Perezvon: "Kolya’s dog.",
+          Nastya: "The elder of the two children Kolya is minding.",
+          Kostya: "Nastya’s younger brother.",
+        },
+        add: [["Agafya", "…the Krassotkins’ servant, Agafya, had gone out to the market…", "Madame Krassotkin’s servant."]],
+        mentions: { "Agafya Ivanovna": null },
+      },
+      // A name Kolya makes a peasant puzzle over.
+      65: { label: "Chapter 65", people: { Sabaneyev: null } },
+      67: {
+        label: "Chapter 67",
+        people: {
+          "Arina Petrovna": { updates: "Arina Petrovna", role: "Captain Snegiryov’s wife.", also: ["Madame Snegiryov"], line: "He suddenly addressed Madame Snegiryov, with inexplicable excitement in his manner." },
+          "Madame Snegiryov": null, "Mr. Snegiryov": null,
+        },
+        add: [["Kartashov", "He was a pretty boy of about eleven, called Kartashov.", "A shy schoolboy among Ilusha’s visitors."]],
+      },
+      // Writers and an emperor the characters talk about.
+      68: { label: "Chapter 68", people: { Pushkin: null, Byelinsky: null, Napoleon: null } },
+      // Places, passing words and famous names, here and below.
+      70: { label: "Chapter 70", people: { Moscow: null }, mentions: { Pole: "Mussyalovitch" } },
+      71: { label: "Chapter 71", mentions: { "Agrafena Alexandrovna": "Grushenka", Katya: "Katerina Ivanovna" } },
+      72: { label: "Chapter 72", people: { Jew: null } },
+      73: { label: "Chapter 73", people: { Bernard: null } },
+      75: { label: "Chapter 75", people: { "Mr. Varvinsky": "A doctor at the hospital." } },
+      77: { label: "Chapter 77", mentions: { "Dmitri Fyodorovitch": "Mitya", "Mr. Prosecutor": "Ippolit Kirillovitch" } },
+      78: { label: "Chapter 78", people: { Petersburg: null, Jonah: null, "Count Mattei": null } },
+      79: { label: "Chapter 79", mentions: { Katya: "Katerina Ivanovna" } },
+      80: { label: "Chapter 80", people: { President: "The judge who presides over the court." } },
+      81: { label: "Chapter 81", people: {
+        Fetyukovitch: "The famous lawyer who defends Mitya.",
+        "Madame Svyetlov": null,
+        Grushenka: { updates: "Grushenka", role: "Agrafena Alexandrovna Svyetlov, a witness at Mitya’s trial.", also: ["Agrafena Alexandrovna", "Madame Svyetlov", "Grusha"], line: "“…You stated just now that you were very intimately acquainted with Madame Svyetlov.”" },
+      } },
+      82: { label: "Chapter 82", people: { "Doctor Varvinsky": { updates: "Mr. Varvinsky", role: "The young doctor from the hospital, a witness at the trial." } } },
+      84: { label: "Chapter 84", people: { "Mr. Superintendent": null } },
+      87: { label: "Chapter 87", mentions: { "Dmitri Fyodorovitch": "Mitya", "Madame Svyetlov": "Grushenka" } },
+      91: { label: "Chapter 91", mentions: { "Madame Svyetlov": "Grushenka", "Mr. Prosecutor": "Ippolit Kirillovitch" } },
+      93: { label: "Chapter 93", mentions: { Katya: "Katerina Ivanovna" } },
+      95: { label: "Chapter 95", people: { Grusha: null }, mentions: { Katya: "Katerina Ivanovna" } },
+      96: { label: "Chapter 96", people: { Troy: null } },
     },
   },
   1260: {
@@ -1588,7 +1816,12 @@ export function applyReview(book: Book): Book {
       if (people.some(p => p.name === name)) throw new Error(where + ": duplicate " + name);
       people.push({ name, line, role, also, from: chapter, from_label: stop.label });
     }
-    chapters.set(chapter, { ...source, people, recap: stop.recap, question: stop.question });
+    let mentions = source.mentions;
+    for (const [name, card] of Object.entries(stop.mentions ?? {})) {
+      if (!mentions?.includes(name)) throw new Error(where + ": no repeated name " + name);
+      mentions = [...new Set(mentions.flatMap(m => m === name ? card ?? [] : m))];
+    }
+    chapters.set(chapter, { ...source, people, ...(mentions ? { mentions } : {}), recap: stop.recap, question: stop.question });
   }
   const notes = new Map(Object.entries(chapterNotes[book.pg] ?? {}));
   for (const section of chapters.values()) {
