@@ -17,6 +17,8 @@ type Stop = {
   question?: string;
   /** A name this section repeats -> the earlier card it means, or null when it is someone else's. */
   mentions?: Record<string, string | null>;
+  /** Earlier cards this section names that the extractor missed. */
+  again?: string[];
 };
 
 type Review = {
@@ -482,6 +484,398 @@ const reviews: Record<number, Review> = {
       93: { label: "Chapter 93", mentions: { Katya: "Katerina Ivanovna" } },
       95: { label: "Chapter 95", people: { Grusha: null }, mentions: { Katya: "Katerina Ivanovna" } },
       96: { label: "Chapter 96", people: { Troy: null } },
+    },
+  },
+  4300: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "Ulysses characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // Most null cards are a second card for someone already met; the rest are noted.
+    stops: {
+      1: {
+        label: "Episode 1",
+        people: {
+          "Buck Mulligan": { role: "A medical student who shares the tower with Stephen. His first name is Malachi.", also: ["Mulligan", "Malachi"] },
+          Haines: "An Englishman staying in the tower.",
+          Grogan: { role: "The old woman in Mulligan’s joke about tea.", also: ["Mother Grogan"] },
+          // Only the other voice in that joke.
+          "Mrs Cahill": null,
+        },
+        add: [["Stephen Dedalus", "Stephen Dedalus, displeased and sleepy, leaned his arms on the top of the staircase…", "A young teacher who wants to be a writer. Mulligan calls him Kinch.", "Stephen", "Kinch"]],
+      },
+      2: {
+        label: "Episode 2",
+        again: ["Stephen Dedalus"],
+        people: {
+          "Mr Dedalus": null,
+          "Mr Deasy": "The head of the school where Stephen teaches.",
+          // Writers, saints, heroes of other books and public figures the characters talk about, here and below.
+          Hamlet: null, Shakespeare: null,
+          Talbot: "One of Stephen’s pupils.",
+          Cochrane: "One of Stephen’s pupils.",
+          Armstrong: "One of Stephen’s pupils.",
+          Sargent: "A pupil who stays behind for help with his sums.",
+          Comyn: "One of Stephen’s pupils.",
+          "Mr Field": "An M.P. Mr Deasy has written to about cattle disease.",
+          "Mrs MacKernan": "Stephen owes her five weeks’ board.",
+          "Mr Henry Blackwood Price": "Mr Deasy’s cousin, named in his letter to the press.",
+        },
+      },
+      3: {
+        label: "Episode 3",
+        again: ["Stephen Dedalus"],
+        people: {
+          "Uncle Richie": "Stephen’s uncle. Stephen imagines a visit to his house.",
+          Arius: null, "M. Léo Taxil": null, "M. Drumont": null, "M. Millevoye": null, "Monsieur Drumont": null,
+          "Mrs Florence MacCabe": "A widow on the strand. Stephen takes her for a midwife.",
+          "Cousin Stephen": null,
+          // A giant Stephen imagines.
+          "Sir Lout": null,
+        },
+        add: [
+          ["Aunt Sara", "Am I going to aunt Sara’s or not?", "Stephen’s aunt, Richie’s wife. Stephen’s father calls her Sally.", "Sara", "Aunt Sally"],
+          ["Kevin Egan", "Son of the wild goose, Kevin Egan of Paris.", "An Irish exile Stephen met in Paris."],
+          ["Patrice", "Patrice, home on furlough, lapped warm milk with me in the bar MacMahon.", "Kevin Egan’s son, a soldier Stephen knew in Paris."],
+        ],
+      },
+      4: {
+        label: "Episode 4",
+        people: {
+          "Mr Bloom": { role: "Leopold Bloom, who sells newspaper advertising. His wife calls him Poldy.", also: ["Mr Leopold Bloom", "Leopold", "Poldy"], line: "Mr Leopold Bloom ate with relish the inner organs of beasts and fowls." },
+          "Mr Leopold Bloom": null, "M. Bloom": null,
+          "Mrs Marion": null, "Mrs Marion Bloom": null,
+          // A people, and a voice in Bloom's daydream.
+          Greeks: null, "Mr Policeman": null,
+          Citron: "An old neighbor Bloom remembers.",
+          "Mr O’Rourke": "Larry O’Rourke, a publican near Bloom’s house.",
+          "Mr Philip Beaufoy": { role: "The author of the prize story Bloom reads.", also: ["Mr Beaufoy"] },
+          "Mr Beaufoy": null,
+          "Mr Coghlan": "The photographer Milly works for.",
+          "Mrs Thornton": "The midwife who came when Milly was born.",
+        },
+        add: [
+          ["Molly", "Two letters and a card lay on the hallfloor. He stooped and gathered them. Mrs Marion Bloom.", "Bloom’s wife, a singer.", "Marion", "Mrs Marion Bloom"],
+          ["Milly", "—A letter for me from Milly, he said carefully, and a card to you.", "Bloom’s daughter, just fifteen. She is away learning photography in Mullingar.", "Milly Bloom"],
+          ["Blazes Boylan", "—O, Boylan, she said. He’s bringing the programme.", "The man bringing Molly the programme for her concert.", "Boylan"],
+          ["Dlugacz", "Deep voice that fellow Dlugacz has.", "The pork butcher who sells Bloom a kidney."],
+        ],
+      },
+      5: {
+        label: "Episode 5",
+        mentions: { Cochrane: null, "Mrs Marion": "Molly", "Mrs Marion Bloom": "Molly" },
+        people: {
+          "Mr Bloom": { updates: "Mr Bloom", role: "Leopold Bloom. He gets secret letters as Henry Flower.", also: ["Mr Leopold Bloom", "Leopold", "Poldy", "Henry Flower"], line: "Henry Flower Esq, c/o P. O. Westland Row, City." },
+          "M’Coy": "An acquaintance who stops Bloom in the street.",
+          "Bantam Lyons": "A betting man who borrows Bloom’s newspaper.",
+          "Paddy Dignam": "A friend who has died. His funeral is this morning.",
+          "Mrs Bandmann Palmer": "An actress. Bloom sees her name on the hoardings.",
+          "Father Bernard Vaughan": "A well-known preacher.",
+          "Mrs Ellis": "She kept the school Bloom went to as a small boy.",
+          "Lord Iveagh": null,
+          "Father Farley": "A priest Bloom once hoped would get Molly into the choir.",
+          "Brother Buzz": "A church brother Bloom thinks may come around with the plate.",
+          // A passing joke at the chemist's.
+          "Doctor Whack": null,
+          "Mr Hornblower": "The porter at the college gate.",
+          "Captain Culler": "A cricketer Bloom remembers.",
+        },
+        add: [["Martha", "Goodbye now, naughty darling, I have such a bad headache. today. and write by return to your longing Martha", "A woman who writes secret letters to Bloom."]],
+      },
+      6: {
+        label: "Episode 6",
+        again: ["Molly", "Milly", "Blazes Boylan", "Buck Mulligan", "Aunt Sara", "Martha"],
+        mentions: { "Mr Dedalus": null, "Uncle Richie": null },
+        people: {
+          "Richie Goulding": { updates: "Uncle Richie", role: "Stephen’s uncle. He works for a firm of solicitors.", also: ["Uncle Richie", "Richie"], line: "Richie Goulding and the legal bag. Goulding, Collis and Ward he calls the firm." },
+          "Martin Cunningham": "One of the mourners in Bloom’s carriage.",
+          "Mr Power": "One of the mourners in Bloom’s carriage.",
+          "Simon Dedalus": "Stephen’s father, usually called Mr Dedalus.",
+          "Ned Lambert": "A friend of Simon Dedalus, at the funeral.",
+          Hynes: "A reporter who takes down the mourners’ names.",
+          "Mr Kernan": "Tom Kernan, another of the mourners.",
+          "Corny Kelleher": "The undertaker’s man at the funeral.",
+          "John Henry Menton": "A solicitor. Dignam used to work in his office.",
+          "Mrs Fleming": "A woman who does housework for the Blooms.",
+          Rudy: "Bloom’s son, who died as a baby.",
+          "Mrs Riordan": "An old woman Bloom used to know, now dead.",
+          Sally: null,
+          "Father Coffey": "The priest who reads the burial service.",
+          "Dr Murren": "An old doctor Bloom remembers.",
+          // Two statues.
+          "Sir Philip Crampton": null, "Father Mathew": null,
+        },
+        add: [
+          ["John O’Connell", "Decent fellow, John O’Connell, real good sort.", "The cemetery’s caretaker."],
+          ["M’Intosh", "—M’Intosh, Hynes said scribbling. I don’t know who he is. Is that his name?", "An unknown mourner. Hynes takes the word for his coat as his name."],
+        ],
+      },
+      7: {
+        label: "Episode 7",
+        again: ["Stephen Dedalus", "Mr Deasy"],
+        mentions: { "Mr Dedalus": "Simon Dedalus" },
+        people: {
+          "Myles Crawford": "The editor in the newspaper office.",
+          "Mr Crawford": null,
+          // From a joke column, not the waiter of episode 11.
+          Pat: null,
+          "Professor MacHugh": "A Latin teacher, one of the talkers in the newspaper office.",
+          "Mr O’Madden Burke": "A tall man in gray Donegal tweed, one of the talkers in the office.",
+          "Mr Nannetti": "The foreman at the newspaper, who is also a city councillor.",
+          Gumley: "A night watchman, minding stones for the corporation.",
+          Englishman: null, Pyrrhus: null, Flood: null, "Queen Anne": null, "Uncle Toby": null, "Mr Editor": null,
+          "Red Murray": "He cuts an advertisement out of the paper for Bloom.",
+          "Mr Patrick Dignam": null,
+          "Mr Justice Fitzgibbon": "The judge who speaks first in MacHugh’s story.",
+        },
+        add: [
+          ["Lenehan", "Lenehan came out of the inner office with Sport’s tissues.", "A racing man and joker, always about the office."],
+          ["J. J. O’Molloy", "—Good day, Myles, J. J. O’Molloy said, letting the pages he held slip limply back on the file.", "A lawyer who has lost most of his practice.", "O’Molloy"],
+        ],
+      },
+      8: {
+        label: "Episode 8",
+        again: ["Molly", "Milly", "Blazes Boylan"],
+        mentions: { Pat: null, "Uncle Richie": "Richie Goulding" },
+        people: {
+          "Nosey Flynn": "A regular at Davy Byrne’s pub.",
+          "Mrs Breen": "An old friend of Molly’s, married to Denis Breen.",
+          "Professor Goodwin": "An old pianist who used to accompany Molly.",
+          "Davy Byrne": "The publican where Bloom has his lunch.",
+          "Mrs Purefoy": "A woman three days in labor at the Holles Street hospital.",
+          "Paddy Leonard": "A drinker who comes into Davy Byrne’s.",
+          "Lord Howard de Walden": null,
+          "Mrs Miriam Dandrade": "She once sold Bloom her old clothes.",
+          "Mr Byrne": null,
+          "Dr Hy Franks": "A quack doctor whose posters Bloom remembers.",
+          // Bloom's slip for Mrs Purefoy.
+          "Mrs Beaufoy": null,
+          // Part of Russell's name, the priest in a song and the missionary in a limerick.
+          "Mr Geo": null, "Father O’Flynn": null, "Mr MacTrigger": null,
+          "Mr Flynn": null, "Sir Thomas Deane": null,
+        },
+        add: [
+          ["Denis Breen", "Denis Breen in skimpy frockcoat and blue canvas shoes shuffled out of Harrison’s hugging two heavy tomes to his ribs.", "Mrs Breen’s husband, angry about a postcard someone has sent him."],
+          ["Cashel Boyle O’Connor Fitzmaurice Tisdall Farrell", "—His name is Cashel Boyle O’Connor Fitzmaurice Tisdall Farrell, Mr Bloom said smiling.", "A Dublin eccentric who walks outside the lampposts."],
+        ],
+      },
+      9: {
+        label: "Episode 9",
+        // "Nuncle Richie" here is Richard III.
+        mentions: { "Mr Dedalus": "Stephen Dedalus", "Uncle Richie": null },
+        people: {
+          "John Eglinton": { role: "One of the men at the library who argue with Stephen. His own name is Magee.", also: ["Mr Magee"] },
+          "Mr Best": "Another of the men at the library, young and mild.",
+          "Mr Mulligan": null, "Mr Magee": null,
+          "Mr Russell": { role: "The poet George Russell, who signs himself A. E.", line: "—But this prying into the family life of a great man, Russell began impatiently." },
+          // Places, and names from Stephen's talk about Shakespeare.
+          Oxford: null, Berlin: null, Edmund: null, Ann: null, Susan: null, Dana: null,
+          Wilde: null, "King Lear": null, Penelope: null, Pericles: null, Shelley: null,
+        },
+        add: [["Mr Lyster", "—Mr Lyster, an attendant said from the door ajar.", "The quaker librarian."]],
+      },
+      10: {
+        label: "Episode 10",
+        again: ["Stephen Dedalus", "Blazes Boylan", "Lenehan", "J. J. O’Molloy", "Denis Breen", "Cashel Boyle O’Connor Fitzmaurice Tisdall Farrell"],
+        // A tobacconist's shop, and a lord.
+        mentions: { Grogan: null, Talbot: null, "Uncle Richie": "Richie Goulding" },
+        people: {
+          "Father Conmee": { role: "A Jesuit superior. Martin Cunningham has written to him about Dignam’s son.", line: "The superior, the very reverend John Conmee S. J. reset his smooth watch in his interior pocket…" },
+          "Father Cowley": "A friend of Simon Dedalus, in trouble over a debt.",
+          "Ben Dollard": "A big man with a famous bass voice.",
+          "Blazes Boylan": null,
+          "Miss Douce": "One of the two barmaids at the Ormond hotel.",
+          "Miss Kennedy": "One of the two barmaids at the Ormond hotel.",
+          Dilly: { role: "One of Stephen’s sisters. She asks their father for money.", also: ["Dilly Dedalus"] },
+          "Father Conroy": "The priest who heard Dignam’s last confession.",
+          Parnell: null, Creator: null,
+          // From a song.
+          Yorkshire: null,
+          "John Wyse Nolan": "He goes with Martin Cunningham to see the subsheriff.",
+          "Master Dignam": "Paddy Dignam’s son, sent out for porksteaks.",
+          "Tom Rochford": "He has invented a machine that shows which music hall turn is on.",
+          "John Fanning": "The subsheriff, a tall man known as Long John.",
+          "Mr David Sheehy": { role: "An M.P. Father Conmee meets his wife in the street.", also: ["Mr Sheehy"] },
+        },
+        add: [
+          ["Katey", "Katey and Boody Dedalus shoved in the door of the closesteaming kitchen.", "One of Stephen’s sisters."],
+          ["Boody", "Boody stamped her foot and threw her satchel on the table.", "One of Stephen’s sisters."],
+          ["Maggy", "Maggy poured yellow thick soup from the kettle into a bowl.", "One of Stephen’s sisters."],
+          ["Almidano Artifoni", "Almidano Artifoni, holding up a baton of rolled music as a signal, trotted on stout trousers after the Dalkey tram.", "An Italian who wants Stephen to make a living from his voice."],
+        ],
+      },
+      11: {
+        label: "Episode 11",
+        again: ["Lenehan", "Mr Kernan"],
+        mentions: { Cochrane: null, Pat: null, "Mrs Marion": "Molly", "Mrs Marion Bloom": "Molly", "Mr Leopold Bloom": "Mr Bloom", "Mr Dedalus": "Simon Dedalus", "Uncle Richie": "Richie Goulding" },
+        people: {
+          Douce: null, Lydia: null, "Miss Kenn": null, "Mr Dollard": null, "Mr Lidwell": null,
+          "Miss Douce": { updates: "Miss Douce", role: "The bronze-haired barmaid at the Ormond. Her first name is Lydia.", also: ["Lydia"], line: "Miss Douce, engaging, Lydia Douce, bowed to suave solicitor, George Lidwell, gentleman, entering." },
+          "Miss Kennedy": { updates: "Miss Kennedy", role: "The golden-haired barmaid at the Ormond. Her first name is Mina.", also: ["Mina"], line: "Mina Kennedy served." },
+          "George Lidwell": "A solicitor who calls in at the Ormond bar.",
+          // An old friend named once, a singer's part in an opera and a word run together.
+          Peake: null, Lionel: null, Mady: null,
+          "Miss Martha Clifford": null,
+          Martha: { updates: "Martha", role: "The woman Bloom writes to in secret. Her surname is Clifford.", also: ["Miss Martha Clifford"], line: "Miss Martha Clifford c/o P. O. Dolphin’s Barn Lane Dublin." },
+        },
+        add: [["Pat", "Bald Pat, bothered waiter, waited for drink orders.", "The waiter at the Ormond. He is hard of hearing."]],
+      },
+      12: {
+        label: "Episode 12",
+        again: ["Lenehan", "J. J. O’Molloy", "Denis Breen", "Kevin Egan"],
+        mentions: { "Mr Flynn": "Nosey Flynn" },
+        people: {
+          Joe: null, Alf: null, "Jack Power": null,
+          Hynes: { updates: "Hynes", role: "Joe Hynes, the reporter. He has come to see the citizen.", also: ["Joe Hynes", "Joe"], line: "…when who should I see dodging along Stony Batter only Joe Hynes." },
+          "Mr Power": { updates: "Mr Power", role: "Jack Power, who comes to the pub with Martin Cunningham.", also: ["Jack"], line: "Sure enough the castle car drove up with Martin on it and Jack Power with him…" },
+          // Bob Doran's wrong name for Paddy Dignam.
+          "Willy Dignam": null,
+          "Mrs Dignam": "Paddy Dignam’s widow.",
+          "Mrs O’Dowd": "A woman at the hotel where the Blooms used to live.",
+          // Members of a made-up Parliament, and names from sayings and lists.
+          "Mr Allfours": null, "Mr Cowe Conacre": null, Rory: null, "Tay Pay": null,
+          Jacob: null, Spinoza: null, "Father John Murphy": null, "Captain Moonlight": null, "Captain Boycott": null,
+          // A street.
+          Francis: null,
+        },
+        add: [
+          ["The citizen", "…there, sure enough, was the citizen up in the corner having a great confab with himself…", "The loud nationalist in Barney Kiernan’s pub."],
+          ["Garryowen", "…and that bloody mangy mongrel, Garryowen, and he waiting for what the sky would drop in the way of drink.", "The dog beside the citizen."],
+          ["Alf Bergan", "Little Alf Bergan popped in round the door and hid behind Barney’s snug, squeezed up with the laughing.", "A joker who comes into the pub laughing at Denis Breen.", "Alf"],
+          ["Bob Doran", "And who was sitting up there in the corner that I hadn’t seen snoring drunk blind to the world only Bob Doran.", "He is on a drinking bout. He gets Dignam’s first name wrong."],
+        ],
+      },
+      13: {
+        label: "Episode 13",
+        again: ["Milly", "Martha", "Garryowen"],
+        mentions: { "Mrs Marion": "Molly", "Mr Leopold Bloom": "Mr Bloom", "Uncle Richie": "Richie Goulding" },
+        people: {
+          "Gerty MacDowell": { role: "A young woman on the beach at Sandymount, lost in thought.", line: "Gerty MacDowell who was seated near her companions, lost in thought, gazing far away into the distance was, in very truth, as fair a specimen of winsome Irish girlhood as one could wish to see." },
+          "Cissy Caffrey": "Gerty’s friend. She is minding her twin brothers.",
+          "Tommy Caffrey": { role: "One of Cissy’s four-year-old twin brothers.", line: "For Tommy and Jacky Caffrey were twins, scarce four years old and very noisy and spoiled twins sometimes…" },
+          "Edy Boardman": "Gerty’s friend. She has brought her baby brother.",
+          "Jacky Caffrey": "The other twin.",
+          Irishman: null, Peter: null, Patsy: null,
+          // Gerty's daydream of herself married to Reggy.
+          "Mrs Gertrude Wylie": null,
+          "Madame Vera Verity": "She writes the beauty page in a magazine Gerty reads.",
+          // A magazine, two figures of speech and a euphemism.
+          "Princess Novelette": null, "Dame Fashion": null, "Doctor Fell": null, "Miss White": null,
+          "Mr Tunney": "The grocer whose Christmas almanac Gerty keeps.",
+          "Father Hughes": "A Jesuit preaching at the church near the beach.",
+        },
+        add: [
+          ["Reggy Wylie", "Strength of character had never been Reggy Wylie’s strong point…", "The boy with the bicycle Gerty has been sweet on.", "Reggy"],
+          ["Canon O’Hanlon", "…then Father Conroy handed the thurible to Canon O’Hanlon and he put in the incense and censed the Blessed Sacrament…", "The priest who leads the service at the church near the beach."],
+        ],
+      },
+      14: {
+        label: "Episode 14",
+        again: ["Stephen Dedalus", "Lenehan"],
+        mentions: { "Mr Mulligan": "Buck Mulligan", Pat: null, Talbot: null },
+        people: {
+          "Mr Malachi Mulligan": null, "Mr Candidate Mulligan": null, Malachi: null,
+          "Mr Stephen": null, "Mr Canvasser Bloom": null, "Sir Leopold": null, "Mr Cautious Calmer": null,
+          "Master Lenehan": null, "Master Dixon": null, "Mr Vincent": null, "Mr Candidate Lynch": null,
+          "Mr Dixon": { role: "A young doctor at the maternity hospital. He has treated Bloom before.", also: ["Dixon"] },
+          "Miss Callan": "A nurse at the maternity hospital.",
+          // A king in the students' fable, a wardmaid and the owner of a cattle yard.
+          "Lord Harry": null, Kitty: null, "Mr Gavin Low": null,
+        },
+        add: [
+          ["Lynch", "…Dixon yclept junior of saint Mary Merciable’s with other his fellows Lynch and Madden, scholars of medicine…", "A medical student, Stephen’s companion tonight.", "Mr Lynch", "Vincent"],
+          ["Madden", "…Dixon yclept junior of saint Mary Merciable’s with other his fellows Lynch and Madden, scholars of medicine…", "A medical student who has lost money on a horse."],
+          ["Crotthers", "…and one from Alba Longa, one Crotthers…", "A Scottish student."],
+          ["Punch Costello", "…and Costello that men clepen Punch Costello all long of a mastery of him erewhile gested…", "The drunkest of the students.", "Costello", "Frank"],
+          ["Alec Bannon", "…a friend whom he had just rencountered, a young gentleman, his name Alec Bannon, who had late come to town…", "A friend Mulligan brings to the hospital.", "Bannon"],
+        ],
+      },
+      15: {
+        label: "Episode 15",
+        again: ["Stephen Dedalus", "Milly", "Lenehan", "Kevin Egan", "Dlugacz", "Brother Buzz", "Mr Hornblower", "John O’Connell", "M’Intosh", "Denis Breen", "Mr Lyster", "Almidano Artifoni", "Bob Doran", "The citizen", "Lynch"],
+        mentions: {
+          "Mr Dedalus": "Stephen Dedalus", "Mrs Marion": "Molly", "Mrs Beaufoy": null, "Uncle Richie": "Richie Goulding", Talbot: null,
+          Douce: "Miss Douce", Lydia: "Miss Douce", Alf: "Alf Bergan", "Jack Power": "Mr Power", Patsy: "Master Dignam", Malachi: "Buck Mulligan",
+        },
+        people: {
+          Molly: null, "Mrs Bloom": null, "Henry Flower": null, "Dr Bloom": null,
+          Virag: { role: "Bloom’s grandfather, who comes down the chimney in one of the visions.", also: ["Lipoti Virag"], line: "Lipoti Virag, basilicogrammate, chutes rapidly down through the chimneyflue and struts two steps to the left on gawky pink stilts." },
+          Gerald: "A schoolfellow Bloom remembers.",
+          "Mrs Joe Gallaher": "A friend of the Blooms, remembered from a day out.",
+          "Mrs Cohen": { role: "The owner of the brothel. Her first name is Bella.", also: ["Bella"], line: "The door opens. Bella Cohen, a massive whoremistress, enters." },
+          "Lorcan Sherlock": "A councillor who stands in for the lord mayor.",
+          "Mrs Mervyn Talboys": { role: "One of the society ladies who accuse Bloom in a vision.", line: "Don’t do so on any account, Mrs Talboys! He should be soundly trounced!" },
+          "Arthur Griffith": null, "Robinson Crusoe": null, Yeats: null,
+          // An office, a place and a way of talking to God.
+          "Lord Mayor": null, Stepaside: null, "Mr President": null,
+        },
+        add: [
+          ["Zoe Higgins", "Zoe Higgins, a young whore in a sapphire slip, closed with three bronze buckles, a slim black velvet fillet round her throat, nods, trips down the steps and accosts him.", "She works in the brothel and brings Bloom inside.", "Zoe"],
+          ["Florry Talbot", "With obese stupidity Florry Talbot regards Stephen.", "She works in the brothel.", "Florry"],
+          ["Kitty Ricketts", "Kitty Ricketts bends her head. Her boa uncoils, slides, glides over her shoulder, back, arm, chair to the ground.", "She works in the brothel.", "Kitty"],
+          ["Private Carr", "Private Carr and Private Compton turn and counterretort, their tunics bloodbright in a lampglow…", "A British soldier. His friend calls him Harry."],
+          ["Private Compton", "Private Carr and Private Compton turn and counterretort, their tunics bloodbright in a lampglow…", "Private Carr’s friend, another soldier."],
+          ["Major Tweedy", "Major Tweedy and the Citizen exhibit to each other medals, decorations, trophies of war, wounds.", "Molly’s father, an old soldier."],
+        ],
+      },
+      16: {
+        label: "Episode 16",
+        again: ["Stephen Dedalus", "Blazes Boylan", "Buck Mulligan", "M’Intosh", "Katey", "Boody", "Maggy", "Major Tweedy"],
+        mentions: { "Mr Dedalus": "Simon Dedalus", "Mr Patrick Dignam": "Paddy Dignam", "Mrs Bloom": "Molly", Pat: null, Talbot: null },
+        people: {
+          "Lord John Corley": { role: "An acquaintance of Stephen’s, out of work and with nowhere to sleep.", line: "Lord John Corley some called him and his genealogy came about in this wise." },
+          "Skin-the-Goat": { role: "The keeper of the cabman’s shelter, if the rumor is true.", line: "…the keeper of it said to be the once famous Skin-the-Goat Fitzharris, the invincible…" },
+          // The town clerk, who only looks like someone in the shelter.
+          "Henry Campbell": null,
+          Boody: null,
+          "Captain Dalton": "A ship’s captain in the sailor’s stories.",
+          Danny: "The sailor’s son, who has run off to sea.",
+          "Mr Tobias": "A solicitor Bloom thinks of when he warns Stephen about the police.",
+          "Mrs Maloney": "She runs a cheap lodging house.",
+          "Mr Worthington": "Named in the shelter’s talk about the Galway harbour scheme.",
+          "Captain John Lever": "Of the Lever Line, blamed in the talk about Irish shipping.",
+          "Mr Johnny Lever": null,
+          // Figures of speech, a brand of cocoa and a crank's list of great men.
+          Jones: null, "Mrs Grundy": null, "Mr Doyle": null, "Dr Tibble": null, "Mr Goodbody": null,
+        },
+        add: [["Murphy", "—Murphy’s my name, the sailor continued. D. B. Murphy of Carrigaloe.", "A sailor in the cabman’s shelter, full of stories.", "D. B. Murphy"]],
+      },
+      17: {
+        label: "Episode 17",
+        again: ["Stephen Dedalus", "Martha", "M’Intosh", "Aunt Sara", "Major Tweedy"],
+        mentions: { "Henry Flower": "Mr Bloom", Malachi: "Buck Mulligan", Patsy: "Master Dignam", "Jack Power": "Mr Power", Talbot: null, "Uncle Richie": "Richie Goulding" },
+        people: {
+          Mary: null, Sara: null, Marion: null, "Miss Marion Tweedy": null, Millicent: null,
+          Molly: { updates: "Molly", role: "Bloom’s wife, a singer. Her maiden name is Tweedy.", also: ["Marion", "Mrs Marion Bloom", "Marion Tweedy"], line: "In 1888 frequently with major Brian Tweedy and his daughter Miss Marion Tweedy, together and separately on the lounge in Matthew Dillon’s house in Roundtown." },
+          Milly: { updates: "Milly", role: "Bloom’s daughter. Her full name is Millicent.", also: ["Milly Bloom", "Millicent"], line: "…the moustache cup of imitation Crown Derby presented to him by his only daughter, Millicent (Milly)…" },
+          "Queen Victoria": null, "King Brian Boru": null,
+          "Brother Michael": "A brother in the infirmary at Stephen’s old school, Clongowes.",
+          "Miss Kate Morkan": "Stephen’s godmother.",
+          "Miss Julia Morkan": "Kate Morkan’s sister.",
+          "Father Butt": "The dean of studies when Stephen was at university.",
+          // City officials and a pantomime's costume makers, each named once.
+          "Mr Spencer Harty": null, "Mr Ignatius Rice": null, "Miss Whelan": null, "Mrs Michael Gunn": null,
+          "Mr Gilmer Johnston": "The clergyman who baptized Bloom.",
+        },
+        add: [["Rudolph Bloom", "Bloom, only born male transubstantial heir of Rudolf Virag (subsequently Rudolph Bloom) of Szombathely, Vienna, Budapest, Milan, London and Dublin…", "Bloom’s father, who came from Hungary. He changed his name from Virag.", "Rudolf Virag"]],
+      },
+      18: {
+        label: "Episode 18",
+        again: ["Mr Bloom", "Milly", "Blazes Boylan", "Stephen Dedalus", "Mrs Breen", "Lenehan", "Mr O’Rourke"],
+        mentions: { Marion: "Molly", "Mrs Bloom": "Molly", "Mrs Marion": "Molly", "Mrs Marion Bloom": "Molly", "Jack Power": "Mr Power" },
+        people: {
+          Milly: null,
+          Gardner: { role: "A lieutenant Molly was fond of. He died of fever in the Boer War.", line: "…where Gardner lieut Stanley G 8th Bn 2nd East Lancs Rgt of enteric fever he was a lovely fellow in khaki and just the right height over me…" },
+          "Mrs Rubio": "The old servant in Molly’s home in Gibraltar.",
+          "Mr Riordan": "Mrs Riordan’s husband. She talked about him a good deal.",
+          "Captain Grove": "Someone Mrs Stanhope sends her regards to.",
+          "Miss Stack": "She brought Bloom flowers when he hurt his foot.",
+          "Mrs Mastiansky": { role: "An old neighbor of the Blooms.", line: "…the way Mrs Mastiansky told me…" },
+          "Mrs Stanhope": "A friend of Molly’s father. She wrote to Molly from Paris.",
+          // A shop, a weekly story, and Molly's jokes and pet names.
+          Helys: null, Bull: null, Doggerina: null, "Master Poldy": null, "Master Francois Somebody": null,
+          "Mrs Maybrick": null, "Lord Roberts": null, "Mrs Langtry": null,
+        },
+        add: [["Mulvey", "…what was his name Jack Joe Harry Mulvey was it yes I think a lieutenant he was rather fair…", "Molly’s first sweetheart, a naval officer in Gibraltar."]],
+      },
     },
   },
   1260: {
@@ -1821,6 +2215,7 @@ export function applyReview(book: Book): Book {
       if (!mentions?.includes(name)) throw new Error(where + ": no repeated name " + name);
       mentions = [...new Set(mentions.flatMap(m => m === name ? card ?? [] : m))];
     }
+    if (stop.again) mentions = [...new Set([...(mentions ?? []), ...stop.again])];
     chapters.set(chapter, { ...source, people, ...(mentions ? { mentions } : {}), recap: stop.recap, question: stop.question });
   }
   const notes = new Map(Object.entries(chapterNotes[book.pg] ?? {}));
@@ -1835,6 +2230,9 @@ export function applyReview(book: Book): Book {
   // Carry earlier spellings forward into search, never later spellings back.
   const active = new Map<string, Person>();
   for (const section of chapters.values()) {
+    for (const name of review.stops[section.chapter]?.again ?? []) {
+      if (!active.has(name)) throw new Error(book.slug + " / " + section.label + ": no earlier card for " + name);
+    }
     for (const person of section.people) {
       if (person.updates) {
         const earlier = active.get(person.updates);
