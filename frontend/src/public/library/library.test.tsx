@@ -641,6 +641,56 @@ describe("the picker", () => {
     for (const name of ["Mitya", "Alyosha", "Ivan Fyodorovitch", "Grushenka", "Smerdyakov", "Pyotr Ilyitch"]) expect(cardsOf(name), name).toHaveLength(1);
   });
 
+  // Catches: one person listed again under a title, nickname or first name, words that aren't
+  // people, a later namesake filed under an earlier card, and a name shown before its episode.
+  test("Ulysses lists each person once, and no one's later name early", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 4300)!;
+    const section = (chapter: number) => book.cast.find(s => s.chapter === chapter)!;
+    const met = (chapter: number, name: string) => section(chapter).people.find(p => p.name === name);
+    expect(met(1, "Buck Mulligan")!.also).toEqual(["Mulligan", "Malachi"]);
+    expect(met(1, "Stephen Dedalus")).toBeTruthy();
+    expect(met(4, "Mr Bloom")!.also).not.toContain("Henry Flower");
+    expect(met(5, "Mr Bloom")!.also).toContain("Henry Flower");
+    expect(met(4, "Molly")!.also).toEqual(["Marion", "Mrs Marion Bloom"]);
+    expect(met(13, "Tommy Caffrey")!.line).toContain("twins");
+    expect(met(18, "Gardner")!.line).toContain("lieut");
+    const names = book.cast.flatMap(s => s.people.filter(p => !p.updates).map(p => p.name));
+    expect(new Set(names).size).toBe(names.length);
+    for (const gone of ["Mr Leopold Bloom", "Dr Bloom", "Sir Leopold", "Henry Flower", "Mrs Bloom", "Mr Mulligan", "Malachi",
+      "Mr Dedalus", "Mr Stephen", "Douce", "Joe", "Hamlet", "Shakespeare", "Greeks", "Oxford", "Yorkshire", "Helys"]) expect(names).not.toContain(gone);
+    const before = (chapter: number) =>
+      JSON.stringify(book.cast.filter(s => s.chapter < chapter).map(s => s.people));
+    for (const [chapter, later] of [[5, /Henry Flower/], [6, /Goulding/], [11, /Clifford|Lydia|Mina/], [12, /Joe|Jack/],
+      [15, /Tweedy|Bella/], [17, /Millicent|Virag \(/]] as const) {
+      expect(before(chapter), String(chapter)).not.toMatch(later);
+    }
+    // Later a lord, a street and Florry share Talbot's name; Cochrane's is a ginger ale, Grogan's a shop.
+    for (const chapter of [10, 14, 15, 16, 17]) expect(section(chapter).mentions).not.toContain("Talbot");
+    for (const chapter of [5, 11]) expect(section(chapter).mentions).not.toContain("Cochrane");
+    expect(section(10).mentions).not.toContain("Grogan");
+    // "Mr Dedalus" is Stephen in the library and his father in the carriage.
+    expect(section(3).mentions).toContain("Stephen Dedalus");
+    expect(section(9).mentions).toContain("Stephen Dedalus");
+
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const cardsOf = (name: string) =>
+      [...container.querySelectorAll("[data-view] .lb-person")].filter(c => c.querySelector("h4")!.textContent === name);
+    const upTo = (chapter: number) =>
+      fireEvent.change(select, { target: { value: String(book.cast.findIndex(s => s.chapter === chapter)) } });
+    upTo(4);
+    expect(cardsOf("Mr Bloom")).toHaveLength(1);
+    expect(cardsOf("Mr Bloom")[0].textContent).not.toContain("Flower");
+    upTo(5);
+    expect(cardsOf("Mr Bloom")).toHaveLength(1);
+    expect(cardsOf("Mr Bloom")[0].textContent).toContain("Henry Flower");
+    upTo(18);
+    expect(container.querySelectorAll("[data-view] .lb-person")).toHaveLength(153);
+    for (const name of ["Mr Bloom", "Molly", "Milly", "Stephen Dedalus", "Buck Mulligan", "Blazes Boylan", "Hynes", "Martha"]) expect(cardsOf(name), name).toHaveLength(1);
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {
