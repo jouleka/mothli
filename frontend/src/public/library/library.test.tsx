@@ -691,6 +691,52 @@ describe("the picker", () => {
     for (const name of ["Mr Bloom", "Molly", "Milly", "Stephen Dedalus", "Buck Mulligan", "Blazes Boylan", "Hynes", "Martha"]) expect(cardsOf(name), name).toHaveLength(1);
   });
 
+  // Catches: the sisters listed again under a full name, pet name or married name, Jo and her parents
+  // missing, words that aren't people, a later namesake filed under an earlier card, and a marriage
+  // given away before its chapter.
+  test("Little Women lists each person once, and no one's married name early", () => {
+    vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+    const book = BOOKS.find(b => b.pg === 37106)!;
+    const section = (chapter: number) => book.cast.find(s => s.chapter === chapter)!;
+    const met = (chapter: number, name: string) => section(chapter).people.find(p => p.name === name);
+    for (const name of ["Meg", "Jo", "Beth", "Amy", "Mrs. March", "Aunt March"]) expect(met(1, name), name).toBeTruthy();
+    expect(met(4, "Mr. March")).toBeTruthy();
+    expect(met(28, "Daisy")!.line).toContain("two Megs");
+    const names = book.cast.flatMap(s => s.people.filter(p => !p.updates).map(p => p.name));
+    expect(new Set(names).size).toBe(names.length);
+    for (const gone of ["Margaret", "Miss Jo", "Miss Josephine", "Miss Elizabeth", "Marmee", "Mr. Ned", "Mrs. John Brooke", "John",
+      "Aunt Carrol", "Flo", "Professor Bhaer", "Friedrich Bhaer", "Mrs. Bhaer", "Mrs. Laurence", "Aunt Dodo", "Washington",
+      "Operatic Tragedy", "Hamlet", "Emperor", "Friend", "Uncle Tom"]) expect(names).not.toContain(gone);
+    const before = (chapter: number) =>
+      JSON.stringify(book.cast.filter(s => s.chapter < chapter).map(s => s.people));
+    for (const [chapter, later] of [[13, /Teddy/], [20, /John/], [24, /Sallie Moffat/], [25, /Mrs\. Brooke/], [28, /Demi/],
+      [33, /Bhaer/], [43, /Mrs\. Laurence/], [45, /Dodo/], [47, /Mrs\. Bhaer/]] as const) {
+      expect(before(chapter), String(chapter)).not.toMatch(later);
+    }
+    // "Mrs. Moffat" is Annie's mother until Sallie marries Ned; Minna is later Mr. Bhaer's sister.
+    expect(section(32).mentions).toContain("Mrs. Moffat");
+    for (const chapter of [25, 28, 43]) expect(section(chapter).mentions).not.toContain("Mrs. Moffat");
+    expect(section(46).mentions).not.toContain("Minna");
+    expect(section(38).mentions).not.toContain("Kitty");
+
+    const { container } = render(<BookPage book={book} books={[book]} />);
+    enhance();
+    const select = container.querySelector("[data-upto]")!;
+    const cardsOf = (name: string) =>
+      [...container.querySelectorAll("[data-view] .lb-person")].filter(c => c.querySelector("h4")!.textContent === name);
+    const upTo = (chapter: number) =>
+      fireEvent.change(select, { target: { value: String(book.cast.findIndex(s => s.chapter === chapter)) } });
+    upTo(24);
+    expect(cardsOf("Meg")).toHaveLength(1);
+    expect(cardsOf("Meg")[0].textContent).not.toContain("Mrs. Brooke");
+    upTo(25);
+    expect(cardsOf("Meg")).toHaveLength(1);
+    expect(cardsOf("Meg")[0].textContent).toContain("Also called Margaret, Mrs. Brooke");
+    upTo(47);
+    expect(container.querySelectorAll("[data-view] .lb-person")).toHaveLength(82);
+    for (const name of ["Meg", "Jo", "Beth", "Amy", "Laurie", "Mr. Brooke", "Mr. Bhaer", "Mrs. March", "Daisy", "Demi"]) expect(cardsOf(name), name).toHaveLength(1);
+  });
+
   test("every edition has its own reading question, a closed guide and a usable stopping point", () => {
     expect(new Set(BOOKS.map(b => b.readingQuestion)).size).toBe(BOOKS.length);
     for (const book of BOOKS) {

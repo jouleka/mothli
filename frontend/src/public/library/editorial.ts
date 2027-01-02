@@ -878,6 +878,452 @@ const reviews: Record<number, Review> = {
       },
     },
   },
+  37106: {
+    // The same words this page had before it was reviewed: only its names are corrected here.
+    description: "Little Women characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
+    // Most null cards are a second card for someone already met; the rest are noted.
+    stops: {
+      1: {
+        label: "Chapter I",
+        people: {
+          Meg: { role: "The eldest March sister, sixteen. She teaches, and misses having money.", also: ["Margaret"] },
+          Amy: "The youngest March sister. She loves drawing and long words.",
+          Beth: { role: "The third March sister, thirteen. She is shy and loves music.", also: ["Elizabeth"] },
+        },
+        add: [
+          ["Jo", "“Christmas won’t be Christmas without any presents,” grumbled Jo, lying on the rug.", "The second March sister, fifteen. She loves books and hates being ladylike.", "Josephine"],
+          ["Mrs. March", "As they gathered about the table, Mrs. March said, with a particularly happy face, “I’ve got a treat for you after supper.”", "The girls’ mother. They call her Marmee.", "Marmee"],
+          ["Hannah", "They talked over the new plan while old Hannah cleared the table…", "The Marches’ servant, more a friend than a servant."],
+          ["Aunt March", "…the needles flew as the girls made sheets for Aunt March.", "The girls’ rich old aunt. Jo is paid to keep her company."],
+        ],
+      },
+      2: {
+        label: "Chapter II",
+        again: ["Jo", "Mrs. March", "Hannah", "Aunt March"],
+        people: {
+          Hannah: null,
+          "Mr. Laurence": "The old gentleman who lives next door.",
+          // Parts in the play the girls put on, and the play itself.
+          Zara: null, Hagar: null, Hugo: null, "Operatic Tragedy": null,
+        },
+      },
+      3: {
+        label: "Chapter III",
+        again: ["Jo", "Mrs. March", "Aunt March"],
+        people: {
+          Laurie: { role: "Mr. Laurence’s grandson, the boy next door.", also: ["Theodore"] },
+          Sallie: { role: "One of the Gardiner daughters, a friend of Meg’s.", line: "Meg knew Sallie, and was at her ease very soon…" },
+          Margaret: null, "Miss Jo": null, "Miss Josephine": null,
+          "Mrs. Gardiner": { role: "Sallie’s mother. She gives the New Year’s Eve dance.", line: "Mrs. Gardiner, a stately old lady, greeted them kindly, and handed them over to the eldest of her six daughters." },
+          "Mr. Gardiner": "Sallie’s father. Jo walks in on him by mistake.",
+        },
+        add: [["Annie Moffat", "“…Sallie’s friend, Annie Moffat, took a fancy to me, and asked me to come and spend a week with her…”", "A friend of Sallie’s who takes a fancy to Meg."]],
+      },
+      4: {
+        label: "Chapter IV",
+        again: ["Jo", "Mrs. March", "Aunt March"],
+        mentions: { Margaret: "Meg" },
+        people: {
+          "Mr. Davis": "Amy’s schoolteacher.",
+          Susie: null,
+          "Mr. Cutter": "The man at the fish shop.",
+          "Mrs. King": "Meg teaches her children.",
+          "Mr. King": "Mrs. King’s husband.",
+          // A book.
+          "Uncle Tom": null,
+        },
+        add: [
+          ["Mr. March", "When Mr. March lost his property in trying to help an unfortunate friend, the two oldest girls begged to be allowed to do something toward their own support, at least.", "The girls’ father, away with the army as a chaplain."],
+          ["Uncle March", "I suspect that the real attraction was a large library of fine books, which was left to dust and spiders since Uncle March died.", "Aunt March’s late husband. He was kind to Jo."],
+          ["Susie Perkins", "“…Susie Perkins came to school to-day with a lovely red carnelian ring; I wanted it dreadfully, and wished I was her with all my might…”", "A girl in Amy’s class.", "Susie"],
+          ["Florence", "Now Florence’s mamma hadn’t a particle of taste, and Amy suffered deeply at having to wear a red instead of a blue bonnet…", "The March girls’ cousin. Amy has to wear her old clothes."],
+        ],
+      },
+      5: {
+        label: "Chapter V",
+        again: ["Jo", "Mrs. March", "Aunt March"],
+        mentions: { "Miss Jo": "Jo" },
+        people: { "Mr. Brooke": "Laurie’s tutor.", Marmee: null, "Doctor Jo": null },
+      },
+      6: {
+        label: "Chapter VI",
+        again: ["Jo", "Mrs. March"],
+        people: { "Miss Elizabeth": null },
+        add: [["Joanna", "…she went out to do an errand, and give poor Joanna, the invalid doll, her daily exercise.", "Beth’s battered old doll."]],
+      },
+      7: {
+        label: "Chapter VII",
+        again: ["Jo"],
+        mentions: { Marmee: "Mrs. March" },
+        people: {
+          "Miss Snow": null,
+          // A schoolmaster in Dickens.
+          "Dr. Blimber": null,
+        },
+        add: [["Jenny Snow", "…and Jenny Snow, a satirical young lady, who had basely twitted Amy upon her limeless state, promptly buried the hatchet, and offered to furnish answers to certain appalling sums.", "A girl at school who doesn’t get on with Amy."]],
+      },
+      8: { label: "Chapter VIII", again: ["Jo", "Aunt March"], mentions: { Marmee: "Mrs. March" } },
+      9: {
+        label: "Chapter IX",
+        again: ["Jo", "Annie Moffat"],
+        mentions: { Margaret: "Meg", Marmee: "Mrs. March" },
+        people: {
+          Meg: { updates: "Meg", role: "The eldest March sister. The Moffats call her Daisy.", also: ["Margaret", "Daisy"], line: "“It’s evident Daisy isn’t out yet,” said Miss Clara to Belle, with a nod." },
+          "Mrs. Moffat": "Annie’s mother. Meg stays at her house for a fortnight.",
+          Annie: null,
+          Belle: "Annie’s sister, who is engaged to be married.",
+          "Miss Belle": null,
+          Hortense: "Belle’s maid. She helps dress Meg for the party.",
+          "Mr. Moffat": "Annie’s father.",
+          "Major Lincoln": "A guest who asks who Meg is.",
+          "Miss Clara": null,
+          Fisher: "A friend of Ned Moffat’s.",
+        },
+        add: [
+          ["Clara", "…Clara, the elder sister, told her she was “the sweetest little thing she ever saw;”…", "Annie’s elder sister."],
+          ["Ned Moffat", "“Here comes Ned Moffat; what does he want?” said Laurie, knitting his black brows…", "Annie’s brother.", "Ned"],
+        ],
+      },
+      10: {
+        label: "Chapter X",
+        people: {
+          Meg: { updates: "Meg", role: "The eldest March sister. She is Mr. Pickwick in the girls’ club.", also: ["Margaret", "Pickwick"], line: "Meg, as the eldest, was Samuel Pickwick…" },
+          Jo: { updates: "Jo", role: "The second March sister. She is Mr. Snodgrass in the girls’ club.", also: ["Josephine", "Snodgrass"], line: "…Jo, being of a literary turn, Augustus Snodgrass…" },
+          Beth: { updates: "Beth", role: "The third March sister. She is Mr. Tupman in the girls’ club.", also: ["Elizabeth", "Tupman"], line: "…Beth, because she was round and rosy, Tracy Tupman…" },
+          Amy: { updates: "Amy", role: "The youngest March sister. She is Mr. Winkle in the girls’ club.", also: ["Winkle"], line: "…and Amy, who was always trying to do what she couldn’t, was Nathaniel Winkle." },
+          Laurie: { updates: "Laurie", role: "The boy next door. He joins the girls’ club as Sam Weller.", also: ["Theodore Laurence", "Sam Weller"], line: "No one ever regretted the admittance of Sam Weller, for a more devoted, well-behaved, and jovial member no club could have." },
+          // The girls' club names, on the cards above, and people, cats and hens in their newspaper.
+          "Mr. Snodgrass": null, "Mr. Pickwick": null, "Mr. President": null, "Mr. Winkle": null, "Mr. Weller": null,
+          "Count Antonio": null, "Aunt Cockle-top": null, "Lady Viola": null, "Mrs. Snowball Pat Paw": null,
+          "Miss Oranthy Bluggage": null, "Mrs. Beth Bouncer": null,
+        },
+      },
+      11: {
+        label: "Chapter XI",
+        again: ["Jo", "Aunt March", "Joanna"],
+        mentions: { Margaret: "Meg", Marmee: "Mrs. March" },
+        people: {
+          "Miss Crocker": "An acquaintance who invites herself to Jo’s dinner.",
+          Joanna: null,
+          Pip: "Beth’s canary.",
+          "Miss Malaprop": null,
+        },
+      },
+      12: {
+        label: "Chapter XII",
+        again: ["Jo", "Ned Moffat"],
+        mentions: { "Doctor Jo": "Jo", "Miss Jo": "Jo", Margaret: "Meg", Marmee: "Mrs. March" },
+        people: {
+          Kate: { role: "An English friend of Laurie’s, the eldest of the four Vaughns.", also: ["Kate Vaughn"] },
+          Fred: { role: "One of the Vaughn twins, the lively one.", also: ["Fred Vaughn"] },
+          Frank: { role: "The other Vaughn twin, who is lame.", also: ["Frank Vaughn"] },
+          "Miss Kate": null, "Mr. Ned": null, "Miss Meg": null, "Miss Sallie": null, "Miss Margaret": null,
+          "Mrs. Barker": "She packs the picnic lunch at the Laurences’ house.",
+          // God, in Mrs. March's note.
+          Friend: null,
+          // People in the story the picnic party makes up.
+          "Count Gustave": null, "Sir What's-his-name": null,
+        },
+        add: [["Grace", "“…Kate is older than you, Fred and Frank (twins) about my age, and a little girl (Grace), who is nine or ten…”", "The youngest of the Vaughns."]],
+      },
+      13: {
+        label: "Chapter XIII",
+        again: ["Jo"],
+        mentions: { Margaret: "Meg" },
+        people: { Laurie: { updates: "Laurie", role: "The boy next door. Jo calls him Teddy.", also: ["Theodore Laurence", "Teddy"], line: "“You and I shall be twenty-six, Teddy, Beth twenty-four, and Amy twenty-two. What a venerable party!” said Jo." } },
+      },
+      14: {
+        label: "Chapter XIV",
+        again: ["Jo", "Mrs. March"],
+        mentions: { Margaret: "Meg", "Miss Josephine": "Jo", "Mr. Ned": "Ned Moffat" },
+        // A rat in the garret, and a novelist.
+        people: { Scrabble: null, "Miss Burney": null },
+      },
+      15: {
+        label: "Chapter XV",
+        again: ["Jo", "Aunt March", "Mr. March"],
+        mentions: { Margaret: "Meg", Marmee: "Mrs. March" },
+        people: { "Madam Mother": null, "Lady Something": null },
+      },
+      16: {
+        label: "Chapter XVI",
+        again: ["Jo", "Aunt March", "Mr. March"],
+        mentions: { Margaret: "Meg", "Miss Meg": "Meg", Marmee: "Mrs. March" },
+        people: {
+          Hannah: { updates: "Hannah", role: "The Marches’ servant. She writes to Mrs. March about the girls.", also: ["Hannah Mullet"], line: "“Yours Respectful, Hannah Mullet.”" },
+          // Titles in Laurie's mock army report, and a name from The Pilgrim's Progress.
+          "Colonel Teddy": null, "General Laurence": null, "Major Lion": null, "Mr. Greatheart": null,
+        },
+      },
+      17: {
+        label: "Chapter XVII",
+        again: ["Jo", "Mrs. March", "Aunt March"],
+        people: {
+          Polly: "Aunt March’s parrot.",
+          "Dr. Bangs": "The Marches’ doctor.",
+          "Mrs. Hummel": "The poor German mother the Marches help.",
+          Lottchen: { role: "One of Mrs. Hummel’s children.", also: ["Lotty"] },
+        },
+        add: [
+          ["Heinrich", "“…He said it was dead, and looked at Heinrich and Minna, who have got sore throats…”", "One of Mrs. Hummel’s children."],
+          ["Minna", "“…He said it was dead, and looked at Heinrich and Minna, who have got sore throats…”", "One of Mrs. Hummel’s children."],
+        ],
+      },
+      18: {
+        label: "Chapter XVIII",
+        again: ["Jo", "Mrs. March", "Mr. March", "Minna"],
+        mentions: { Margaret: "Meg" },
+        people: { Washington: null, Minna: null },
+      },
+      19: {
+        label: "Chapter XIX",
+        again: ["Jo", "Aunt March", "Uncle March"],
+        mentions: { Margaret: "Meg", Friend: null },
+        people: {
+          Esther: { role: "Aunt March’s French maid. Her real name is Estelle.", also: ["Estelle"] },
+          Frenchwoman: null,
+        },
+        add: [["Kitty Bryant", "“I wish my favorite playmate Kitty Bryant to have the blue silk apron and my gold-bead ring with a kiss.”", "Amy’s favorite playmate."]],
+      },
+      20: {
+        label: "Chapter XX",
+        again: ["Jo", "Mrs. March", "Aunt March"],
+        people: { "Mr. Brooke": { updates: "Mr. Brooke", role: "Laurie’s tutor. His first name is John.", also: ["John"], line: "“…I call him ‘John’ now; we fell into the way of doing so at the hospital, and he likes it.”" } },
+      },
+      21: {
+        label: "Chapter XXI",
+        again: ["Jo", "Mrs. March"],
+        mentions: { Margaret: "Meg", Washington: null },
+        people: { "Mrs. John Brooke": null },
+      },
+      22: {
+        label: "Chapter XXII",
+        again: ["Jo", "Mrs. March", "Mr. March"],
+        mentions: { Washington: null },
+        // Names in a comic verse for Beth, one of them a cat's.
+        people: { "Queen Bess": null, "Madam Purrer": null },
+      },
+      23: {
+        label: "Chapter XXIII",
+        again: ["Jo", "Mrs. March", "Mr. March", "Aunt March"],
+        mentions: { Annie: "Annie Moffat", Margaret: "Meg", "Mrs. John Brooke": "Meg" },
+        people: { John: null, "Sister Jo": null },
+      },
+      24: {
+        label: "Chapter XXIV",
+        again: ["Jo", "Mrs. March", "Mr. March", "Aunt March", "Florence", "Kitty Bryant", "Lottchen"],
+        mentions: { John: "Mr. Brooke", "Mr. Ned": "Ned Moffat", "Mrs. John Brooke": "Meg" },
+        people: {
+          "Mrs. Carrol": "Florence’s mother.",
+          "Mr. Brooke": { updates: "Mr. Brooke", role: "Meg’s fiancé, once Laurie’s tutor.", also: ["John"], line: "John Brooke did his duty manfully for a year, got wounded, was sent home, and not allowed to return." },
+          "Miss Randal": "A young lady Amy teases Laurie about.",
+          Parker: "A friend of Laurie’s who admires Amy.",
+          Sallie: { updates: "Sallie", role: "Meg’s friend, now married to Ned Moffat.", also: ["Sallie Gardiner", "Sallie Moffat"], line: "Ned Moffat had just married Sallie Gardiner, and Meg couldn’t help contrasting their fine house and carriage, many gifts, and splendid outfit, with her own…" },
+          "Mrs. Meg": null,
+          // A joke about John, and a widow in Dickens.
+          "Mr. Toodles": null, "Mrs. Gummidge": null,
+        },
+      },
+      25: {
+        label: "Chapter XXV",
+        again: ["Jo", "Mr. March", "Mrs. Carrol"],
+        // "Mrs. Moffat" is Sallie from her wedding on.
+        mentions: { John: "Mr. Brooke", Marmee: "Mrs. March", "Mr. Ned": "Ned Moffat", "Mrs. Moffat": "Sallie" },
+        people: {
+          "Uncle Carrol": "Florence’s father.",
+          Meg: { updates: "Meg", role: "The eldest March sister, now married to John Brooke.", also: ["Margaret", "Mrs. Brooke"], line: "Laurie certainly could not; and, with an answering smile, he gave her his hand, saying heartily, “I promise, Mrs. Brooke!”" },
+        },
+      },
+      26: {
+        label: "Chapter XXVI",
+        again: ["Jo", "Mr. March"],
+        people: {
+          Tudor: "An elegant friend of Laurie’s from college.",
+          "Miss Amy": null,
+          "Miss Eliott": "The one guest who comes to Amy’s lunch.",
+          // A byword for what people will say.
+          "Mrs. Grundy": null,
+        },
+      },
+      27: {
+        label: "Chapter XXVII",
+        again: ["Jo"],
+        mentions: { Marmee: "Mrs. March" },
+        people: {
+          "Prof. Sands": "He gives the lecture on the Pyramids.",
+          "Dr. Jo": null,
+          "Mr. Allen": "The publisher who wants Jo’s novel cut.",
+        },
+      },
+      28: {
+        label: "Chapter XXVIII",
+        again: ["Jo", "Lottchen"],
+        mentions: { John: "Mr. Brooke", Margaret: "Meg", "Mr. Ned": "Ned Moffat", "Mrs. Moffat": "Sallie" },
+        people: {
+          "Mr. Scott": "A friend John brings home to dinner.",
+          // The author of a cookery book, and a man in Dickens.
+          "Mrs. Cornelius": null, "Mr. Mantalini": null,
+          "Uncle Teddy": null,
+        },
+        add: [
+          ["Daisy", "“…We shall call her Daisy, so as not to have two Megs, and I suppose the mannie will be Jack, unless we find a better name,” said Amy, with aunt-like interest.", "Meg and John’s daughter. Her real name is Margaret, like her mother’s."],
+          ["Demi", "“Name him Demijohn, and call him ‘Demi’ for short,” said Laurie.", "Meg and John’s son, Daisy’s twin. His real name is John Laurence.", "John Laurence"],
+        ],
+      },
+      29: {
+        label: "Chapter XXIX",
+        again: ["Jo", "Aunt March"],
+        mentions: { Frenchwoman: null },
+        people: {
+          "Aunt Carrol": null,
+          Mary: null,
+          "Mrs. Carrol": { updates: "Mrs. Carrol", role: "Florence’s mother, the girls’ aunt.", also: ["Aunt Carrol", "Mary"], line: "They found Aunt Carrol with the old lady, both absorbed in some very interesting subject…" },
+          "Mrs. Chester": "A neighbor who is holding a fair.",
+          "Miss Lamb": "One of the young ladies Jo and Amy call on.",
+          "Mr. Lamb": "Miss Lamb’s brother.",
+          "Mrs. Lamb": "Miss Lamb’s mother. She likes Amy.",
+        },
+        add: [
+          ["May Chester", "“…I can do it, for I have May Chester as a model, and I’ll improve upon her…”", "Mrs. Chester’s daughter. Jo makes fun of her manners."],
+          ["Tommy Chamberlain", "“…and just now you bowed and smiled in the politest way to Tommy Chamberlain, whose father keeps a grocery store…”", "A clever, bashful young man Jo likes."],
+        ],
+      },
+      30: {
+        label: "Chapter XXX",
+        again: ["Jo", "May Chester"],
+        mentions: { "Aunt Carrol": "Mrs. Carrol", Marmee: "Mrs. March", "Miss Jo": "Jo" },
+        people: {
+          Florence: { updates: "Florence", role: "The girls’ cousin, Mrs. Carrol’s daughter. She is usually called Flo.", also: ["Flo"], line: "“…Amy is more docile, will make a good companion for Flo, and receive gratefully any help the trip may give her.”" },
+          "Lady Bountiful": null,
+        },
+      },
+      31: {
+        label: "Chapter XXXI",
+        again: ["Jo", "Florence", "Grace"],
+        // Kate Kearney, in a song.
+        mentions: { Kate: null, Marmee: "Mrs. March", Mary: "Mrs. Carrol" },
+        people: {
+          Flo: null,
+          Ward: "A friend of Mr. Lennox’s.",
+          "Mr. Lennox": "A young man Amy meets on the voyage. He sends her flowers.",
+          // The hero of a novel.
+          "Capt. Cavendish": null,
+        },
+      },
+      32: {
+        label: "Chapter XXXII",
+        again: ["Jo"],
+        mentions: { Annie: "Annie Moffat", Marmee: "Mrs. March" },
+        people: { "Mrs. Kirke": "A friend of Mrs. March’s in New York who needs someone to teach her children." },
+      },
+      33: {
+        label: "Chapter XXXIII",
+        again: ["Jo"],
+        mentions: { Frenchwoman: null, Friend: null, Marmee: "Mrs. March" },
+        people: {
+          "Mr. Bhaer": { role: "A German professor who lives at Mrs. Kirke’s and gives lessons.", also: ["Professor Bhaer", "Friedrich", "Fritz"] },
+          "Professor Bhaer": null, "Friedrich Bhaer": null,
+          Tina: "A little girl who adores Mr. Bhaer. Her mother works in the laundry.",
+          "Miss Norton": "A rich, cultivated lady in the house who is kind to Jo.",
+          Kitty: "One of Mrs. Kirke’s daughters.",
+          Minnie: "One of Mrs. Kirke’s daughters.",
+          "Mrs. Malaprop": null,
+        },
+        add: [
+          ["Franz", "“…Franz and Emil are jolly little lads, quite after my own heart…”", "One of Mr. Bhaer’s two orphan nephews."],
+          ["Emil", "“…Franz and Emil are jolly little lads, quite after my own heart…”", "One of Mr. Bhaer’s two orphan nephews."],
+        ],
+      },
+      34: {
+        label: "Chapter XXXIV",
+        again: ["Jo"],
+        // Hannah More, a writer.
+        mentions: { "Friedrich Bhaer": "Mr. Bhaer", "Professor Bhaer": "Mr. Bhaer", Friend: null, Hannah: null },
+        people: {
+          "Mr. Dashwood": "The editor of the Weekly Volcano, who buys Jo’s stories.",
+          // Writers.
+          "Mrs. Northbury": null, "Mrs. Sherwood": null, "Miss Edgeworth": null,
+        },
+      },
+      35: { label: "Chapter XXXV", again: ["Jo", "Mrs. March", "Mr. March"], mentions: { John: "Mr. Brooke" } },
+      36: { label: "Chapter XXXVI", again: ["Jo"], mentions: { John: "Mr. Brooke", Marmee: "Mrs. March" } },
+      37: {
+        label: "Chapter XXXVII",
+        again: ["Jo"],
+        // A church, a guest at the ball, and a joke about a dancer.
+        mentions: { Flo: "Florence", Frenchwoman: null, John: null, "Mr. Pickwick": null },
+        // Guests known only by their country, and famous names.
+        people: { Hamlet: null, Frenchman: null, Emperor: null, "Baron Rothschild": null },
+        add: [["Vladimir", "When little Vladimir finally relinquished her, with assurances that he was “desolated to leave so early,” she was ready to rest…", "The young Polish count who dances with Amy at Nice."]],
+      },
+      38: {
+        label: "Chapter XXXVIII",
+        again: ["Jo", "Daisy", "Demi", "Mr. Scott"],
+        // Here the Brookes' cook.
+        mentions: { John: "Mr. Brooke", Kitty: null, Marmee: "Mrs. March", "Mr. Ned": "Ned Moffat" },
+        people: { "Master Demi": null, "Mrs. Scott": "Mr. Scott’s lively young wife." },
+      },
+      39: {
+        label: "Chapter XXXIX",
+        again: ["Jo"],
+        mentions: { Flo: "Florence", Frenchwoman: null },
+        people: { Mentor: null, Baptiste: "He drives the carriage for Amy at Nice." },
+      },
+      40: { label: "Chapter XL", again: ["Jo"], mentions: { John: "Mr. Brooke" } },
+      41: { label: "Chapter XLI", again: ["Jo"], mentions: { Flo: "Florence", Frenchman: null, "Mrs. Grundy": null } },
+      42: { label: "Chapter XLII", again: ["Jo"], mentions: { Marmee: "Mrs. March", "Master Demi": "Demi" } },
+      43: {
+        label: "Chapter XLIII",
+        again: ["Jo", "Mrs. March", "Mr. March"],
+        mentions: { John: "Mr. Brooke", "Master Demi": "Demi", "Miss Amy": "Amy", "Mrs. Moffat": "Sallie", "Professor Bhaer": "Mr. Bhaer" },
+        people: {
+          Amy: { updates: "Amy", role: "The youngest March sister, now married to Laurie.", also: ["Mrs. Laurence"], line: "Mr. March proudly escorted “Mrs. Laurence;” Mrs. March as proudly leaned on the arm of “my son;”…" },
+          Laurie: { updates: "Laurie", role: "Mr. Laurence’s grandson, now married to Amy.", also: ["Theodore Laurence", "Teddy"], line: "“…I was right, and Laurie has found the beautiful, accomplished girl who will become his home better than clumsy old Jo…”" },
+          "Mrs. Laurence": null, "Miss Marsch": null, "Father Laurence": null,
+          // Figures of speech.
+          David: null, "Aunt Priscilla": null,
+        },
+      },
+      44: {
+        label: "Chapter XLIV",
+        again: ["Jo"],
+        mentions: { "Madam Mother": "Mrs. March", "Mrs. Laurence": "Amy", "Professor Bhaer": "Mr. Bhaer" },
+        people: { "Madame Récamier": null },
+      },
+      45: {
+        label: "Chapter XLV",
+        again: ["Daisy"],
+        // Here a little girl Demi likes.
+        mentions: { Mary: null, "Master Demi": "Demi", Washington: null },
+        people: {
+          Jo: { updates: "Jo", role: "The second March sister, Aunt Dodo to Meg’s twins.", also: ["Josephine", "Aunt Dodo"], line: "Aunt Amy was as yet only a name to them, Aunt Beth soon faded into a pleasantly vague memory, but Aunt Dodo was a living reality, and they made the most of her…" },
+          Daisy: null, "Aunt Dodo": null,
+        },
+      },
+      46: {
+        label: "Chapter XLVI",
+        again: ["Jo", "Franz", "Emil"],
+        // Here Mr. Bhaer's sister.
+        mentions: { Marmee: "Mrs. March", Minna: null, "Miss Marsch": "Jo", "Professor Bhaer": "Mr. Bhaer" },
+      },
+      47: {
+        label: "Chapter XLVII",
+        again: ["Mrs. March", "Mr. March", "Aunt March", "Franz", "Emil", "Demi"],
+        mentions: { John: "Mr. Brooke" },
+        people: {
+          Jo: { updates: "Jo", role: "The second March sister, now married to Mr. Bhaer.", also: ["Josephine", "Aunt Dodo", "Mrs. Bhaer"], line: "“I don’t think I ever ought to call myself ‘Unlucky Jo’ again, when my greatest wish has been so beautifully gratified,” said Mrs. Bhaer…" },
+          "Mr. Bhaer": { updates: "Mr. Bhaer", role: "The professor, now married to Jo.", also: ["Professor Bhaer", "Friedrich", "Fritz", "Father Bhaer"], line: "…no mortal boy could hold out long with Father Bhaer shining on him as benevolently as the sun…" },
+          "Mrs. Bhaer": null, "Father Bhaer": null,
+        },
+        add: [
+          ["Rob", "…two little lads of her own came to increase her happiness,—Rob, named for grandpa, and Teddy, a happy-go-lucky baby…", "Jo and Mr. Bhaer’s elder son."],
+          ["Teddy", "…two little lads of her own came to increase her happiness,—Rob, named for grandpa, and Teddy, a happy-go-lucky baby…", "Jo and Mr. Bhaer’s younger son.", "Ted"],
+          ["Amy’s daughter", "…so fair as that on which appeared, in tipsy capitals, the words,—“To dear Grandma, from her little Beth.”", "Amy and Laurie’s only child, named Beth after her aunt.", "Beth"],
+          ["Tommy Bangs", "“…Plumfield may burn up any night, for that incorrigible Tommy Bangs will smoke sweet-fern cigars under the bed-clothes…”", "One of the boys at Jo’s school."],
+        ],
+      },
+    },
+  },
   1260: {
     // The same words this page had before it was reviewed: only its names are corrected here.
     description: "Jane Eyre characters, chapter by chapter. Revisit passages, find names and try a book club question. Read free in Mothli.",
