@@ -31,6 +31,7 @@ import hashlib
 import re
 import secrets
 import uuid
+from contextlib import AbstractAsyncContextManager
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 from email import policy
@@ -260,7 +261,7 @@ class ChallengeRepository:
 
     __slots__ = ()
 
-    async def _connect(self) -> psycopg.AsyncConnection:  # pragma: no cover - provided by the host
+    async def _connect(self) -> AbstractAsyncContextManager[psycopg.AsyncConnection]:  # pragma: no cover
         raise NotImplementedError
 
     async def account_state(self, *, owner_id: uuid.UUID) -> tuple[str, datetime | None] | None:

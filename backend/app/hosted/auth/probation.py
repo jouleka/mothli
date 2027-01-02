@@ -37,6 +37,7 @@ with ``403 {"detail": {"code": "new_sign_in_method", "until": <ISO time> | null}
 from __future__ import annotations
 
 import uuid
+from contextlib import AbstractAsyncContextManager
 from datetime import datetime, timedelta
 
 import psycopg
@@ -114,7 +115,7 @@ class ProbationRepository:
 
     __slots__ = ()
 
-    async def _connect(self) -> psycopg.AsyncConnection:  # pragma: no cover - provided by the host
+    async def _connect(self) -> AbstractAsyncContextManager[psycopg.AsyncConnection]:  # pragma: no cover
         raise NotImplementedError
 
     async def confirm_identity(self, *, owner_id: uuid.UUID, identity_id: uuid.UUID,

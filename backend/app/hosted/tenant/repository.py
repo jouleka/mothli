@@ -7,10 +7,11 @@ non-BYPASSRLS runtime role or a superuser connection that bypasses RLS.
 
 from __future__ import annotations
 
+import asyncio
 import hashlib
 import math
 import uuid
-from contextlib import asynccontextmanager
+from contextlib import AbstractAsyncContextManager, asynccontextmanager
 from dataclasses import dataclass, field
 from typing import AsyncIterator
 
@@ -21,6 +22,7 @@ from psycopg.types.json import Jsonb
 from app.content_scope import chapter_numbers, is_content
 from app.hosted.audit import record_event_async
 from app.hosted.auth.repository import AuthConfigurationError
+from app.hosted.connections import request_connection
 from app.hosted.limits import LimitExceededError
 from app.hosted.tenant.grants import ALL_TABLE_PRIVILEGES, TENANT_TABLE_PRIVILEGES
 from app.reader_place import content_numbers
@@ -62,9 +64,11 @@ ERASED_WITH_THE_BOOK = (
 @dataclass(slots=True)
 class PostgresTenantRepository:
     _dsn: str = field(repr=False)
+    # The app's limit on connections held at once (``app.hosted.connections``); none alone.
+    connections: asyncio.Semaphore | None = field(default=None, repr=False, compare=False)
 
-    async def _connect(self) -> psycopg.AsyncConnection:
-        return await psycopg.AsyncConnection.connect(self._dsn, row_factory=dict_row)
+    async def _connect(self) -> AbstractAsyncContextManager[psycopg.AsyncConnection]:
+        return request_connection(self._dsn, self.connections, row_factory=dict_row)
 
     @asynccontextmanager
     async def _transaction(self, owner_id: OwnerId) -> AsyncIterator[psycopg.AsyncConnection]:
