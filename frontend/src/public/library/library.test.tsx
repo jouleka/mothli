@@ -732,6 +732,9 @@ describe("the picker", () => {
     upTo(25);
     expect(cardsOf("Meg")).toHaveLength(1);
     expect(cardsOf("Meg")[0].textContent).toContain("Also called Margaret, Mrs. Brooke");
+    // Mr. March is home from chapter 22, and Mr. Brooke married from 25.
+    expect(cardsOf("Mr. March")[0].textContent).toContain("home again from the army");
+    expect(cardsOf("Mr. Brooke")[0].textContent).toContain("Meg’s husband");
     upTo(47);
     expect(container.querySelectorAll("[data-view] .lb-person")).toHaveLength(82);
     for (const name of ["Meg", "Jo", "Beth", "Amy", "Laurie", "Mr. Brooke", "Mr. Bhaer", "Mrs. March", "Daisy", "Demi"]) expect(cardsOf(name), name).toHaveLength(1);

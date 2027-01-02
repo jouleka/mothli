@@ -1098,10 +1098,13 @@ const reviews: Record<number, Review> = {
       },
       22: {
         label: "Chapter XXII",
-        again: ["Jo", "Mrs. March", "Mr. March"],
+        again: ["Jo", "Mrs. March"],
         mentions: { Washington: null },
         // Names in a comic verse for Beth, one of them a cat's.
-        people: { "Queen Bess": null, "Madam Purrer": null },
+        people: {
+          "Mr. March": { updates: "Mr. March", role: "The girls’ father, home again from the army.", line: "Mr. March became invisible in the embrace of four pairs of loving arms…" },
+          "Queen Bess": null, "Madam Purrer": null,
+        },
       },
       23: {
         label: "Chapter XXIII",
@@ -1131,6 +1134,7 @@ const reviews: Record<number, Review> = {
         mentions: { John: "Mr. Brooke", Marmee: "Mrs. March", "Mr. Ned": "Ned Moffat", "Mrs. Moffat": "Sallie" },
         people: {
           "Uncle Carrol": "Florence’s father.",
+          "Mr. Brooke": { updates: "Mr. Brooke", role: "Meg’s husband, once Laurie’s tutor.", also: ["John"], line: "…the only ornaments she wore were the lilies of the valley, which “her John” liked best of all the flowers that grew." },
           Meg: { updates: "Meg", role: "The eldest March sister, now married to John Brooke.", also: ["Margaret", "Mrs. Brooke"], line: "Laurie certainly could not; and, with an answering smile, he gave her his hand, saying heartily, “I promise, Mrs. Brooke!”" },
         },
       },
