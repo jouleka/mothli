@@ -4,8 +4,12 @@ Every test runs against a REAL Store/Catalog under a tmp data dir with the offli
 (ALLOW_STUB) — no network. The D-A7 fail-loud predicate is pinned: a deploy that silently resolves to
 the stub must refuse to start unless ALLOW_STUB is explicitly set.
 """
+import json
+
 import pytest
+from fastapi import HTTPException
 from fastapi.testclient import TestClient
+from starlette.requests import ClientDisconnect
 
 from app.config import Settings
 from app.main import create_app
@@ -51,6 +55,31 @@ def test_browser_security_headers_cover_api_and_block_untrusted_hosts(client):
     rejected = client.get("/api/books", headers={"host": "attacker.example"})
     assert rejected.status_code == 400
     assert rejected.headers["content-security-policy"] == policy
+
+
+def test_a_request_the_server_failed_writes_its_kind_and_route_only(tmp_path, caplog):
+    """The line deploy/server-errors.sh counts: the error's class (or the 5xx answer the app gave
+    itself) and the route's pattern, and neither the error's message nor the path asked for,
+    which can hold a reader's data. A refusal and a reader who hung up are not failures."""
+    app = create_app(_settings(tmp_path))
+
+    async def broken(thing: str):
+        if thing == "busy":
+            raise HTTPException(503, "busy; try again shortly")
+        if thing == "gone":
+            raise ClientDisconnect()
+        raise LookupError(f"a reader's {thing}")
+
+    app.add_api_route("/api/broken/{thing}", broken)
+    with TestClient(app, raise_server_exceptions=False) as c:
+        assert c.get("/api/broken/secret-note").status_code == 500
+        assert c.get("/api/broken/busy").status_code == 503
+        assert c.get("/api/broken/gone").status_code == 500  # what the test client shows for it
+        assert c.get("/api/books/not-a-book").status_code == 405
+    lines = [r.getMessage() for r in caplog.records if r.name == "mothli.errors"]
+    assert [json.loads(line) for line in lines] == [
+        {"event": "server-error", "error": kind, "route": "/api/broken/{thing}"}
+        for kind in ("LookupError", "HTTP503")]
 
 
 def test_built_frontend_can_be_served_by_the_api_process(tmp_path):

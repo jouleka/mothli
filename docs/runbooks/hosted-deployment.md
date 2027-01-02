@@ -129,25 +129,25 @@ at any time: it never changes a value that is already there.
    The first build takes several minutes. `--wait` returns when everything is healthy. This
    starts only Mothli's own containers (the project is called `mothli`); nothing else on the
    server is touched.
-7. Put Mothli's nine scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
+7. Put Mothli's ten scheduled jobs in the server's crontab: the nightly backup at 03:00 (step
    4), the daily erasing of deleted accounts at 04:00 (step 4a), the hourly check of plans with
    Polar at :30 (step 4c), the hourly sweep of unaccepted links at :15 and the notice email every
    10 minutes (step 4l), the hourly check of plans bought in the apps at :45 (step 4m), the check
-   that the AI answers every three hours at :05 and the daily check for books whose notes have
-   stopped at 05:20 (both step 6a), and the hourly totals for your dashboard at :50 (step 6c; it
+   that the AI answers every three hours at :05, the daily check for books whose notes have
+   stopped at 05:20 and the check for server errors every 10 minutes (all step 6a), and the hourly totals for your dashboard at :50 (step 6c; it
    does nothing until you set it up):
    ```
    deploy/setup.sh cron
    ```
-   It adds nine lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
-   every other line of the crontab alone. Running it again replaces those nine and nothing else.
+   It adds ten lines, each marked `# mothli-setup:...`, with this folder's real path, and leaves
+   every other line of the crontab alone. Running it again replaces those ten and nothing else.
    `deploy/setup.sh cron --show` prints them without changing anything; `crontab -l` shows the
    whole crontab. Until step 4.1 is done, `deploy/backups/backup.log` says
    `BACKUP FAILED while checking the backup key` every night, and until Polar's API key is in
    (step 4c), `deploy/backups/polar-check.log` says `POLAR_API_KEY and HOSTED_BILLING_DSN are
    required` every hour, and until a store is switched on (step 4m),
    `deploy/backups/store-check.log` says `checked 0, changed 0, failed 0 (no store is switched
-   on)`. All are expected then and change nothing. Each of the first eight lines runs its job
+   on)`. All are expected then and change nothing. Each of the first nine lines runs its job
    through `deploy/report.sh`, which leaves the job and its log as they are and, once the alerts
    are set up (step 6a, after the first backup works), emails you when a job fails or goes quiet.
 8. Check it (step 6 below), then open `https://YOURDOMAIN` and sign in.
@@ -1723,16 +1723,19 @@ domain's Email Routing when:
 - **a book's story notes have stopped**: looked for once a day (05:20). You get one email, another
   when a further book stops, and otherwise a reminder once a week ("When a book's notes have
   stopped" below);
+- **requests are failing on the server**: every 10 minutes the server counts the requests that
+  ended in an error in the last hour, which the site check above does not see ("When requests
+  are failing" below);
 - **a job went quiet**: no word from the backup, the erasing or the stopped-books check for 26
   hours, from the AI check for 7 hours, from the Polar check, the sweep or the check of the app
-  stores for 3 hours, or from the notice email for an hour: once a day until it reports again (the
+  stores for 3 hours, or from the notice email or the check for server errors for an hour: once a day until it reports again (the
   job did not run, or the server cannot reach the watcher).
 
 Each email says what happened and when, the first command to type, and the step of this runbook
 to read. It is quiet until it has something to watch: the site until it has answered `ready` once,
 each job until it has reported a success once. It costs nothing on Cloudflare's free plan.
 
-The jobs report through `deploy/report.sh`: the first eight crontab lines of step 2.7 run each job
+The jobs report through `deploy/report.sh`: the first nine crontab lines of step 2.7 run each job
 through it. It runs the job exactly as before, its output still going to the job's log, and then
 tells the watcher `ok` or `fail` with one short line (for example the backup's
 `BACKUP FAILED while ...` words; never anything of a reader). If the watcher cannot be reached,
@@ -1841,6 +1844,38 @@ its spending cap (section 4p), or the account whose reading asked for it has bee
 starts a stopped file again yet: that needs a change to the code, so pass the id and the reasons
 on. The email that `the stopped-books check works again` means no reader has a stopped book any
 more.
+
+**When requests are failing.** The site can answer `ready` while readers get "something went
+wrong": on 2 January 2027 about 3,000 requests failed within an hour (the database had no
+connection left) and the site check saw nothing. For each request the server fails, the web
+server writes one line to its log with the kind of failure and the route, never an error's
+message or anything of a reader. The kind is the error's name in the code when nothing handled
+it (the reader got a 500), or `HTTP503` and the like when the app itself answered 500 or more
+("busy; try again shortly", say). `deploy/server-errors.sh` counts the last hour's lines every 10
+minutes. The email's "What it said" is its line, for example
+`server errors: 412 in the last hour (psycopg.OperationalError 409, HTTP503 3)`: how many, and
+the four most frequent kinds. You get one email when it starts, another at once when a kind
+appears that no email since it started has named, otherwise at most one every 6 hours, and
+`the check for server errors works again` once an hour has passed with none.
+
+The email's first command shows the last lines, each with its route. To read the last error
+nothing handled in full, with the place in the code:
+
+```
+docker compose -f deploy/compose.yaml logs --since 60m web | tac | sed '/Exception in ASGI application/q' | tac
+```
+
+That text can hold a reader's data: read it on the server and pass on only the error's kind, the
+route and the lines that name files of the code. `psycopg.OperationalError` means the database
+refused or lost a connection: look at `docker compose -f deploy/compose.yaml logs --since 60m db`.
+`HTTP503` is the app saying it is busy or that the AI did not answer (the AI check above tells
+you which account). Anything else is most likely a fault in the code. The count starts again
+when the web server is replaced, so an update clears it. An email that
+`the check for server errors failed` means Docker could not be asked for the log;
+`deploy/backups/server-errors.log` holds what Docker said.
+
+**On a server set up before the check for server errors**: redeploy the watcher first (step 2
+above), then update the server (section 3) and run `deploy/setup.sh cron` again.
 
 **Turning one watch off** (for example the Polar check before Polar is set up): the watcher's
 setting `JOBS_OFF`, the jobs not to watch separated by commas, as in step 4. To stop everything,

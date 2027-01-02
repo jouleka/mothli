@@ -9,6 +9,7 @@
 #   deploy/report.sh store-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.store_check
 #   deploy/report.sh ai-check -- docker compose -f deploy/compose.yaml exec -T web python -m app.hosted.ai_check
 #   deploy/report.sh stopped-books -- docker compose -f deploy/compose.yaml run --rm --no-deps worker python -m app.hosted.stopped_books
+#   deploy/report.sh server-errors -- deploy/server-errors.sh
 # The job's output passes through unchanged and its exit status is this script's exit status. Then
 # one report goes to the watcher: ok, or fail with one short line of reason that holds no reader
 # data. The report waits at most 10 seconds and never fails the job: if the watcher cannot be
@@ -20,14 +21,14 @@
 set -uo pipefail
 
 if [ "$#" -lt 3 ] || [ "$2" != "--" ]; then
-  echo "usage: deploy/report.sh backup|purge|polar-check|sweep-pending|notice-mail|store-check|ai-check|stopped-books -- COMMAND [ARGS...]" >&2
+  echo "usage: deploy/report.sh backup|purge|polar-check|sweep-pending|notice-mail|store-check|ai-check|stopped-books|server-errors -- COMMAND [ARGS...]" >&2
   exit 2
 fi
 job=$1
 shift 2
 case "$job" in
-  backup | purge | polar-check | sweep-pending | notice-mail | store-check | ai-check | stopped-books) ;;
-  *) echo "report.sh: unknown job '$job' (backup, purge, polar-check, sweep-pending, notice-mail, store-check, ai-check or stopped-books)" >&2; exit 2 ;;
+  backup | purge | polar-check | sweep-pending | notice-mail | store-check | ai-check | stopped-books | server-errors) ;;
+  *) echo "report.sh: unknown job '$job' (backup, purge, polar-check, sweep-pending, notice-mail, store-check, ai-check, stopped-books or server-errors)" >&2; exit 2 ;;
 esac
 
 env_file="$(cd "$(dirname "$0")" && pwd)/.env"
@@ -97,6 +98,10 @@ else
     stopped-books)
       # stopped_books.py's one line: how many, and the notes account's own random ids.
       line=$(grep -E '^stopped books: ' "$work/output" | tail -n 1)
+      [ -n "$line" ] && reason=$line ;;
+    server-errors)
+      # server-errors.sh's one line: how many, and the kinds of error (class names of the code).
+      line=$(grep -E '^server errors: ' "$work/output" | tail -n 1)
       [ -n "$line" ] && reason=$line ;;
   esac
 fi

@@ -241,9 +241,9 @@ def cron_lines(checkout: Path) -> list[str]:
     return [line for line in run(checkout, "cron", "--show").stdout.splitlines() if line]
 
 
-def test_cron_show_prints_the_nine_lines_with_this_checkouts_path(checkout: Path) -> None:
+def test_cron_show_prints_the_ten_lines_with_this_checkouts_path(checkout: Path) -> None:
     lines = cron_lines(checkout)
-    assert len(lines) == 9
+    assert len(lines) == 10
     assert lines[0].startswith("0 3 * * * cd '") and "deploy/backup.sh" in lines[0]
     assert lines[1].startswith("0 4 * * * cd '") and "run --rm purge" in lines[1]
     assert lines[2].startswith("30 * * * * cd '") and "app.hosted.polar_check" in lines[2]
@@ -263,13 +263,15 @@ def test_cron_show_prints_the_nine_lines_with_this_checkouts_path(checkout: Path
         "exec -T web python -m app.hosted.ai_check" in lines[6]
     assert lines[7].startswith("20 5 * * * cd '") and \
         "run --rm --no-deps worker python -m app.hosted.stopped_books" in lines[7]
+    # Requests that ended in an error, counted on the server itself from the web server's log.
+    assert lines[8].startswith("*/10 * * * * cd '") and "-- deploy/server-errors.sh >>" in lines[8]
     # D58: the totals for the owner's dashboard, on the server itself and not through report.sh.
-    assert lines[8] == (f"50 * * * * cd '{lines[8].split(chr(39))[1]}' && python3 deploy/totals.py "
+    assert lines[9] == (f"50 * * * * cd '{lines[9].split(chr(39))[1]}' && python3 deploy/totals.py "
                         ">> deploy/backups/totals.log 2>&1 # mothli-setup:totals")
-    assert checkout.name in lines[8]
-    for line, job in zip(lines[:8], ("backup", "purge", "polar-check", "sweep-pending",
+    assert checkout.name in lines[9]
+    for line, job in zip(lines[:9], ("backup", "purge", "polar-check", "sweep-pending",
                                      "notice-mail", "store-check", "ai-check",
-                                     "stopped-books"), strict=True):
+                                     "stopped-books", "server-errors"), strict=True):
         assert line.endswith(f"# mothli-setup:{job}")
         assert "~/mothli" not in line and checkout.name in line
         # Each job runs through report.sh, and its output still goes to its own log.
