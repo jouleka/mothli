@@ -223,7 +223,9 @@ class _ServerErrors:
                 "route": getattr(scope.get("route"), "path", "")}))
 
         async def observed(message):
-            if message["type"] == "http.response.start" and message["status"] >= 500:
+            # Not the readiness check's own "not ready": the watcher asks for that itself.
+            if message["type"] == "http.response.start" and message["status"] >= 500 \
+                    and scope["path"] != "/api/health/ready":
                 failed(f"HTTP{message['status']}")
             await send(message)
 

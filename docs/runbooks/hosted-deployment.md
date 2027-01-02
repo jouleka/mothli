@@ -1858,8 +1858,8 @@ the four most frequent kinds. You get one email when it starts, another at once 
 appears that no email since it started has named, otherwise at most one every 6 hours, and
 `the check for server errors works again` once an hour has passed with none.
 
-The email's first command shows the last lines, each with its route. To read the last error
-nothing handled in full, with the place in the code:
+The email's first command shows the last lines, each with its route. When the email names an
+error (anything but `HTTP5..`), this shows the last one in full, with the place in the code:
 
 ```
 docker compose -f deploy/compose.yaml logs --since 60m web | tac | sed '/Exception in ASGI application/q' | tac
@@ -1869,7 +1869,9 @@ That text can hold a reader's data: read it on the server and pass on only the e
 route and the lines that name files of the code. `psycopg.OperationalError` means the database
 refused or lost a connection: look at `docker compose -f deploy/compose.yaml logs --since 60m db`.
 `HTTP503` is the app saying it is busy or that the AI did not answer (the AI check above tells
-you which account). Anything else is most likely a fault in the code. The count starts again
+you which account); the route says which part. On `/api/billing/polar` it can be a single answer
+asking Polar to send a message again, which needs nothing. Anything else is most likely a fault
+in the code. The count starts again
 when the web server is replaced, so an update clears it. An email that
 `the check for server errors failed` means Docker could not be asked for the log;
 `deploy/backups/server-errors.log` holds what Docker said.
