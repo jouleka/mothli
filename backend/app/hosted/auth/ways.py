@@ -21,6 +21,7 @@ account's cap is checked under its row lock.
 from __future__ import annotations
 
 import uuid
+from contextlib import AbstractAsyncContextManager
 from datetime import datetime, timedelta
 
 import psycopg
@@ -186,7 +187,7 @@ class IdentityRepository:
 
     __slots__ = ()
 
-    async def _connect(self) -> psycopg.AsyncConnection:  # pragma: no cover - provided by the host
+    async def _connect(self) -> AbstractAsyncContextManager[psycopg.AsyncConnection]:  # pragma: no cover
         raise NotImplementedError
 
     # ---- ways of signing in --------------------------------------------------------------

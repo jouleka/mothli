@@ -12,6 +12,7 @@ from __future__ import annotations
 import asyncio
 import io
 import threading
+import time
 import uuid
 from datetime import UTC, datetime
 
@@ -568,3 +569,43 @@ def test_catalogue_cover_cache_is_reader_scoped(library_app, source):
     assert len(source.seen) == 2
     assert get(library_app, "a", "/api/classics/invalid/cover").status_code == 404
     assert len(source.seen) == 2
+
+
+def test_a_burst_from_one_reader_waits_for_connections_instead_of_taking_them_all(
+        tenant_dsn, database, readers, tmp_path, no_network, source):
+    """The break it catches: each request opening its own connection and waiting in it for the
+    reader's request-limit lock, so one page of covers holds a connection per cover. On 2 January
+    2027 one reader browsing the library held all of PostgreSQL's, and every other request was
+    refused for an hour. Here the reader's lock is held, so every request of the burst is
+    waiting: at most the limit may be waiting inside PostgreSQL, and all are answered after."""
+    source.files[int(PRIDE)] = b"\xff\xd8\xff" + b"picture"
+    tokens, sessions = read_map_gate.signed_in(readers)
+    app = create_app(
+        read_map_gate.hosted_settings(tenant_dsn, tmp_path / "objects",
+                                      hosted_request_db_connections=2),
+        auth_repository=sessions, oidc_client=UnusedOIDCClient(),
+        auth_clock=lambda: datetime(2026, 7, 16, 12, tzinfo=UTC))
+    waiting = ("SELECT count(*) AS n FROM pg_stat_activity "
+               "WHERE datname=current_database() AND wait_event='advisory'")
+    with TestClient(app, base_url="https://reader.example") as client, \
+            psycopg.connect(database, autocommit=True) as lock:
+        held_app = (client, tokens, app, None)
+        lock.execute("SELECT pg_advisory_lock(hashtextextended(%s::text,47))", (readers["a"],))
+        answers: list[int] = []
+        burst = [threading.Thread(target=lambda: answers.append(
+            get(held_app, "a", f"/api/classics/{PRIDE}/cover").status_code)) for _ in range(8)]
+        for thread in burst:
+            thread.start()
+        seen: list[int] = []                       # ten looks once the burst has reached the lock
+        for _ in range(100):
+            if len(seen) == 10:
+                break
+            n = rows(database, waiting)[0]["n"]
+            if n >= 2:
+                seen.append(n)
+            time.sleep(0.05)
+        lock.execute("SELECT pg_advisory_unlock_all()")
+        for thread in burst:
+            thread.join(30)
+    assert seen and max(seen) == 2
+    assert answers == [200] * 8

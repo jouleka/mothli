@@ -480,8 +480,11 @@ def create_app(
     @asynccontextmanager
     async def lifespan(app: FastAPI):
         if settings.deployment_mode == "hosted":
+            # One limit between the two repositories (``app.hosted.connections``).
+            connections = asyncio.Semaphore(settings.hosted_request_db_connections)
             repository = auth_repository or PostgresAuthRepository(
                 settings.hosted_auth_dsn.get_secret_value(),
+                connections=connections,
                 native_sign_in=settings.native_sign_in(),
                 # ADR 0051: accounts made while AUTO_LINK is on start "on" (the sign-in screen
                 # says so); otherwise "unasked".
@@ -493,7 +496,7 @@ def create_app(
                 link_ceremony=settings.link_ceremony == "on",
             )
             tenant = tenant_repository or PostgresTenantRepository(
-                settings.hosted_tenant_dsn.get_secret_value()
+                settings.hosted_tenant_dsn.get_secret_value(), connections=connections
             )
             storage = None
             client = None

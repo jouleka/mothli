@@ -12,7 +12,9 @@ token and a bearer header never authenticates a browser session.
 
 from __future__ import annotations
 
+import asyncio
 import uuid
+from contextlib import AbstractAsyncContextManager
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from typing import Protocol, TypedDict
@@ -32,6 +34,7 @@ from app.hosted.auth.challenges import ChallengeRepository
 from app.hosted.auth.linking import LinkingRepository, SessionSpec, insert_session
 from app.hosted.auth.probation import ProbationRepository, probation_of
 from app.hosted.auth.ways import IdentityRepository, lock_address, lock_owner
+from app.hosted.connections import request_connection
 
 
 class AuthConfigurationError(RuntimeError):
@@ -168,9 +171,11 @@ class PostgresAuthRepository(IdentityRepository, ProbationRepository, LinkingRep
     # ADR 0057: LINK_CEREMONY=on. The app passes the setting (off by default); a repository made
     # without it keeps the ceremony, as the code that predates the setting expects.
     link_ceremony: bool = True
+    # The app's limit on connections held at once (``app.hosted.connections``); none alone.
+    connections: asyncio.Semaphore | None = field(default=None, repr=False, compare=False)
 
-    async def _connect(self) -> psycopg.AsyncConnection:
-        return await psycopg.AsyncConnection.connect(self._dsn)
+    async def _connect(self) -> AbstractAsyncContextManager[psycopg.AsyncConnection]:
+        return request_connection(self._dsn, self.connections)
 
     async def check_runtime_role(self) -> None:
         required = {

@@ -45,6 +45,7 @@ from __future__ import annotations
 import hashlib
 import hmac
 import uuid
+from contextlib import AbstractAsyncContextManager
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 
@@ -300,7 +301,7 @@ class LinkingRepository:
 
     __slots__ = ()
 
-    async def _connect(self) -> psycopg.AsyncConnection:  # pragma: no cover - provided by the host
+    async def _connect(self) -> AbstractAsyncContextManager[psycopg.AsyncConnection]:  # pragma: no cover
         raise NotImplementedError
 
     # ---- the decision ------------------------------------------------------------------------

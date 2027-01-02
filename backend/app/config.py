@@ -282,6 +282,10 @@ class Settings(BaseSettings):
     # The most database connections the hosted companion adapters hold at once in one process
     # (ADR 0041 section 2): a burst of page reports cannot exceed Postgres max_connections.
     hosted_companion_db_connections: int = Field(default=20, ge=1, le=1000)
+    # The most connections the sign-in and tenant repositories hold at once in one process
+    # (``app.hosted.connections``); past it a call waits its turn. Without it one reader's page
+    # of covers held every connection PostgreSQL has (2 January 2027).
+    hosted_request_db_connections: int = Field(default=30, ge=1, le=1000)
     # The owner pays for the companion's AI in hosted mode (ADR 0041 section 6): per reader per
     # UTC day and per UTC month (used where the reader's owner_limits row leaves its own cap
     # NULL), and for the whole platform per UTC day, whatever any reader does. A paying reader's
