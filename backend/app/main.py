@@ -6,6 +6,7 @@ import asyncio
 import hashlib
 import logging
 import json
+import re
 import tempfile
 from time import monotonic, perf_counter
 from collections.abc import Awaitable, Callable, Iterable
@@ -17,6 +18,7 @@ import psycopg
 from fastapi import FastAPI
 from starlette.datastructures import Headers, MutableHeaders
 from starlette.middleware.trustedhost import TrustedHostMiddleware
+from starlette.requests import ClientDisconnect
 from starlette.responses import JSONResponse
 from starlette.staticfiles import StaticFiles
 
@@ -197,6 +199,45 @@ class _SecurityHeaders:
             await send(message)
 
         await self.app(scope, receive, add_headers)
+
+
+class _ServerErrors:
+    """One line for each request the server failed: the kind of failure and the route.
+
+    The site can answer "ready" while requests fail. ``deploy/server-errors.sh`` counts these lines
+    and the watcher emails the owner (runbook, step 6a). The kind is the class of an error nothing
+    handled, or ``HTTP503`` for an answer of 500 or more that the app gave itself ("busy", say).
+    An error's message can hold a reader's data; its class and the route's pattern cannot, so only
+    those are written.
+    """
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            return await self.app(scope, receive, send)
+
+        def failed(kind: str) -> None:
+            logging.getLogger("mothli.errors").error(json.dumps({
+                "event": "server-error", "error": re.sub(r"[^A-Za-z0-9_.]", "_", kind),
+                "route": getattr(scope.get("route"), "path", "")}))
+
+        async def observed(message):
+            # Not the readiness check's own "not ready": the watcher asks for that itself.
+            if message["type"] == "http.response.start" and message["status"] >= 500 \
+                    and scope["path"] != "/api/health/ready":
+                failed(f"HTTP{message['status']}")
+            await send(message)
+
+        try:
+            await self.app(scope, receive, observed)
+        except ClientDisconnect:  # the reader hung up: nothing failed on the server
+            raise
+        except Exception as error:
+            kind = type(error)
+            failed(kind.__qualname__ if kind.__module__ == "builtins"
+                   else f"{kind.__module__}.{kind.__qualname__}")
+            raise
 
 
 class _ReadingToolTiming:
@@ -792,4 +833,5 @@ def create_app(
         app.mount("/", StaticFiles(directory=settings.frontend_dist_dir, html=True), name="frontend")
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=list(settings.trusted_host_values()))
     app.add_middleware(_SecurityHeaders)
+    app.add_middleware(_ServerErrors)
     return app

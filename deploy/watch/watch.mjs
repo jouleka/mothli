@@ -96,6 +96,23 @@ export const JOBS = {
     look: "cd ~/mothli && tail -n 5 deploy/backups/stopped-books.log",
     read: 'step 6a, "When a book\'s notes have stopped"',
   },
+  // Every ten minutes: the requests that ended in an error on the web server in the last hour
+  // (deploy/server-errors.sh). The site stays "ready" while they fail: on 2 January 2027 about
+  // 3,000 did within an hour and nothing said so. Emails at once for a kind of error its last
+  // email did not name.
+  "server-errors": {
+    silentAfter: 1 * HOUR,
+    names: /[\w.]+(?= \d+[,)])/g,
+    // Its line holds only the four most frequent kinds, so a fifth would be "new" each time it
+    // came back into the line: a kind counts as named once any email of this failure named it.
+    everyName: true,
+    what: "the check for server errors",
+    itself: "the check for server errors",
+    found: [/^server errors: /, "requests are failing on the server"],
+    look: "cd ~/mothli && docker compose -f deploy/compose.yaml logs --since 60m web | " +
+      "grep server-error | tail -n 20",
+    read: 'step 6a, "When requests are failing"',
+  },
 };
 
 // ---- Plain words for times -----------------------------------------------------------------------
@@ -194,7 +211,10 @@ export function decideReport(job, old, outcome, reason, now) {
     failing: true,
     failSince,
     failMailedAt: mailNow ? now : before.failMailedAt,
-    ...(info.names && { mailedReason: mailNow ? reason : before.mailedReason }),
+    ...(info.names && {
+      mailedReason: !mailNow ? before.mailedReason
+        : info.everyName && before.failing ? `${before.mailedReason || ""} ${reason}` : reason,
+    }),
   };
   const mail = mailNow ? failMail(job, reason, failSince, now) : null;
   const unsent = { ...next, failMailedAt: before.failMailedAt ?? null };

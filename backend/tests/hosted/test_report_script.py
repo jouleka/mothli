@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import json
+import os
 import shutil
 import socket
 import subprocess
@@ -140,10 +142,12 @@ def test_the_check_of_the_app_stores_reports_its_count_line_or_the_setting_refus
         {"path": "/report/store-check/ok", "auth": f"Bearer {TOKEN}", "body": ""}]
 
 
-def test_the_ai_check_and_the_stopped_books_report_their_one_line(tmp_path, watcher):
+def test_the_ai_check_the_stopped_books_and_the_server_errors_report_their_one_line(tmp_path,
+                                                                                    watcher):
     script = setup(tmp_path, watcher.url)
     lines = {"ai-check": "writer (openai-compatible): no credit left; checker (typesafe): answers",
-             "stopped-books": "stopped books: 1 (0f3c)"}
+             "stopped-books": "stopped books: 1 (0f3c)",
+             "server-errors": "server errors: 3 in the last hour (KeyError 3)"}
     for job, line in lines.items():
         assert run(script, job, f"echo '{line}'; exit 1").returncode == 1
     assert run(script, "ai-check", "echo 'refused: hosted mode requires JEV_ENABLED' >&2; exit 2"
@@ -151,7 +155,42 @@ def test_the_ai_check_and_the_stopped_books_report_their_one_line(tmp_path, watc
     assert [(report["path"], report["body"]) for report in watcher.reports] == [
         ("/report/ai-check/fail", lines["ai-check"]),
         ("/report/stopped-books/fail", lines["stopped-books"]),
+        ("/report/server-errors/fail", lines["server-errors"]),
         ("/report/ai-check/fail", "refused: hosted mode requires JEV_ENABLED")]
+
+
+def test_the_server_errors_check_counts_the_web_servers_lines_by_kind(tmp_path):
+    """deploy/server-errors.sh with a stand-in for ``docker compose``: it counts the lines the
+    web server wrote (app/main.py, _ServerErrors) and nothing else in the log."""
+    deploy = tmp_path / "deploy"
+    deploy.mkdir()
+    script = deploy / "server-errors.sh"
+    script.write_bytes((DEPLOY / "server-errors.sh").read_bytes())
+    log, compose = tmp_path / "web.log", tmp_path / "compose.sh"
+    compose.write_text(f'[ "$*" = "logs --no-log-prefix --since 60m web" ] && cat \'{log.as_posix()}\'\n',
+                       encoding="utf-8")
+
+    def check() -> tuple[int, str]:
+        done = subprocess.run([BASH, script.as_posix()], capture_output=True, text=True,
+                              timeout=60, check=False,
+                              env={**os.environ, "MOTHLI_COMPOSE": f"{BASH} {compose.as_posix()}"})
+        return done.returncode, done.stdout
+
+    def line(error: str) -> str:
+        return json.dumps({"event": "server-error", "error": error, "route": "/api/books"})
+
+    log.write_text("INFO:     Started server process [1]\nKeyError: 'server-error'\n",
+                   encoding="utf-8")
+    assert check() == (0, "server errors: 0 in the last hour\n")
+    log.write_text("\n".join([line("KeyError"), "ERROR:    Exception in ASGI application",
+                              *[line("psycopg.OperationalError")] * 3, line("KeyError"),
+                              *[line(f"app.Kind{n}") for n in range(3)]]) + "\n",
+                   encoding="utf-8")
+    assert check() == (1, "server errors: 8 in the last hour (psycopg.OperationalError 3, "
+                          "KeyError 2, app.Kind0 1, app.Kind1 1)\n")
+    log.unlink()  # the log cannot be read: the check fails and says no count
+    code, said = check()
+    assert code != 0 and "server errors" not in said
 
 
 def test_a_held_account_is_a_failure_that_names_polar(tmp_path, watcher):

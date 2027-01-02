@@ -83,6 +83,8 @@ def test_not_ready_says_nothing_about_why(monkeypatch, caplog) -> None:
     assert response.status_code == 503
     assert response.text == '{"status":"not_ready"}'
     assert "a-password-that-must-not-show" not in caplog.text
+    # The watcher's own check of the site reports this: it is not also a failed request.
+    assert "server-error" not in caplog.text
 
 
 def test_one_check_serves_probes_for_a_few_seconds() -> None:

@@ -137,6 +137,29 @@ test("an AI account that stops is emailed at once, whatever was emailed just bef
   assert.deepEqual(mailed, [true, true, false, true]);
 });
 
+test("server errors email at once, and again at once for a kind of error not yet named", () => {
+  const first = decideReport("server-errors", null, "fail",
+    "server errors: 412 in the last hour (psycopg.OperationalError 409, KeyError 3)", T0);
+  assert.equal(first.mail.subject, "Mothli: requests are failing on the server");
+  assert.match(first.mail.text, /What it said: server errors: 412 in the last hour/);
+  assert.match(first.mail.text, /logs --since 60m web \| grep server-error \| tail -n 20/);
+  assert.match(first.mail.text, /step 6a, "When requests are failing"/);
+  const same = decideReport("server-errors", first.next, "fail",
+    "server errors: 500 in the last hour (psycopg.OperationalError 497, KeyError 3)", T0 + 10 * 60000);
+  assert.equal(same.mail, null);
+  const other = decideReport("server-errors", same.next, "fail",
+    "server errors: 501 in the last hour (psycopg.OperationalError 497, ValueError 4)",
+    T0 + 20 * 60000);
+  assert.equal(other.mail.subject, "Mothli: requests are failing on the server");
+  // The line holds four kinds at most, so one can leave it and come back: KeyError, which the
+  // first email named and the second did not, is not new.
+  const back = decideReport("server-errors", other.next, "fail",
+    "server errors: 502 in the last hour (psycopg.OperationalError 497, KeyError 4)", T0 + 30 * 60000);
+  assert.equal(back.mail, null);
+  const clean = decideReport("server-errors", back.next, "ok", "", T0 + 2 * HOUR);
+  assert.equal(clean.mail.subject, "Mothli: the check for server errors works again");
+});
+
 test("stopped books email when another book stops, otherwise once a week", () => {
   const [a, b] = ["0f3c2a10-1111-4222-8333-444455556666", "7be1d902-1111-4222-8333-444455556666"];
   let state = null;
